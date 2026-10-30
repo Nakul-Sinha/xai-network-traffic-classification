@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Protocol-Valid Faithfulness Evaluation for ML-Based Network Traffic Classifiers"
+type: software
+license: MIT
+authors:
+  - given-names: Nakul
+    family-names: Sinha
+  - given-names: Chinmayee
+    family-names: Badiger

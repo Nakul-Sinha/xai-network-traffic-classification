@@ -1,0 +1,30 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# local secrets
+.env
+# public datasets, staged locally and never committed (see Experiments/realdata/*DATASET.md)
+*.pcap
+*.pcapng
+Experiments/**/data/
+Experiments/**/*.csv
+Experiments/realdata/pcap/
+Experiments/realdata/ustc/
+# generated benchmark data and trained models (reproducible from the seeded generator)
+Experiments/benchmark/data/
+Experiments/**/models/*.pt
+Experiments/**/models/*.pkl
+*.pt
+*.pth
+# ET-BERT weights and the cloned upstream repository (see Experiments/etbert/README.md)
+*.bin
+Experiments/etbert/repo/
+Experiments/etbert/pretrained_model.bin
+# run logs (the robustness-harness log is kept as a record of the reported runtimes)
+*.log
+!Experiments/realdata/results/a2_robustness_run.log
+# extra figure formats (make_figures.py --formats pdf,eps,png,tif)
+Experiments/figures/*.eps
+Experiments/figures/*.tif

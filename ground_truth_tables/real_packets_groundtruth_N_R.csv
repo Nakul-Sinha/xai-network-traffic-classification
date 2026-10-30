@@ -1,0 +1,41 @@
+corpus_model,field,N,base_acc,R,sufficient_sets
+ISCX / ByteCNN,ip.ttl,0.0012,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,ip.id,-0.0012,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,ip.src,0.1625,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,ip.dst,0.25,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,tcp.sport,0.005,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,tcp.dport,0.0012,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,tcp.window,0.0025,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,tcp.seq,0.0038,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,tcp.flags,0.0,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / ByteCNN,payload,0.0175,0.9788,1.0,"[[""ip.dst"", ""ip.src""]]"
+ISCX / Transformer,ip.ttl,0.0,1.0,,null
+ISCX / Transformer,ip.id,0.0,1.0,,null
+ISCX / Transformer,ip.src,0.2137,1.0,,null
+ISCX / Transformer,ip.dst,0.195,1.0,,null
+ISCX / Transformer,tcp.sport,0.0,1.0,,null
+ISCX / Transformer,tcp.dport,0.0,1.0,,null
+ISCX / Transformer,tcp.window,0.0,1.0,,null
+ISCX / Transformer,tcp.seq,0.0,1.0,,null
+ISCX / Transformer,tcp.flags,0.0,1.0,,null
+ISCX / Transformer,payload,0.0,1.0,,null
+ISCX / ET-BERT,ip.ttl,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,ip.id,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,ip.src,0.055,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,ip.dst,0.0675,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,tcp.sport,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,tcp.dport,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,tcp.window,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,tcp.seq,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,tcp.flags,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+ISCX / ET-BERT,payload,0.0,1.0,3.0,"[[""ip.src""], [""ip.dst""], [""tcp.dport"", ""tcp.sport""]]"
+USTC / ByteCNN,ip.ttl,0.0262,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,ip.id,0.01,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,ip.src,0.01,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,ip.dst,0.13,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,tcp.sport,0.0025,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,tcp.dport,0.0038,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,tcp.window,0.0938,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,tcp.seq,0.0025,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,tcp.flags,0.0,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"
+USTC / ByteCNN,payload,0.0,0.8638,2.0,"[[""ip.dst""], [""tcp.window""]]"

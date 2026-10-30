@@ -1,0 +1,116 @@
+{
+  "n_packets": 2000,
+  "seed": 0,
+  "agreement": {
+    "n_cases": 49230,
+    "n_agree": 49230,
+    "by_kind": {
+      "baseline": {
+        "n": 2000,
+        "valid_scapy": 2000,
+        "valid_rfc1071": 2000,
+        "agree": 2000
+      },
+      "zero_mask": {
+        "n": 23615,
+        "valid_scapy": 5924,
+        "valid_rfc1071": 5924,
+        "agree": 23615
+      },
+      "packet_do": {
+        "n": 23615,
+        "valid_scapy": 23615,
+        "valid_rfc1071": 23615,
+        "agree": 23615
+      }
+    },
+    "first_disagreements": []
+  },
+  "adversarial": {
+    "bases_valid_in_both": true,
+    "n_probes": 16,
+    "n_rejected_by_both": 16,
+    "probes": [
+      {
+        "probe": "ip.chksum bit flip (TCP)",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "ip.ttl changed, IP checksum stale",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "ip.src changed, IP checksum stale",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "ip.len +2, IP checksum repaired",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "ip.len -1, IP checksum repaired",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "IHL 5 -> 6, IP checksum stale",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "ip.dst changed, IP checksum repaired (TCP pseudo-header)",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "tcp.chksum bit flip",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "tcp.seq byte changed",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "tcp.window changed (non-equivalent value)",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "tcp.dataofs 5 -> 6",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "TCP payload byte changed",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "udp.chksum bit flip",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "udp.len +1",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "UDP payload byte changed",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      },
+      {
+        "probe": "ip.dst changed, IP checksum repaired (UDP pseudo-header)",
+        "accepted_by_scapy_checker": false,
+        "accepted_by_rfc1071_checker": false
+      }
+    ]
+  }
+}
