@@ -260,7 +260,7 @@ tt = CK["ttl63_server"]; LST = ("facebooklite", "spotify", "twitter", "youtube")
 Q += [r"\paragraph{Applications recorded differently} The dataset's authors state that, because of Internet access "
       r"restrictions in Iran, the traffic of ten of their applications was recorded differently from the others "
       r"\cite{itcnet2024}; four of them are among our 16: Facebook Lite, Spotify, Twitter and YouTube. Their supplementary "
-      r"material describes how; we did not use it. In our sample, %.0f\%% of these four applications' packets sent from TCP "
+      r"material on Mendeley Data describes the recording; the article itself does not say what differed, so we describe the difference as it appears in the packets. In our sample, %.0f\%% of these four applications' packets sent from TCP "
       r"port 443 carry an IP TTL of 63, against %.0f\%% for the other twelve (%s; among the twelve, %s); the TTL is the field with the largest "
       r"effect for both tree models in every run, so part of what they learn may be this recording difference. The ordering "
       r"result does not depend on these four applications (Table~\ref{tab:itcsub})." % (

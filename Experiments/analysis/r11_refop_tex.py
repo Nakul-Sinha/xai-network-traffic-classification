@@ -53,7 +53,10 @@ for op, lab in OPN:
 L += [r"\bottomrule", r"\end{tabular}", r"\end{adjustbox}", r"\end{table}", "",
       r"With summed scores or $|\Sigma|$ the data-baseline methods stay above the best control under the same-flow, "
       r"kNN-conditional and fixed-mean references, on the older sources and on ITC-Net-blend-60, so their agreement with "
-      r"\textsc{PacketDO} is not only the shared random replacement. With averaged scores the kNN-conditional reference ranks "
+      r"\textsc{PacketDO} is not only the shared random replacement. With summed scores, the runs in which they do not beat every control are "
+      r"concentrated on a few tasks: with the same-flow reference, USTC 18-class (none of three runs) and USTC malware "
+      r"(one of three); with the kNN-conditional reference, ISCX 2-class (one of three) and, for some of the three methods, "
+      r"ISCX non-VPN applications and USTC malware (two of three). With averaged scores the kNN-conditional reference ranks "
       r"them below the best control (Table~\ref{tab:refoporder}). Under the zero-valued operators, which give the model values "
       r"it never saw, neither the methods nor the controls order the fields well; the main paper advises against these "
       r"operators.", ""]
