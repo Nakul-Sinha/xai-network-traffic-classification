@@ -27,6 +27,8 @@ the input is the flow's 1600-byte matrix, the change size replaces the field in 
 same field of a random flow (packet k from packet k), and the share of each explainer's |score| that falls on
 padding bytes is reported (no pooling rule counts padding: it is not a field).
 
+With R8_DUMP=1 every run also keeps its candidates and the field scores of every scorer (round 11).
+
 Usage (from the Experiments folder):
   python analysis/r8_controls.py OUT_PREFIX 'GLOB_OF_RUN_JSON' [CACHE_DIR]
 """
@@ -152,6 +154,9 @@ def run_one(f, cache_dir, Xcache):
         res["scores"][f"{k[0]}|{k[1]}"] = m
     for c in CUTS:
         u = (E > 3 * SE) & (E > c * E.max()); res[f"n_used@{c}"] = int(u.sum())
+    if os.environ.get("R8_DUMP"):  # round 11: keep the field scores, to score them against other references
+        res["candidates"] = list(cand)
+        res["field_scores"] = {f"{k[0]}|{k[1]}": [float(x) for x in np.asarray(s, float)] for k, s in sc.items()}
     return res
 
 

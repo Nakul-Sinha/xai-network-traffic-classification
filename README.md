@@ -26,9 +26,10 @@ Experiments/
   e1_operator_validity/   operator validity and detectability, deletion curves (run_e5_v3.py)
   etbert_v2/, yatc_v2/    ET-BERT and YaTC fine-tuning and audits
   analysis/               scripts that rebuild every table and figure from the result files
-                          (r5_* aggregation, r6_length, r6_mlp, r7_cuts, r8_controls, r9_top_rank, ...)
-  kaggle_v4/ v5/ v8/      the Kaggle notebooks that ran the experiments
-results/v3 ... v10/       per-run JSON (reference, labels, audit) and NPZ (field and byte scores) files,
+                          (r5_* aggregation, r6_length, r6_mlp, r7_cuts, r8_controls, r9_top_rank, r10_itc,
+                          r11_checks: field ordering against references rebuilt with every operator, ...)
+  kaggle_v4/ v5/ v8/ v10/ the Kaggle notebooks that ran the experiments
+results/v3 ... v11/       per-run JSON (reference, labels, audit) and NPZ (field and byte scores) files,
                           logs and summaries, by revision round
 ```
 
