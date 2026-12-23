@@ -1,0 +1,16 @@
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Model and input & Data & Saliency & IG, zero & data baseline & Attention & $\Delta$ \\
+\midrule
+Byte CNN, addresses masked & ISCX VPN (2) & 0.55 & 0.79 & 0.88 & -- & $-$0.33 \\
+ & ISCX non-VPN (1) & 0.48 & 0.99 & 1.00 & -- & $-$0.52 \\
+ & USTC (3) & 0.67 & 0.93 & 0.95 & -- & $-$0.28 \\
+ & VNAT (1) & 0.68 & 0.77 & 0.75 & -- & $-$0.07 \\
+\addlinespace
+Byte CNN, addresses visible & 5 tasks & 0.81 & 0.87 & 0.89 & -- & $-$0.08 \\
+\addlinespace
+ET-BERT, header with addresses masked & 4 tasks & 0.87 & 0.89 & -- & 0.83 & $-$0.01 \\
+\addlinespace
+ET-BERT, native encoding & 1 task & 1.00 & 1.00 & -- & 1.00 & +0.00 \\
+\bottomrule
+\end{tabular}

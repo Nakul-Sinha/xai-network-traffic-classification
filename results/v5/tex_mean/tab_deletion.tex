@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Synthetic CNN ($p=0.5$--$1.0$)} & \multicolumn{3}{c}{Real CNN (six tasks)} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Explainer & AOPC share & $\FC$ & recall & AOPC share & $\FC$ & recall \\
+\midrule
+Saliency & 0.78 & 0.15 & 0.44 & 0.74 & 0.21 & 0.68 \\
+SmoothGrad & 0.82 & 0.15 & 0.44 & 0.74 & 0.24 & 0.68 \\
+IG, zero baseline & 0.81 & 0.12 & 0.56 & 0.86 & 0.19 & 0.72 \\
+Grad\,$\times$\,Input & 0.83 & 0.12 & 0.55 & 0.84 & 0.16 & 0.75 \\
+LIME & 0.83 & 0.00 & 0.64 & 0.77 & 0.12 & 0.67 \\
+DeepSHAP & 0.83 & 0.00 & 0.64 & 0.88 & 0.06 & 0.60 \\
+IG, data baseline & 0.83 & 0.00 & 0.64 & 0.86 & 0.06 & 0.59 \\
+KernelSHAP & 0.83 & 0.04 & 0.64 & 0.94 & 0.08 & 0.64 \\
+\bottomrule
+\end{tabular}

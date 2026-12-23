@@ -1,0 +1,4089 @@
+{
+ "relabel": {
+  "iscx2|ip|cnn": {
+   "changed": 13,
+   "total": 60,
+   "to_used": 13,
+   "to_unused": 0,
+   "by_field": {
+    "ip.flags": 2,
+    "ip.ttl": 4,
+    "tcp.dport": 2,
+    "tcp.ack": 3,
+    "tcp.seq": 2
+   }
+  },
+  "iscx2|ip|rf": {
+   "changed": 0,
+   "total": 60,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx2|ip|xgb": {
+   "changed": 0,
+   "total": 60,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx2|none|cnn": {
+   "changed": 0,
+   "total": 42,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx2|none|rf": {
+   "changed": 0,
+   "total": 42,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx2|none|xgb": {
+   "changed": 0,
+   "total": 42,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx_nonvpn_apps|ip|cnn": {
+   "changed": 7,
+   "total": 60,
+   "to_used": 7,
+   "to_unused": 0,
+   "by_field": {
+    "ip.flags": 2,
+    "tcp.ts": 5
+   }
+  },
+  "iscx_nonvpn_apps|ip|rf": {
+   "changed": 0,
+   "total": 60,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx_nonvpn_apps|ip|xgb": {
+   "changed": 0,
+   "total": 60,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx_vpn_apps|ip|cnn": {
+   "changed": 5,
+   "total": 60,
+   "to_used": 5,
+   "to_unused": 0,
+   "by_field": {
+    "tcp.window": 1,
+    "ip.id": 1,
+    "ip.flags": 2,
+    "ip.ttl": 1
+   }
+  },
+  "iscx_vpn_apps|ip|rf": {
+   "changed": 0,
+   "total": 60,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx_vpn_apps|ip|xgb": {
+   "changed": 0,
+   "total": 60,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx_vpn_apps|none|cnn": {
+   "changed": 2,
+   "total": 42,
+   "to_used": 0,
+   "to_unused": 2,
+   "by_field": {
+    "ip.id": 2
+   }
+  },
+  "iscx_vpn_apps|none|rf": {
+   "changed": 0,
+   "total": 42,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "iscx_vpn_apps|none|xgb": {
+   "changed": 0,
+   "total": 42,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc2|ip|cnn": {
+   "changed": 1,
+   "total": 50,
+   "to_used": 1,
+   "to_unused": 0,
+   "by_field": {
+    "payload": 1
+   }
+  },
+  "ustc2|ip|rf": {
+   "changed": 0,
+   "total": 50,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc2|ip|xgb": {
+   "changed": 0,
+   "total": 50,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc2|none|cnn": {
+   "changed": 0,
+   "total": 36,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc2|none|rf": {
+   "changed": 0,
+   "total": 36,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc2|none|xgb": {
+   "changed": 0,
+   "total": 36,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc_all|ip|cnn": {
+   "changed": 5,
+   "total": 55,
+   "to_used": 5,
+   "to_unused": 0,
+   "by_field": {
+    "ip.flags": 5
+   }
+  },
+  "ustc_all|ip|rf": {
+   "changed": 0,
+   "total": 55,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc_all|ip|xgb": {
+   "changed": 0,
+   "total": 55,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc_malware|ip|cnn": {
+   "changed": 12,
+   "total": 50,
+   "to_used": 12,
+   "to_unused": 0,
+   "by_field": {
+    "ip.ttl": 4,
+    "ip.flags": 4,
+    "payload": 4
+   }
+  },
+  "ustc_malware|ip|rf": {
+   "changed": 0,
+   "total": 50,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc_malware|ip|xgb": {
+   "changed": 0,
+   "total": 50,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc_malware|none|cnn": {
+   "changed": 2,
+   "total": 36,
+   "to_used": 0,
+   "to_unused": 2,
+   "by_field": {
+    "ip.ttl": 2
+   }
+  },
+  "ustc_malware|none|rf": {
+   "changed": 0,
+   "total": 36,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "ustc_malware|none|xgb": {
+   "changed": 0,
+   "total": 36,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "vnat_apps|ip|cnn": {
+   "changed": 0,
+   "total": 55,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "vnat_apps|ip|rf": {
+   "changed": 0,
+   "total": 55,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "vnat_apps|ip|xgb": {
+   "changed": 0,
+   "total": 55,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "vnat_apps|none|cnn": {
+   "changed": 1,
+   "total": 39,
+   "to_used": 0,
+   "to_unused": 1,
+   "by_field": {
+    "tcp.seq": 1
+   }
+  },
+  "vnat_apps|none|rf": {
+   "changed": 0,
+   "total": 39,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  },
+  "vnat_apps|none|xgb": {
+   "changed": 0,
+   "total": 39,
+   "to_used": 0,
+   "to_unused": 0,
+   "by_field": {}
+  }
+ },
+ "masked_named": {
+  "cnn|Saliency": {
+   "runs_naming_masked": 28,
+   "runs": 35
+  },
+  "cnn|IntegratedGradients": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "cnn|Occlusion (zero field)": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "cnn|DeepSHAP": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "cnn|Grad x Input": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "cnn|SmoothGrad": {
+   "runs_naming_masked": 27,
+   "runs": 35
+  },
+  "cnn|IG, data baseline": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "cnn|KernelSHAP": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "cnn|LIME": {
+   "runs_naming_masked": 8,
+   "runs": 35
+  },
+  "rf|Impurity (global)": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "rf|TreeSHAP path-dependent": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "rf|TreeSHAP interventional": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "rf|KernelSHAP": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "rf|LIME": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "xgb|Gain (global)": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "xgb|TreeSHAP path-dependent": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "xgb|TreeSHAP interventional": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "xgb|KernelSHAP": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  },
+  "xgb|LIME": {
+   "runs_naming_masked": 0,
+   "runs": 35
+  }
+ },
+ "per_change": {
+  "iscx2|cnn|ip.tos": [
+   {
+    "change_rate": 0.36650000000000005,
+    "excess": 0.0014108802424743772,
+    "excess_per_change": 0.003849605027215217,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.382,
+    "excess": 0.0005597163690254092,
+    "excess_per_change": 0.001465226096925155,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38025000000000003,
+    "excess": 0.0013572785537689924,
+    "excess_per_change": 0.0035694373537646083,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.368,
+    "excess": 0.0001678341650404036,
+    "excess_per_change": 0.00045607110065327066,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36174999999999996,
+    "excess": 0.0007048089755699039,
+    "excess_per_change": 0.0019483316532685664,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36650000000000005,
+    "excess": 1.5581463230773807e-05,
+    "excess_per_change": 4.2514224367732076e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.382,
+    "excess": -2.469733544785413e-06,
+    "excess_per_change": -6.465271059647678e-06,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38025000000000003,
+    "excess": -2.891584927056101e-06,
+    "excess_per_change": -7.604431103369102e-06,
+    "label": "unused"
+   }
+  ],
+  "iscx2|cnn|ip.flags": [
+   {
+    "change_rate": 0.24475000000000002,
+    "excess": 0.012120435945689678,
+    "excess_per_change": 0.04952169947166365,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.242,
+    "excess": 0.0015542965847998857,
+    "excess_per_change": 0.006422713160330107,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.24725000000000003,
+    "excess": 0.003624864388257265,
+    "excess_per_change": 0.014660725533901981,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.21000000000000002,
+    "excess": 0.005467277020215988,
+    "excess_per_change": 0.02603465247721899,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25749999999999995,
+    "excess": 0.007676243782043457,
+    "excess_per_change": 0.029810655464246442,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.24475000000000002,
+    "excess": 0.0001090012738131918,
+    "excess_per_change": 0.00044535760495686126,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.242,
+    "excess": -4.747376078739762e-05,
+    "excess_per_change": -0.00019617256523718027,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.24725000000000003,
+    "excess": 3.9213071431731805e-05,
+    "excess_per_change": 0.00015859685108890516,
+    "label": "unused"
+   }
+  ],
+  "iscx2|cnn|tcp.flags": [
+   {
+    "change_rate": 0.40024999999999994,
+    "excess": 0.00027110145310871303,
+    "excess_per_change": 0.0006773303013334493,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.398,
+    "excess": 0.00021094386465847492,
+    "excess_per_change": 0.0005300097101971731,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38849999999999996,
+    "excess": 0.00022360702860169113,
+    "excess_per_change": 0.0005755650671858202,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.414,
+    "excess": 0.0008810510626062751,
+    "excess_per_change": 0.0021281426633001817,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.413,
+    "excess": 0.0007058134069666266,
+    "excess_per_change": 0.0017089913001613237,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40024999999999994,
+    "excess": 0.00015063742466736585,
+    "excess_per_change": 0.0003763583377073476,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.398,
+    "excess": 1.3222039342508651e-05,
+    "excess_per_change": 3.322120437816244e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38849999999999996,
+    "excess": 1.018974398903083e-05,
+    "excess_per_change": 2.6228427256192618e-05,
+    "label": "unused"
+   }
+  ],
+  "iscx2|rf|ip.tos": [
+   {
+    "change_rate": 0.36650000000000005,
+    "excess": 0.10890837501358197,
+    "excess_per_change": 0.2971579127246438,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.382,
+    "excess": 0.11145636160912867,
+    "excess_per_change": 0.29177058012860907,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38025000000000003,
+    "excess": 0.11806893672227933,
+    "excess_per_change": 0.3105034496312408,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.368,
+    "excess": 0.09804352338515994,
+    "excess_per_change": 0.26642261789445637,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36174999999999996,
+    "excess": 0.10906982867668731,
+    "excess_per_change": 0.3015060917116443,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36650000000000005,
+    "excess": 0.1044696481331169,
+    "excess_per_change": 0.28504678890345675,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.382,
+    "excess": 0.10984046514917449,
+    "excess_per_change": 0.28754048468370286,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38025000000000003,
+    "excess": 0.09904397346609237,
+    "excess_per_change": 0.26047067315211664,
+    "label": "necessary"
+   }
+  ],
+  "iscx2|rf|ip.flags": [
+   {
+    "change_rate": 0.24475000000000002,
+    "excess": 0.005812994648057931,
+    "excess_per_change": 0.023750744220869993,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.242,
+    "excess": 0.0069343106254359434,
+    "excess_per_change": 0.028654176138165056,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.24725000000000003,
+    "excess": 0.005581879566210044,
+    "excess_per_change": 0.02257585264392333,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.21000000000000002,
+    "excess": 0.005959988978007114,
+    "excess_per_change": 0.02838089989527197,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25749999999999995,
+    "excess": 0.007790567033614794,
+    "excess_per_change": 0.03025462925675649,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.24475000000000002,
+    "excess": 0.004308630952380953,
+    "excess_per_change": 0.017604212267133615,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.242,
+    "excess": 0.005839222409116987,
+    "excess_per_change": 0.02412901821949168,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.24725000000000003,
+    "excess": 0.0028550000000000025,
+    "excess_per_change": 0.011547017189079887,
+    "label": "unused"
+   }
+  ],
+  "iscx2|rf|tcp.flags": [
+   {
+    "change_rate": 0.40024999999999994,
+    "excess": 0.004949786466192002,
+    "excess_per_change": 0.012366736954883205,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.398,
+    "excess": 0.004898767714719609,
+    "excess_per_change": 0.012308461594772887,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38849999999999996,
+    "excess": 0.007867957793785655,
+    "excess_per_change": 0.020252143613347894,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.414,
+    "excess": 0.007285881280025319,
+    "excess_per_change": 0.017598747053201254,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.413,
+    "excess": 0.006127869927992602,
+    "excess_per_change": 0.014837457452766592,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40024999999999994,
+    "excess": 0.002343750000000001,
+    "excess_per_change": 0.005855715178013745,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.398,
+    "excess": 0.0030825000000000023,
+    "excess_per_change": 0.007744974874371865,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38849999999999996,
+    "excess": 0.0022893750000000015,
+    "excess_per_change": 0.005892857142857148,
+    "label": "unused"
+   }
+  ],
+  "iscx2|xgb|ip.tos": [
+   {
+    "change_rate": 0.36650000000000005,
+    "excess": 0.2477804720401764,
+    "excess_per_change": 0.6760722293047104,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.382,
+    "excess": 0.2798064649105072,
+    "excess_per_change": 0.7324776568337885,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38025000000000003,
+    "excess": 0.2958511710166931,
+    "excess_per_change": 0.7780438422529733,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.368,
+    "excess": 0.2437249720096588,
+    "excess_per_change": 0.6622961195914642,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36174999999999996,
+    "excess": 0.2204359471797943,
+    "excess_per_change": 0.6093599092737922,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36650000000000005,
+    "excess": 0.24198946356773376,
+    "excess_per_change": 0.6602713876336528,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.382,
+    "excess": 0.27946045994758606,
+    "excess_per_change": 0.7315718846795446,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38025000000000003,
+    "excess": 0.273617684841156,
+    "excess_per_change": 0.7195731356769388,
+    "label": "necessary"
+   }
+  ],
+  "iscx2|xgb|ip.flags": [
+   {
+    "change_rate": 0.24475000000000002,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.242,
+    "excess": 7.738784006505739e-06,
+    "excess_per_change": 3.197844630787495e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.24725000000000003,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.21000000000000002,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25749999999999995,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.24475000000000002,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.242,
+    "excess": 1.2692241398326587e-05,
+    "excess_per_change": 5.2447278505481766e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.24725000000000003,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   }
+  ],
+  "iscx2|xgb|tcp.flags": [
+   {
+    "change_rate": 0.40024999999999994,
+    "excess": 0.0008999511483125389,
+    "excess_per_change": 0.002248472575421709,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.398,
+    "excess": 0.00011874265328515321,
+    "excess_per_change": 0.00029834837508832464,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38849999999999996,
+    "excess": 0.00030167773365974426,
+    "excess_per_change": 0.0007765192629594447,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.414,
+    "excess": 0.0017253805417567492,
+    "excess_per_change": 0.004167585849653984,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.413,
+    "excess": 0.0006776278023608029,
+    "excess_per_change": 0.0016407452841665931,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40024999999999994,
+    "excess": 3.839939836325357e-06,
+    "excess_per_change": 9.593853432418132e-06,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.398,
+    "excess": 2.967485852423124e-05,
+    "excess_per_change": 7.455994604078201e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38849999999999996,
+    "excess": 1.0814546840265393e-05,
+    "excess_per_change": 2.783667140351453e-05,
+    "label": "unused"
+   }
+  ],
+  "iscx_nonvpn_apps|cnn|ip.tos": [
+   {
+    "change_rate": 0.16625,
+    "excess": 0.00034593866439536214,
+    "excess_per_change": 0.0020808340715510504,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.168,
+    "excess": -0.0006313115591183305,
+    "excess_per_change": -0.0037578068995138716,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.18325,
+    "excess": 0.001220024423673749,
+    "excess_per_change": 0.006657704904085943,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.166,
+    "excess": 0.0008461967227049172,
+    "excess_per_change": 0.0050975706187043205,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.16924999999999998,
+    "excess": 0.0012121305335313082,
+    "excess_per_change": 0.00716177567817612,
+    "label": "unused"
+   }
+  ],
+  "iscx_nonvpn_apps|cnn|ip.flags": [
+   {
+    "change_rate": 0.3445,
+    "excess": 0.047585926949977875,
+    "excess_per_change": 0.1381304120463799,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33925,
+    "excess": 0.0511348731815815,
+    "excess_per_change": 0.15072917665904642,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.31999999999999995,
+    "excess": 0.07542259991168976,
+    "excess_per_change": 0.23569562472403052,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33774999999999994,
+    "excess": 0.06804095208644867,
+    "excess_per_change": 0.20145359611087693,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33175,
+    "excess": 0.04846928268671036,
+    "excess_per_change": 0.1461018317609958,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|cnn|tcp.ts": [
+   {
+    "change_rate": 0.45125000000000004,
+    "excess": 0.059518180787563324,
+    "excess_per_change": 0.1318962455126057,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.445,
+    "excess": 0.057398319244384766,
+    "excess_per_change": 0.12898498706603317,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.45125000000000004,
+    "excess": 0.07009115070104599,
+    "excess_per_change": 0.1553266497530105,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46375,
+    "excess": 0.057226620614528656,
+    "excess_per_change": 0.12339972100167905,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46725000000000005,
+    "excess": 0.04033553600311279,
+    "excess_per_change": 0.08632538470436124,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|cnn|payload": [
+   {
+    "change_rate": 0.48125,
+    "excess": 0.08398974686861038,
+    "excess_per_change": 0.17452414933737223,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4725,
+    "excess": 0.08367649465799332,
+    "excess_per_change": 0.17709311038728745,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.49000000000000005,
+    "excess": 0.08517130464315414,
+    "excess_per_change": 0.1738189890676615,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|rf|ip.tos": [
+   {
+    "change_rate": 0.16625,
+    "excess": 0.06294332448872765,
+    "excess_per_change": 0.3786064630900911,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.168,
+    "excess": 0.05619473370722607,
+    "excess_per_change": 0.3344924625430123,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.18325,
+    "excess": 0.06565933900522068,
+    "excess_per_change": 0.35830471489888505,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.166,
+    "excess": 0.06377260702122338,
+    "excess_per_change": 0.3841723314531529,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.16924999999999998,
+    "excess": 0.060534514782774905,
+    "excess_per_change": 0.3576633074314618,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|rf|ip.flags": [
+   {
+    "change_rate": 0.3445,
+    "excess": 0.08792007303807925,
+    "excess_per_change": 0.25521066193927217,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33925,
+    "excess": 0.09767703317603917,
+    "excess_per_change": 0.28792051046732253,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.31999999999999995,
+    "excess": 0.09616164082182951,
+    "excess_per_change": 0.3005051275682173,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33774999999999994,
+    "excess": 0.09255549232571839,
+    "excess_per_change": 0.2740355065158206,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33175,
+    "excess": 0.08244345636729852,
+    "excess_per_change": 0.24851079537995036,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|rf|tcp.ts": [
+   {
+    "change_rate": 0.45125000000000004,
+    "excess": 0.12359511093976021,
+    "excess_per_change": 0.27389498269198936,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.445,
+    "excess": 0.11379834784694691,
+    "excess_per_change": 0.2557266243751616,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.45125000000000004,
+    "excess": 0.11934141232689459,
+    "excess_per_change": 0.26446850377151154,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46375,
+    "excess": 0.1306208811887767,
+    "excess_per_change": 0.28166227749601447,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46725000000000005,
+    "excess": 0.12467963636086517,
+    "excess_per_change": 0.26683710296600355,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|rf|payload": [
+   {
+    "change_rate": 0.48125,
+    "excess": 0.05929541098914193,
+    "excess_per_change": 0.12321124361380141,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4725,
+    "excess": 0.05815437536677944,
+    "excess_per_change": 0.12307804310429513,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.49000000000000005,
+    "excess": 0.06583013921781575,
+    "excess_per_change": 0.1343472228935015,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|xgb|ip.tos": [
+   {
+    "change_rate": 0.16625,
+    "excess": 0.0369548499584198,
+    "excess_per_change": 0.2222848117799687,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.168,
+    "excess": 0.05055772140622139,
+    "excess_per_change": 0.3009388178941749,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.18325,
+    "excess": 0.033729664981365204,
+    "excess_per_change": 0.18406365610567643,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.166,
+    "excess": 0.05846595764160156,
+    "excess_per_change": 0.3522045641060335,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.16924999999999998,
+    "excess": 0.054323710501194,
+    "excess_per_change": 0.3209672703172467,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|xgb|ip.flags": [
+   {
+    "change_rate": 0.3445,
+    "excess": 0.021186690777540207,
+    "excess_per_change": 0.061499828091553584,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33925,
+    "excess": 0.0244206041097641,
+    "excess_per_change": 0.07198409464926779,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.31999999999999995,
+    "excess": 0.018611770123243332,
+    "excess_per_change": 0.05816178163513542,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33774999999999994,
+    "excess": 0.025309134274721146,
+    "excess_per_change": 0.07493452042848602,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33175,
+    "excess": 0.017058514058589935,
+    "excess_per_change": 0.05141978616002995,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|xgb|tcp.ts": [
+   {
+    "change_rate": 0.45125000000000004,
+    "excess": 0.20208707451820374,
+    "excess_per_change": 0.44783839228410793,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.445,
+    "excess": 0.20534610748291016,
+    "excess_per_change": 0.461451926927888,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.45125000000000004,
+    "excess": 0.2058250904083252,
+    "excess_per_change": 0.4561220840073688,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46375,
+    "excess": 0.2109263837337494,
+    "excess_per_change": 0.4548277816361173,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46725000000000005,
+    "excess": 0.22396311163902283,
+    "excess_per_change": 0.47932180126061597,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|xgb|payload": [
+   {
+    "change_rate": 0.48125,
+    "excess": 0.0045338901691138744,
+    "excess_per_change": 0.009421070481275584,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4725,
+    "excess": 0.007871514186263084,
+    "excess_per_change": 0.016659289283096474,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.49000000000000005,
+    "excess": 0.005333549343049526,
+    "excess_per_change": 0.010884794577652093,
+    "label": "unused"
+   }
+  ],
+  "iscx_nonvpn_apps|cnn|tcp.flags": [
+   {
+    "change_rate": 0.493,
+    "excess": 0.002117116702720523,
+    "excess_per_change": 0.004294354366573069,
+    "label": "unused"
+   }
+  ],
+  "iscx_nonvpn_apps|rf|tcp.flags": [
+   {
+    "change_rate": 0.493,
+    "excess": 0.018676681682254906,
+    "excess_per_change": 0.037883735663803056,
+    "label": "necessary"
+   }
+  ],
+  "iscx_nonvpn_apps|xgb|tcp.flags": [
+   {
+    "change_rate": 0.493,
+    "excess": 0.002459821756929159,
+    "excess_per_change": 0.004989496464359349,
+    "label": "unused"
+   }
+  ],
+  "iscx_vpn_apps|cnn|ip.tos": [
+   {
+    "change_rate": 0.472,
+    "excess": 0.09218109399080276,
+    "excess_per_change": 0.19529892794661605,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46475,
+    "excess": 0.08791042864322662,
+    "excess_per_change": 0.18915638223394649,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.438,
+    "excess": 0.1199672669172287,
+    "excess_per_change": 0.2738978696740381,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4455,
+    "excess": 0.07553434371948242,
+    "excess_per_change": 0.16954959308525797,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4522500000000001,
+    "excess": 0.08270860463380814,
+    "excess_per_change": 0.18288248675247787,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.472,
+    "excess": 0.020563174039125443,
+    "excess_per_change": 0.04356604669306238,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46475,
+    "excess": 0.0015893129166215658,
+    "excess_per_change": 0.003419715796926446,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.438,
+    "excess": 0.00284993345849216,
+    "excess_per_change": 0.006506697393817717,
+    "label": "unused"
+   }
+  ],
+  "iscx_vpn_apps|cnn|ip.flags": [
+   {
+    "change_rate": 0.27799999999999997,
+    "excess": 0.014070302248001099,
+    "excess_per_change": 0.05061259801439245,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25125000000000003,
+    "excess": 0.01239046361297369,
+    "excess_per_change": 0.04931527806158682,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.26475,
+    "excess": 0.021768581122159958,
+    "excess_per_change": 0.08222315815735584,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26925000000000004,
+    "excess": 0.013360969722270966,
+    "excess_per_change": 0.04962291447454397,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.25725,
+    "excess": 0.013360263779759407,
+    "excess_per_change": 0.05193494180664493,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.27799999999999997,
+    "excess": 0.004577986896038055,
+    "excess_per_change": 0.01646757876272682,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25125000000000003,
+    "excess": 0.0027107452042400837,
+    "excess_per_change": 0.0107890356387665,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.26475,
+    "excess": 0.0011730646947398782,
+    "excess_per_change": 0.004430839262473572,
+    "label": "unused"
+   }
+  ],
+  "iscx_vpn_apps|cnn|tcp.flags": [
+   {
+    "change_rate": 0.43600000000000005,
+    "excess": 0.0015940977027639747,
+    "excess_per_change": 0.0036561873916604918,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40549999999999997,
+    "excess": 0.0021709913853555918,
+    "excess_per_change": 0.005353862849212311,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4295,
+    "excess": 0.0042646415531635284,
+    "excess_per_change": 0.009929316771044304,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.41624999999999995,
+    "excess": 0.002308906288817525,
+    "excess_per_change": 0.005546922015177238,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.41500000000000004,
+    "excess": 0.0032545863650739193,
+    "excess_per_change": 0.007842376783310649,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.43600000000000005,
+    "excess": 0.0005218638107180595,
+    "excess_per_change": 0.0011969353456836227,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40549999999999997,
+    "excess": 0.0002269952092319727,
+    "excess_per_change": 0.0005597908982292792,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4295,
+    "excess": 0.0004556656931526959,
+    "excess_per_change": 0.0010609212878991755,
+    "label": "unused"
+   }
+  ],
+  "iscx_vpn_apps|rf|ip.tos": [
+   {
+    "change_rate": 0.472,
+    "excess": 0.14846372701960647,
+    "excess_per_change": 0.3145417945330646,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46475,
+    "excess": 0.16547340767972932,
+    "excess_per_change": 0.3560482144803213,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.438,
+    "excess": 0.14101370275285188,
+    "excess_per_change": 0.3219490930430408,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4455,
+    "excess": 0.1288184969128048,
+    "excess_per_change": 0.2891548752251511,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4522500000000001,
+    "excess": 0.15475109647431695,
+    "excess_per_change": 0.3421804233815742,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.472,
+    "excess": 0.10138278501075501,
+    "excess_per_change": 0.2147940360397352,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46475,
+    "excess": 0.10902314371636652,
+    "excess_per_change": 0.2345844942794331,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.438,
+    "excess": 0.08688693300205047,
+    "excess_per_change": 0.19837199315536638,
+    "label": "necessary"
+   }
+  ],
+  "iscx_vpn_apps|rf|ip.flags": [
+   {
+    "change_rate": 0.27799999999999997,
+    "excess": 0.05467698147239554,
+    "excess_per_change": 0.1966797894690487,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.25125000000000003,
+    "excess": 0.05980951356972305,
+    "excess_per_change": 0.23804781520287777,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26475,
+    "excess": 0.05694226534126221,
+    "excess_per_change": 0.21507937805953622,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26925000000000004,
+    "excess": 0.061946737467667934,
+    "excess_per_change": 0.2300714483478846,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.25725,
+    "excess": 0.04992702277546724,
+    "excess_per_change": 0.1940797775528367,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.27799999999999997,
+    "excess": 0.038355374084615264,
+    "excess_per_change": 0.13796897152739304,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.25125000000000003,
+    "excess": 0.040466721083660194,
+    "excess_per_change": 0.16106157645237887,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26475,
+    "excess": 0.04077492933758532,
+    "excess_per_change": 0.1540129531164696,
+    "label": "necessary"
+   }
+  ],
+  "iscx_vpn_apps|rf|tcp.flags": [
+   {
+    "change_rate": 0.43600000000000005,
+    "excess": 0.013770355030196135,
+    "excess_per_change": 0.031583383096780125,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40549999999999997,
+    "excess": 0.01583526158826151,
+    "excess_per_change": 0.03905119997105181,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4295,
+    "excess": 0.015671464631119104,
+    "excess_per_change": 0.036487694135318056,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.41624999999999995,
+    "excess": 0.014353023845252912,
+    "excess_per_change": 0.03448173896757457,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.41500000000000004,
+    "excess": 0.015535265820221938,
+    "excess_per_change": 0.037434375470414304,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.43600000000000005,
+    "excess": 0.0069051718511343296,
+    "excess_per_change": 0.01583755011728057,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40549999999999997,
+    "excess": 0.008765042358577889,
+    "excess_per_change": 0.02161539422583943,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4295,
+    "excess": 0.00616499705016528,
+    "excess_per_change": 0.014353893015518697,
+    "label": "unused"
+   }
+  ],
+  "iscx_vpn_apps|xgb|ip.tos": [
+   {
+    "change_rate": 0.472,
+    "excess": 0.13990795612335205,
+    "excess_per_change": 0.29641516127828826,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46475,
+    "excess": 0.16182926297187805,
+    "excess_per_change": 0.3482071285032341,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.438,
+    "excess": 0.18106843531131744,
+    "excess_per_change": 0.41339825413542797,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4455,
+    "excess": 0.1456463783979416,
+    "excess_per_change": 0.3269278976384772,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4522500000000001,
+    "excess": 0.15418238937854767,
+    "excess_per_change": 0.34092291736550057,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.472,
+    "excess": 0.060660868883132935,
+    "excess_per_change": 0.12851879000663757,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46475,
+    "excess": 0.0749693363904953,
+    "excess_per_change": 0.16131110573533147,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.438,
+    "excess": 0.07580022513866425,
+    "excess_per_change": 0.17305987474580878,
+    "label": "necessary"
+   }
+  ],
+  "iscx_vpn_apps|xgb|ip.flags": [
+   {
+    "change_rate": 0.27799999999999997,
+    "excess": 0.005670018494129181,
+    "excess_per_change": 0.02039574997888195,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25125000000000003,
+    "excess": 0.0034048191737383604,
+    "excess_per_change": 0.01355151909945616,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.26475,
+    "excess": 0.0078071230091154575,
+    "excess_per_change": 0.029488661035374723,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.26925000000000004,
+    "excess": 0.006903923116624355,
+    "excess_per_change": 0.025641311482356006,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25725,
+    "excess": 0.003937732893973589,
+    "excess_per_change": 0.015307027770548452,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.27799999999999997,
+    "excess": 0.004918151069432497,
+    "excess_per_change": 0.0176911908972392,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25125000000000003,
+    "excess": 0.001898708171211183,
+    "excess_per_change": 0.007557047447606698,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.26475,
+    "excess": 0.005500697530806065,
+    "excess_per_change": 0.02077695006914472,
+    "label": "unused"
+   }
+  ],
+  "iscx_vpn_apps|xgb|tcp.flags": [
+   {
+    "change_rate": 0.43600000000000005,
+    "excess": 0.0020269681699573994,
+    "excess_per_change": 0.004649009564122475,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40549999999999997,
+    "excess": 0.002407294465228915,
+    "excess_per_change": 0.0059366078057433175,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4295,
+    "excess": 0.004098599310964346,
+    "excess_per_change": 0.009542722493514193,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.41624999999999995,
+    "excess": 0.004533255938440561,
+    "excess_per_change": 0.010890704957214562,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.41500000000000004,
+    "excess": 0.001982619520276785,
+    "excess_per_change": 0.004777396434401891,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.43600000000000005,
+    "excess": 0.0007896767929196358,
+    "excess_per_change": 0.0018111853048615497,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40549999999999997,
+    "excess": 0.0028436612337827682,
+    "excess_per_change": 0.007012728073447025,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4295,
+    "excess": 0.002546984236687422,
+    "excess_per_change": 0.005930114637223333,
+    "label": "unused"
+   }
+  ],
+  "iscx_vpn_apps|cnn|payload": [
+   {
+    "change_rate": 0.495,
+    "excess": 0.0858592763543129,
+    "excess_per_change": 0.17345308354406647,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.49000000000000005,
+    "excess": 0.09787425398826599,
+    "excess_per_change": 0.19974337548625712,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.03063403069972992,
+    "excess_per_change": 0.06188693070652509,
+    "label": "necessary"
+   }
+  ],
+  "iscx_vpn_apps|rf|payload": [
+   {
+    "change_rate": 0.495,
+    "excess": 0.05736666191615718,
+    "excess_per_change": 0.11589224629526702,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.49000000000000005,
+    "excess": 0.05150027727587066,
+    "excess_per_change": 0.10510260668545031,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.03562740787923057,
+    "excess_per_change": 0.07197456137218297,
+    "label": "necessary"
+   }
+  ],
+  "iscx_vpn_apps|xgb|payload": [
+   {
+    "change_rate": 0.495,
+    "excess": 0.0073776086792349815,
+    "excess_per_change": 0.014904259958050468,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.49000000000000005,
+    "excess": 0.001616366789676249,
+    "excess_per_change": 0.0032987077340331608,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.0027248640544712543,
+    "excess_per_change": 0.005504775867618696,
+    "label": "unused"
+   }
+  ],
+  "ustc2|cnn|ip.flags": [
+   {
+    "change_rate": 0.39525,
+    "excess": 0.008153395727276802,
+    "excess_per_change": 0.0206284521879236,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38425,
+    "excess": 0.005852543283253908,
+    "excess_per_change": 0.015231082064421362,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39375,
+    "excess": 2.252408376079984e-05,
+    "excess_per_change": 5.720402224965039e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38275000000000003,
+    "excess": 0.00020309918909333646,
+    "excess_per_change": 0.000530631454195523,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.387,
+    "excess": 0.0023892042227089405,
+    "excess_per_change": 0.006173654322245324,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39525,
+    "excess": 0.0018913715612143278,
+    "excess_per_change": 0.004785253791813607,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38425,
+    "excess": 9.182658686768264e-05,
+    "excess_per_change": 0.00023897615320151632,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39375,
+    "excess": 0.0009768855525180697,
+    "excess_per_change": 0.0024809791809982723,
+    "label": "unused"
+   }
+  ],
+  "ustc2|cnn|ip.ttl": [
+   {
+    "change_rate": 0.4035,
+    "excess": 0.008274277672171593,
+    "excess_per_change": 0.02050626436721584,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.376,
+    "excess": 0.0027852386701852083,
+    "excess_per_change": 0.007407549654747894,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39099999999999996,
+    "excess": 0.0013606150168925524,
+    "excess_per_change": 0.003479833802794252,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38975,
+    "excess": -0.00013365382619667798,
+    "excess_per_change": -0.0003429219402095651,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38675,
+    "excess": 0.0007756099803373218,
+    "excess_per_change": 0.0020054556699090416,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4035,
+    "excess": 2.8461776309995912e-05,
+    "excess_per_change": 7.053723992564042e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.376,
+    "excess": 0.0002520735433790833,
+    "excess_per_change": 0.0006704083600507534,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39099999999999996,
+    "excess": 0.00016303155280184,
+    "excess_per_change": 0.0004169604930993351,
+    "label": "unused"
+   }
+  ],
+  "ustc2|cnn|payload": [
+   {
+    "change_rate": 0.1625,
+    "excess": 0.012194981798529625,
+    "excess_per_change": 0.07504604183710538,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.16125,
+    "excess": 0.016253694891929626,
+    "excess_per_change": 0.10079810785692792,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15950000000000003,
+    "excess": 0.01988106220960617,
+    "excess_per_change": 0.12464615805395717,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.15,
+    "excess": 0.018405498936772346,
+    "excess_per_change": 0.12270332624514899,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15,
+    "excess": 0.012904360890388489,
+    "excess_per_change": 0.08602907260258993,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.1625,
+    "excess": 0.009790448471903801,
+    "excess_per_change": 0.060248913673254155,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.16125,
+    "excess": 0.009172523394227028,
+    "excess_per_change": 0.05688386601071025,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15950000000000003,
+    "excess": 0.012753372080624104,
+    "excess_per_change": 0.07995844564654608,
+    "label": "necessary"
+   }
+  ],
+  "ustc2|rf|ip.flags": [
+   {
+    "change_rate": 0.39525,
+    "excess": 0.017371070280472585,
+    "excess_per_change": 0.04394957692719187,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38425,
+    "excess": 0.020760802162080632,
+    "excess_per_change": 0.05402941356429573,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.39375,
+    "excess": 0.023940890529035374,
+    "excess_per_change": 0.060802261661042224,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38275000000000003,
+    "excess": 0.019577899329816822,
+    "excess_per_change": 0.05115061875850247,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.387,
+    "excess": 0.021942092337390688,
+    "excess_per_change": 0.056697913016513404,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.39525,
+    "excess": 0.01588,
+    "excess_per_change": 0.04017710309930424,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38425,
+    "excess": 0.01895755319148936,
+    "excess_per_change": 0.049336507980453775,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.39375,
+    "excess": 0.014956794233090756,
+    "excess_per_change": 0.037985509163405096,
+    "label": "necessary"
+   }
+  ],
+  "ustc2|rf|ip.ttl": [
+   {
+    "change_rate": 0.4035,
+    "excess": 0.02275360291216543,
+    "excess_per_change": 0.05639058962122783,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.376,
+    "excess": 0.01799786715616388,
+    "excess_per_change": 0.04786666796852096,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.39099999999999996,
+    "excess": 0.026821707171490634,
+    "excess_per_change": 0.06859771655112695,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38975,
+    "excess": 0.018194827289517275,
+    "excess_per_change": 0.0466833285170424,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38675,
+    "excess": 0.019228707574316405,
+    "excess_per_change": 0.04971870090320984,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.4035,
+    "excess": 0.017770852210449394,
+    "excess_per_change": 0.04404176508165897,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.376,
+    "excess": 0.010423750000000006,
+    "excess_per_change": 0.027722739361702144,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39099999999999996,
+    "excess": 0.021963096590909094,
+    "excess_per_change": 0.05617160253429437,
+    "label": "necessary"
+   }
+  ],
+  "ustc2|rf|payload": [
+   {
+    "change_rate": 0.1625,
+    "excess": 0.03802110173233096,
+    "excess_per_change": 0.23397601066049822,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.16125,
+    "excess": 0.0371758169677016,
+    "excess_per_change": 0.23054770212528122,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.15950000000000003,
+    "excess": 0.037919502797321356,
+    "excess_per_change": 0.2377398294502906,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.15,
+    "excess": 0.033717707258552596,
+    "excess_per_change": 0.2247847150570173,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.15,
+    "excess": 0.033938840285324096,
+    "excess_per_change": 0.22625893523549398,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.1625,
+    "excess": 0.013164132961847475,
+    "excess_per_change": 0.08101004899598446,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.16125,
+    "excess": 0.012478392857142856,
+    "excess_per_change": 0.07738538205980065,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15950000000000003,
+    "excess": 0.011968151315789472,
+    "excess_per_change": 0.07503543144695593,
+    "label": "unused"
+   }
+  ],
+  "ustc2|xgb|ip.flags": [
+   {
+    "change_rate": 0.39525,
+    "excess": 2.875149675674038e-06,
+    "excess_per_change": 7.2742559789349475e-06,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38425,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39375,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38275000000000003,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.387,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39525,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38425,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39375,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   }
+  ],
+  "ustc2|xgb|ip.ttl": [
+   {
+    "change_rate": 0.4035,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.376,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39099999999999996,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38975,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38675,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.4035,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.376,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39099999999999996,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   }
+  ],
+  "ustc2|xgb|payload": [
+   {
+    "change_rate": 0.1625,
+    "excess": 0.005714998580515385,
+    "excess_per_change": 0.03516922203394083,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.16125,
+    "excess": 0.006888160016387701,
+    "excess_per_change": 0.04271727141945861,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15950000000000003,
+    "excess": 0.00644240528345108,
+    "excess_per_change": 0.04039125569561805,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15,
+    "excess": 0.0005641098832711577,
+    "excess_per_change": 0.0037607325551410518,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15,
+    "excess": 0.004249953664839268,
+    "excess_per_change": 0.028333024432261787,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.1625,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.16125,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.15950000000000003,
+    "excess": 0.0,
+    "excess_per_change": 0.0,
+    "label": "unused"
+   }
+  ],
+  "ustc_all|cnn|ip.flags": [
+   {
+    "change_rate": 0.2,
+    "excess": 0.01872984506189823,
+    "excess_per_change": 0.09364922530949116,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.18850000000000003,
+    "excess": 0.0277569480240345,
+    "excess_per_change": 0.14725171365535542,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.195,
+    "excess": 0.02197243645787239,
+    "excess_per_change": 0.11267916132242252,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.20325000000000001,
+    "excess": 0.02072497271001339,
+    "excess_per_change": 0.10196788541211999,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.21725,
+    "excess": 0.031682319939136505,
+    "excess_per_change": 0.14583346347128426,
+    "label": "necessary"
+   }
+  ],
+  "ustc_all|cnn|tcp.ts": [
+   {
+    "change_rate": 0.495,
+    "excess": 0.13602957129478455,
+    "excess_per_change": 0.2748072147369385,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.14177021384239197,
+    "excess_per_change": 0.2864044724088727,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.15257838368415833,
+    "excess_per_change": 0.3082391589578956,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.1321411430835724,
+    "excess_per_change": 0.26695180420923714,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.12668608129024506,
+    "excess_per_change": 0.25593147735403043,
+    "label": "necessary"
+   }
+  ],
+  "ustc_all|cnn|payload": [
+   {
+    "change_rate": 0.37849999999999995,
+    "excess": 0.15958379209041595,
+    "excess_per_change": 0.42162164356780973,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.40075000000000005,
+    "excess": 0.16908499598503113,
+    "excess_per_change": 0.4219213873612754,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.39125,
+    "excess": 0.15928268432617188,
+    "excess_per_change": 0.4071122922074681,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.40700000000000003,
+    "excess": 0.1745719015598297,
+    "excess_per_change": 0.4289235910560926,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.37100000000000005,
+    "excess": 0.15591852366924286,
+    "excess_per_change": 0.42026556245078933,
+    "label": "necessary"
+   }
+  ],
+  "ustc_all|rf|ip.flags": [
+   {
+    "change_rate": 0.2,
+    "excess": 0.045177036223373754,
+    "excess_per_change": 0.22588518111686876,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.18850000000000003,
+    "excess": 0.048378896094045304,
+    "excess_per_change": 0.2566519686686753,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.195,
+    "excess": 0.05056500731795503,
+    "excess_per_change": 0.2593077298356668,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.20325000000000001,
+    "excess": 0.05240027973829463,
+    "excess_per_change": 0.25781195443195387,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.21725,
+    "excess": 0.051844049874644485,
+    "excess_per_change": 0.23863774395693665,
+    "label": "necessary"
+   }
+  ],
+  "ustc_all|rf|tcp.ts": [
+   {
+    "change_rate": 0.495,
+    "excess": 0.14975339818054606,
+    "excess_per_change": 0.3025321175364567,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.14540919326340668,
+    "excess_per_change": 0.29375594598668014,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.15224639799808043,
+    "excess_per_change": 0.3075684808042029,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.14608256121265267,
+    "excess_per_change": 0.2951162852780862,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.1532907752276342,
+    "excess_per_change": 0.3096783337932004,
+    "label": "necessary"
+   }
+  ],
+  "ustc_all|rf|payload": [
+   {
+    "change_rate": 0.37849999999999995,
+    "excess": 0.1461185745229377,
+    "excess_per_change": 0.38604643202889755,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.40075000000000005,
+    "excess": 0.1565945591178001,
+    "excess_per_change": 0.3907537345422335,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.39125,
+    "excess": 0.1535224198714249,
+    "excess_per_change": 0.39238957155635756,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.40700000000000003,
+    "excess": 0.15531981700334646,
+    "excess_per_change": 0.38162117199839424,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.37100000000000005,
+    "excess": 0.14205054078003332,
+    "excess_per_change": 0.38288555466316254,
+    "label": "necessary"
+   }
+  ],
+  "ustc_all|xgb|ip.flags": [
+   {
+    "change_rate": 0.2,
+    "excess": 0.010742495767772198,
+    "excess_per_change": 0.05371247883886099,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.18850000000000003,
+    "excess": 0.00882012490183115,
+    "excess_per_change": 0.04679111353756578,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.195,
+    "excess": 0.012083044275641441,
+    "excess_per_change": 0.061964329618674055,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.20325000000000001,
+    "excess": 0.009341385215520859,
+    "excess_per_change": 0.045960074861111234,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.21725,
+    "excess": 0.016440367326140404,
+    "excess_per_change": 0.07567487837118712,
+    "label": "unused"
+   }
+  ],
+  "ustc_all|xgb|tcp.ts": [
+   {
+    "change_rate": 0.495,
+    "excess": 0.28369656205177307,
+    "excess_per_change": 0.5731243677813598,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.2783172130584717,
+    "excess_per_change": 0.5622569960777206,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.28152233362197876,
+    "excess_per_change": 0.5687319871151086,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.27837881445884705,
+    "excess_per_change": 0.5623814433512062,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.495,
+    "excess": 0.2811787724494934,
+    "excess_per_change": 0.5680379241403908,
+    "label": "necessary"
+   }
+  ],
+  "ustc_all|xgb|payload": [
+   {
+    "change_rate": 0.37849999999999995,
+    "excess": 0.010533077642321587,
+    "excess_per_change": 0.027828474616437483,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40075000000000005,
+    "excess": 0.015354497358202934,
+    "excess_per_change": 0.03831440388821693,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.39125,
+    "excess": 0.008524292148649693,
+    "excess_per_change": 0.021787328175462473,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.40700000000000003,
+    "excess": 0.011002786457538605,
+    "excess_per_change": 0.02703387336004571,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.37100000000000005,
+    "excess": 0.01243465393781662,
+    "excess_per_change": 0.03351658743346797,
+    "label": "unused"
+   }
+  ],
+  "ustc_malware|cnn|ip.flags": [
+   {
+    "change_rate": 0.3405,
+    "excess": 0.06792224943637848,
+    "excess_per_change": 0.19947797191300579,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3465,
+    "excess": 0.054963260889053345,
+    "excess_per_change": 0.15862412954993751,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.35325,
+    "excess": 0.03300953656435013,
+    "excess_per_change": 0.09344525566695011,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33525,
+    "excess": 0.08239792287349701,
+    "excess_per_change": 0.24578053056971516,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.345,
+    "excess": 0.07478896528482437,
+    "excess_per_change": 0.21677960952123007,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3405,
+    "excess": 0.0037942558992654085,
+    "excess_per_change": 0.011143189131469628,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.3465,
+    "excess": 0.005128591321408749,
+    "excess_per_change": 0.014801129354715004,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.35325,
+    "excess": 0.00525552686303854,
+    "excess_per_change": 0.014877641508955526,
+    "label": "unused"
+   }
+  ],
+  "ustc_malware|cnn|payload": [
+   {
+    "change_rate": 0.24474999999999997,
+    "excess": 0.07977525889873505,
+    "excess_per_change": 0.32594589948410646,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26,
+    "excess": 0.08296679705381393,
+    "excess_per_change": 0.319103065591592,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.2425,
+    "excess": 0.06957962363958359,
+    "excess_per_change": 0.28692628304982926,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.251,
+    "excess": 0.07451118528842926,
+    "excess_per_change": 0.29685731190609266,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.25725000000000003,
+    "excess": 0.07915908098220825,
+    "excess_per_change": 0.3077126568793323,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.24474999999999997,
+    "excess": 0.054182130843400955,
+    "excess_per_change": 0.22137744981982008,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26,
+    "excess": 0.055528007447719574,
+    "excess_per_change": 0.21356925941430605,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.2425,
+    "excess": 0.04778454452753067,
+    "excess_per_change": 0.19704966815476566,
+    "label": "necessary"
+   }
+  ],
+  "ustc_malware|rf|ip.flags": [
+   {
+    "change_rate": 0.3405,
+    "excess": 0.09923166890707118,
+    "excess_per_change": 0.2914292772601209,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3465,
+    "excess": 0.10961951552973523,
+    "excess_per_change": 0.3163622381810541,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.35325,
+    "excess": 0.11393527303512532,
+    "excess_per_change": 0.32253438934218065,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.33525,
+    "excess": 0.09944825898856027,
+    "excess_per_change": 0.2966391021284423,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.345,
+    "excess": 0.10707464667724767,
+    "excess_per_change": 0.31036129471665996,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3405,
+    "excess": 0.07129810819291213,
+    "excess_per_change": 0.20939238823175366,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3465,
+    "excess": 0.07443571585554801,
+    "excess_per_change": 0.21482169078080235,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.35325,
+    "excess": 0.06651299132898536,
+    "excess_per_change": 0.18828872279967546,
+    "label": "necessary"
+   }
+  ],
+  "ustc_malware|rf|payload": [
+   {
+    "change_rate": 0.24474999999999997,
+    "excess": 0.0604319059858188,
+    "excess_per_change": 0.24691279258761517,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26,
+    "excess": 0.061114433303149626,
+    "excess_per_change": 0.23505551270442163,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.2425,
+    "excess": 0.0599176453310797,
+    "excess_per_change": 0.24708307353022557,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.251,
+    "excess": 0.05799478981372106,
+    "excess_per_change": 0.23105493949689665,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.25725000000000003,
+    "excess": 0.06219153737908959,
+    "excess_per_change": 0.24175524734339973,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.24474999999999997,
+    "excess": 0.04527438055306623,
+    "excess_per_change": 0.1849821473056843,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.26,
+    "excess": 0.04036248407759005,
+    "excess_per_change": 0.15524032337534635,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.2425,
+    "excess": 0.03921040439686792,
+    "excess_per_change": 0.16169238926543472,
+    "label": "necessary"
+   }
+  ],
+  "ustc_malware|xgb|ip.flags": [
+   {
+    "change_rate": 0.3405,
+    "excess": 0.02099476382136345,
+    "excess_per_change": 0.061658630899745805,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.3465,
+    "excess": 0.03482280299067497,
+    "excess_per_change": 0.10049870992979791,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.35325,
+    "excess": 0.021351227536797523,
+    "excess_per_change": 0.060442257712094896,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.33525,
+    "excess": 0.027841145172715187,
+    "excess_per_change": 0.08304592146969482,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.345,
+    "excess": 0.01833086833357811,
+    "excess_per_change": 0.053132951691530754,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.3405,
+    "excess": 0.008705602958798409,
+    "excess_per_change": 0.025567115884870508,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.3465,
+    "excess": 0.007620437536388636,
+    "excess_per_change": 0.021992604722622325,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.35325,
+    "excess": 0.004042366985231638,
+    "excess_per_change": 0.011443360184661395,
+    "label": "unused"
+   }
+  ],
+  "ustc_malware|xgb|payload": [
+   {
+    "change_rate": 0.24474999999999997,
+    "excess": 0.010877824388444424,
+    "excess_per_change": 0.04444463488639193,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.26,
+    "excess": 0.009776278398931026,
+    "excess_per_change": 0.03760107076511933,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.2425,
+    "excess": 0.01024368405342102,
+    "excess_per_change": 0.04224199609658153,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.251,
+    "excess": 0.009484075009822845,
+    "excess_per_change": 0.03778515940168464,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.25725000000000003,
+    "excess": 0.012176360934972763,
+    "excess_per_change": 0.04733279275013707,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.24474999999999997,
+    "excess": 0.008677301928400993,
+    "excess_per_change": 0.03545373617324206,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.26,
+    "excess": 0.005479221232235432,
+    "excess_per_change": 0.02107392781629012,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.2425,
+    "excess": 0.006528984755277634,
+    "excess_per_change": 0.026923648475371684,
+    "label": "unused"
+   }
+  ],
+  "vnat_apps|cnn|ip.tos": [
+   {
+    "change_rate": 0.359,
+    "excess": 0.00012202432844787836,
+    "excess_per_change": 0.0003399006363450651,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36374999999999996,
+    "excess": 2.880240572267212e-05,
+    "excess_per_change": 7.918187140253505e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36275,
+    "excess": 2.0314364519435912e-05,
+    "excess_per_change": 5.600100487783849e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.37175,
+    "excess": 7.908464613137767e-05,
+    "excess_per_change": 0.00021273610257263663,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.35975,
+    "excess": 2.555281935201492e-05,
+    "excess_per_change": 7.102937971373154e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.359,
+    "excess": 3.355464968990418e-06,
+    "excess_per_change": 9.346699077967738e-06,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36374999999999996,
+    "excess": 2.2839094526716508e-05,
+    "excess_per_change": 6.278788873324126e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36275,
+    "excess": 1.5859549762353709e-07,
+    "excess_per_change": 4.3720330151216285e-07,
+    "label": "unused"
+   }
+  ],
+  "vnat_apps|cnn|ip.ttl": [
+   {
+    "change_rate": 0.38275,
+    "excess": 0.005528959445655346,
+    "excess_per_change": 0.014445354528165503,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36324999999999996,
+    "excess": 0.012488807551562786,
+    "excess_per_change": 0.034380750314006295,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.3845,
+    "excess": 0.0038431789726018906,
+    "excess_per_change": 0.009995263907937297,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38049999999999995,
+    "excess": 0.00937686301767826,
+    "excess_per_change": 0.024643529612820663,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.37075,
+    "excess": 0.008600031025707722,
+    "excess_per_change": 0.023196307554167826,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.38275,
+    "excess": 0.007793118245899677,
+    "excess_per_change": 0.02036085759869282,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.36324999999999996,
+    "excess": 0.005424498580396175,
+    "excess_per_change": 0.014933237661104408,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.3845,
+    "excess": 0.006869745906442404,
+    "excess_per_change": 0.017866699366560216,
+    "label": "unused"
+   }
+  ],
+  "vnat_apps|cnn|tcp.flags": [
+   {
+    "change_rate": 0.44825,
+    "excess": 0.000259128340985626,
+    "excess_per_change": 0.000578088881172618,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45299999999999996,
+    "excess": 7.347487553488463e-05,
+    "excess_per_change": 0.00016219619323374092,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.46025,
+    "excess": 0.00034697854425758123,
+    "excess_per_change": 0.0007538914595493346,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.441,
+    "excess": 0.0004889630363322794,
+    "excess_per_change": 0.0011087597195743298,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45124999999999993,
+    "excess": 0.00026209402130916715,
+    "excess_per_change": 0.0005808177757543871,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.44825,
+    "excess": 2.5661380277597345e-05,
+    "excess_per_change": 5.7247920306965634e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45299999999999996,
+    "excess": 8.358401100849733e-05,
+    "excess_per_change": 0.0001845121655816718,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.46025,
+    "excess": 4.05595637857914e-05,
+    "excess_per_change": 8.812507069156197e-05,
+    "label": "unused"
+   }
+  ],
+  "vnat_apps|rf|ip.tos": [
+   {
+    "change_rate": 0.359,
+    "excess": 0.11267212558742686,
+    "excess_per_change": 0.3138499319984035,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36374999999999996,
+    "excess": 0.11092426776002111,
+    "excess_per_change": 0.30494644057737763,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36275,
+    "excess": 0.10441775430985625,
+    "excess_per_change": 0.28785045984798413,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.37175,
+    "excess": 0.10384367124226827,
+    "excess_per_change": 0.27933738061134705,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.35975,
+    "excess": 0.09529650010451454,
+    "excess_per_change": 0.26489645616265334,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.359,
+    "excess": 0.05859992758298932,
+    "excess_per_change": 0.16323099605289504,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36374999999999996,
+    "excess": 0.05316189516045468,
+    "excess_per_change": 0.14614953996001287,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36275,
+    "excess": 0.04964405580904914,
+    "excess_per_change": 0.1368547368960693,
+    "label": "necessary"
+   }
+  ],
+  "vnat_apps|rf|ip.ttl": [
+   {
+    "change_rate": 0.38275,
+    "excess": 0.1782350103192492,
+    "excess_per_change": 0.4656695240215525,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36324999999999996,
+    "excess": 0.17621256857609907,
+    "excess_per_change": 0.4850999823154827,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3845,
+    "excess": 0.17747853067957767,
+    "excess_per_change": 0.4615826545632709,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38049999999999995,
+    "excess": 0.17439340186727742,
+    "excess_per_change": 0.45832694314658984,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.37075,
+    "excess": 0.18612842784529757,
+    "excess_per_change": 0.5020321722057924,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38275,
+    "excess": 0.1472768898688301,
+    "excess_per_change": 0.3847861263718618,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36324999999999996,
+    "excess": 0.132031560953113,
+    "excess_per_change": 0.3634729826651425,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3845,
+    "excess": 0.14020249159969875,
+    "excess_per_change": 0.3646358689198927,
+    "label": "necessary"
+   }
+  ],
+  "vnat_apps|rf|tcp.flags": [
+   {
+    "change_rate": 0.44825,
+    "excess": 0.02223344413383786,
+    "excess_per_change": 0.04960054463767509,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.45299999999999996,
+    "excess": 0.020958431940188312,
+    "excess_per_change": 0.04626585417260114,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.46025,
+    "excess": 0.02366132486926121,
+    "excess_per_change": 0.051409722692582746,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.441,
+    "excess": 0.016347542891836285,
+    "excess_per_change": 0.03706925825813216,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45124999999999993,
+    "excess": 0.020065767511863827,
+    "excess_per_change": 0.044467074818534805,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.44825,
+    "excess": 0.0032125776967103885,
+    "excess_per_change": 0.007166932954178223,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45299999999999996,
+    "excess": 0.004123377859711665,
+    "excess_per_change": 0.009102379381261953,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.46025,
+    "excess": 0.0062715971113591175,
+    "excess_per_change": 0.013626501056728121,
+    "label": "unused"
+   }
+  ],
+  "vnat_apps|xgb|ip.tos": [
+   {
+    "change_rate": 0.359,
+    "excess": 0.08496812731027603,
+    "excess_per_change": 0.23668002036288588,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36374999999999996,
+    "excess": 0.10179886966943741,
+    "excess_per_change": 0.2798594355173537,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36275,
+    "excess": 0.08648806065320969,
+    "excess_per_change": 0.23842332364771793,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.37175,
+    "excess": 0.09942685067653656,
+    "excess_per_change": 0.2674562223982153,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.35975,
+    "excess": 0.09819673001766205,
+    "excess_per_change": 0.27295824883297304,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.359,
+    "excess": 0.08889087289571762,
+    "excess_per_change": 0.24760688828890703,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36374999999999996,
+    "excess": 0.08855386078357697,
+    "excess_per_change": 0.24344703995485079,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36275,
+    "excess": 0.08289125561714172,
+    "excess_per_change": 0.22850794105345754,
+    "label": "necessary"
+   }
+  ],
+  "vnat_apps|xgb|ip.ttl": [
+   {
+    "change_rate": 0.38275,
+    "excess": 0.19357459247112274,
+    "excess_per_change": 0.5057468124653762,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36324999999999996,
+    "excess": 0.21687304973602295,
+    "excess_per_change": 0.5970352367130708,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3845,
+    "excess": 0.21303808689117432,
+    "excess_per_change": 0.5540652454907005,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38049999999999995,
+    "excess": 0.22366046905517578,
+    "excess_per_change": 0.5878067517875842,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.37075,
+    "excess": 0.21297228336334229,
+    "excess_per_change": 0.574436367804025,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.38275,
+    "excess": 0.18856680393218994,
+    "excess_per_change": 0.49266310628919646,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.36324999999999996,
+    "excess": 0.20668569207191467,
+    "excess_per_change": 0.568990205290887,
+    "label": "necessary"
+   },
+   {
+    "change_rate": 0.3845,
+    "excess": 0.1942938268184662,
+    "excess_per_change": 0.5053155443913294,
+    "label": "necessary"
+   }
+  ],
+  "vnat_apps|xgb|tcp.flags": [
+   {
+    "change_rate": 0.44825,
+    "excess": 4.2002742702607065e-05,
+    "excess_per_change": 9.37038320192015e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45299999999999996,
+    "excess": 5.031008186051622e-05,
+    "excess_per_change": 0.00011105978335654796,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.46025,
+    "excess": 0.00014942159759812057,
+    "excess_per_change": 0.00032465311808391217,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.441,
+    "excess": 0.00018698154599405825,
+    "excess_per_change": 0.0004239944353606763,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45124999999999993,
+    "excess": 0.00010624372953316197,
+    "excess_per_change": 0.00023544316794052518,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.44825,
+    "excess": 1.8855989765143022e-05,
+    "excess_per_change": 4.2065788656203065e-05,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.45299999999999996,
+    "excess": 0.00011075197107857093,
+    "excess_per_change": 0.0002444855873699138,
+    "label": "unused"
+   },
+   {
+    "change_rate": 0.46025,
+    "excess": 0.00014421656669583172,
+    "excess_per_change": 0.0003133439797845339,
+    "label": "unused"
+   }
+  ]
+ },
+ "splits": {
+  "iscx2": {
+   "classes": [
+    "facebook",
+    "ftps"
+   ],
+   "split": {
+    "0": {
+     "flows": 198,
+     "train_flows": 139,
+     "train_share": 0.7
+    },
+    "1": {
+     "flows": 94,
+     "train_flows": 66,
+     "train_share": 0.7
+    }
+   },
+   "data": {
+    "facebook": {
+     "tcp_packets_scanned": 26468,
+     "flows": 198,
+     "label": 0,
+     "sampled": 5000,
+     "flows_sampled": 198,
+     "largest_flow_share": 0.05
+    },
+    "ftps": {
+     "tcp_packets_scanned": 191156,
+     "flows": 97,
+     "label": 1,
+     "sampled": 5000,
+     "flows_sampled": 94,
+     "largest_flow_share": 0.05
+    }
+   }
+  },
+  "iscx_nonvpn_apps": {
+   "classes": [
+    "facebook",
+    "hangouts",
+    "skype",
+    "email",
+    "ftps",
+    "sftp",
+    "scp",
+    "netflix",
+    "spotify",
+    "vimeo",
+    "youtube"
+   ],
+   "split": {
+    "0": {
+     "flows": 84,
+     "train_flows": 59,
+     "train_share": 0.699
+    },
+    "1": {
+     "flows": 48,
+     "train_flows": 34,
+     "train_share": 0.698
+    },
+    "2": {
+     "flows": 160,
+     "train_flows": 112,
+     "train_share": 0.7
+    },
+    "3": {
+     "flows": 239,
+     "train_flows": 167,
+     "train_share": 0.7
+    },
+    "4": {
+     "flows": 50,
+     "train_flows": 35,
+     "train_share": 0.7
+    },
+    "5": {
+     "flows": 66,
+     "train_flows": 46,
+     "train_share": 0.702
+    },
+    "6": {
+     "flows": 151,
+     "train_flows": 106,
+     "train_share": 0.703
+    },
+    "7": {
+     "flows": 191,
+     "train_flows": 134,
+     "train_share": 0.7
+    },
+    "8": {
+     "flows": 108,
+     "train_flows": 76,
+     "train_share": 0.701
+    },
+    "9": {
+     "flows": 243,
+     "train_flows": 170,
+     "train_share": 0.698
+    },
+    "10": {
+     "flows": 229,
+     "train_flows": 160,
+     "train_share": 0.701
+    }
+   },
+   "data": {
+    "facebook": {
+     "tcp_packets_scanned": 7563,
+     "flows": 84,
+     "label": 0,
+     "sampled": 1913,
+     "flows_sampled": 84,
+     "largest_flow_share": 0.052
+    },
+    "hangouts": {
+     "tcp_packets_scanned": 787,
+     "flows": 48,
+     "label": 1,
+     "sampled": 787,
+     "flows_sampled": 48,
+     "largest_flow_share": 0.105
+    },
+    "skype": {
+     "tcp_packets_scanned": 33764,
+     "flows": 165,
+     "label": 2,
+     "sampled": 2000,
+     "flows_sampled": 160,
+     "largest_flow_share": 0.05
+    },
+    "email": {
+     "tcp_packets_scanned": 17578,
+     "flows": 247,
+     "label": 3,
+     "sampled": 2000,
+     "flows_sampled": 239,
+     "largest_flow_share": 0.05
+    },
+    "ftps": {
+     "tcp_packets_scanned": 986076,
+     "flows": 69,
+     "label": 4,
+     "sampled": 2000,
+     "flows_sampled": 50,
+     "largest_flow_share": 0.05
+    },
+    "sftp": {
+     "tcp_packets_scanned": 816707,
+     "flows": 66,
+     "label": 5,
+     "sampled": 2000,
+     "flows_sampled": 66,
+     "largest_flow_share": 0.05
+    },
+    "scp": {
+     "tcp_packets_scanned": 805103,
+     "flows": 1175,
+     "label": 6,
+     "sampled": 2000,
+     "flows_sampled": 151,
+     "largest_flow_share": 0.05
+    },
+    "netflix": {
+     "tcp_packets_scanned": 299036,
+     "flows": 200,
+     "label": 7,
+     "sampled": 2000,
+     "flows_sampled": 191,
+     "largest_flow_share": 0.05
+    },
+    "spotify": {
+     "tcp_packets_scanned": 40499,
+     "flows": 120,
+     "label": 8,
+     "sampled": 2000,
+     "flows_sampled": 108,
+     "largest_flow_share": 0.05
+    },
+    "vimeo": {
+     "tcp_packets_scanned": 145994,
+     "flows": 267,
+     "label": 9,
+     "sampled": 2000,
+     "flows_sampled": 243,
+     "largest_flow_share": 0.05
+    },
+    "youtube": {
+     "tcp_packets_scanned": 251003,
+     "flows": 449,
+     "label": 10,
+     "sampled": 2000,
+     "flows_sampled": 229,
+     "largest_flow_share": 0.05
+    }
+   }
+  },
+  "iscx_vpn_apps": {
+   "classes": [
+    "facebook",
+    "ftps",
+    "sftp",
+    "netflix",
+    "vimeo",
+    "youtube",
+    "spotify",
+    "email",
+    "bittorrent"
+   ],
+   "split": {
+    "0": {
+     "flows": 192,
+     "train_flows": 134,
+     "train_share": 0.702
+    },
+    "1": {
+     "flows": 88,
+     "train_flows": 62,
+     "train_share": 0.7
+    },
+    "2": {
+     "flows": 11,
+     "train_flows": 8,
+     "train_share": 0.68
+    },
+    "3": {
+     "flows": 96,
+     "train_flows": 67,
+     "train_share": 0.702
+    },
+    "4": {
+     "flows": 93,
+     "train_flows": 65,
+     "train_share": 0.697
+    },
+    "5": {
+     "flows": 63,
+     "train_flows": 44,
+     "train_share": 0.703
+    },
+    "6": {
+     "flows": 69,
+     "train_flows": 48,
+     "train_share": 0.701
+    },
+    "7": {
+     "flows": 143,
+     "train_flows": 100,
+     "train_share": 0.695
+    },
+    "8": {
+     "flows": 182,
+     "train_flows": 127,
+     "train_share": 0.701
+    }
+   },
+   "data": {
+    "facebook": {
+     "tcp_packets_scanned": 26468,
+     "flows": 198,
+     "label": 0,
+     "sampled": 2000,
+     "flows_sampled": 192,
+     "largest_flow_share": 0.05
+    },
+    "ftps": {
+     "tcp_packets_scanned": 191156,
+     "flows": 97,
+     "label": 1,
+     "sampled": 2000,
+     "flows_sampled": 88,
+     "largest_flow_share": 0.05
+    },
+    "sftp": {
+     "tcp_packets_scanned": 111017,
+     "flows": 11,
+     "label": 2,
+     "sampled": 644,
+     "flows_sampled": 11,
+     "largest_flow_share": 0.155
+    },
+    "netflix": {
+     "tcp_packets_scanned": 399884,
+     "flows": 96,
+     "label": 3,
+     "sampled": 2000,
+     "flows_sampled": 96,
+     "largest_flow_share": 0.05
+    },
+    "vimeo": {
+     "tcp_packets_scanned": 319692,
+     "flows": 93,
+     "label": 4,
+     "sampled": 1999,
+     "flows_sampled": 93,
+     "largest_flow_share": 0.05
+    },
+    "youtube": {
+     "tcp_packets_scanned": 206752,
+     "flows": 116,
+     "label": 5,
+     "sampled": 2000,
+     "flows_sampled": 63,
+     "largest_flow_share": 0.05
+    },
+    "spotify": {
+     "tcp_packets_scanned": 115309,
+     "flows": 69,
+     "label": 6,
+     "sampled": 1919,
+     "flows_sampled": 69,
+     "largest_flow_share": 0.052
+    },
+    "email": {
+     "tcp_packets_scanned": 21248,
+     "flows": 143,
+     "label": 7,
+     "sampled": 2000,
+     "flows_sampled": 143,
+     "largest_flow_share": 0.05
+    },
+    "bittorrent": {
+     "tcp_packets_scanned": 394473,
+     "flows": 225,
+     "label": 8,
+     "sampled": 2000,
+     "flows_sampled": 182,
+     "largest_flow_share": 0.028
+    }
+   }
+  },
+  "ustc2": {
+   "classes": [
+    "Miuref",
+    "Geodo"
+   ],
+   "split": {
+    "0": {
+     "flows": 3912,
+     "train_flows": 2738,
+     "train_share": 0.7
+    },
+    "1": {
+     "flows": 4560,
+     "train_flows": 3192,
+     "train_share": 0.7
+    }
+   },
+   "data": {
+    "Miuref": {
+     "tcp_packets_scanned": 72565,
+     "flows": 13426,
+     "label": 0,
+     "sampled": 5000,
+     "flows_sampled": 3912,
+     "largest_flow_share": 0.001
+    },
+    "Geodo": {
+     "tcp_packets_scanned": 166864,
+     "flows": 40278,
+     "label": 1,
+     "sampled": 5000,
+     "flows_sampled": 4560,
+     "largest_flow_share": 0.003
+    }
+   }
+  },
+  "ustc_all": {
+   "classes": [
+    "Cridex",
+    "Geodo",
+    "Htbot",
+    "Miuref",
+    "Neris",
+    "Nsis-ay",
+    "Shifu",
+    "Virut",
+    "Zeus",
+    "BitTorrent",
+    "FTP",
+    "Gmail",
+    "MySQL",
+    "Outlook",
+    "Skype",
+    "SMB",
+    "Weibo",
+    "WorldOfWarcraft"
+   ],
+   "split": {
+    "0": {
+     "flows": 968,
+     "train_flows": 678,
+     "train_share": 0.7
+    },
+    "1": {
+     "flows": 969,
+     "train_flows": 678,
+     "train_share": 0.7
+    },
+    "2": {
+     "flows": 597,
+     "train_flows": 418,
+     "train_share": 0.7
+    },
+    "3": {
+     "flows": 941,
+     "train_flows": 659,
+     "train_share": 0.7
+    },
+    "4": {
+     "flows": 764,
+     "train_flows": 535,
+     "train_share": 0.699
+    },
+    "5": {
+     "flows": 213,
+     "train_flows": 149,
+     "train_share": 0.7
+    },
+    "6": {
+     "flows": 305,
+     "train_flows": 214,
+     "train_share": 0.7
+    },
+    "7": {
+     "flows": 920,
+     "train_flows": 644,
+     "train_share": 0.7
+    },
+    "8": {
+     "flows": 838,
+     "train_flows": 587,
+     "train_share": 0.7
+    },
+    "9": {
+     "flows": 965,
+     "train_flows": 676,
+     "train_share": 0.7
+    },
+    "10": {
+     "flows": 989,
+     "train_flows": 692,
+     "train_share": 0.7
+    },
+    "11": {
+     "flows": 948,
+     "train_flows": 664,
+     "train_share": 0.7
+    },
+    "12": {
+     "flows": 993,
+     "train_flows": 695,
+     "train_share": 0.7
+    },
+    "13": {
+     "flows": 968,
+     "train_flows": 678,
+     "train_share": 0.7
+    },
+    "14": {
+     "flows": 957,
+     "train_flows": 670,
+     "train_share": 0.7
+    },
+    "15": {
+     "flows": 971,
+     "train_flows": 680,
+     "train_share": 0.7
+    },
+    "16": {
+     "flows": 978,
+     "train_flows": 685,
+     "train_share": 0.7
+    },
+    "17": {
+     "flows": 942,
+     "train_flows": 659,
+     "train_share": 0.7
+    }
+   },
+   "data": {
+    "Cridex": {
+     "tcp_packets_scanned": 389938,
+     "flows": 16378,
+     "label": 0,
+     "sampled": 1000,
+     "flows_sampled": 968,
+     "largest_flow_share": 0.002
+    },
+    "Geodo": {
+     "tcp_packets_scanned": 166864,
+     "flows": 40278,
+     "label": 1,
+     "sampled": 1000,
+     "flows_sampled": 969,
+     "largest_flow_share": 0.004
+    },
+    "Htbot": {
+     "tcp_packets_scanned": 160224,
+     "flows": 4689,
+     "label": 2,
+     "sampled": 1000,
+     "flows_sampled": 597,
+     "largest_flow_share": 0.031
+    },
+    "Miuref": {
+     "tcp_packets_scanned": 72565,
+     "flows": 13426,
+     "label": 3,
+     "sampled": 1000,
+     "flows_sampled": 941,
+     "largest_flow_share": 0.003
+    },
+    "Neris": {
+     "tcp_packets_scanned": 311249,
+     "flows": 23278,
+     "label": 4,
+     "sampled": 1000,
+     "flows_sampled": 764,
+     "largest_flow_share": 0.05
+    },
+    "Nsis-ay": {
+     "tcp_packets_scanned": 59290,
+     "flows": 370,
+     "label": 5,
+     "sampled": 1000,
+     "flows_sampled": 213,
+     "largest_flow_share": 0.05
+    },
+    "Shifu": {
+     "tcp_packets_scanned": 4474,
+     "flows": 329,
+     "label": 6,
+     "sampled": 1000,
+     "flows_sampled": 305,
+     "largest_flow_share": 0.012
+    },
+    "Tinba": {
+     "tcp_packets_scanned": 0,
+     "flows": 0,
+     "flows_after_cap": 0,
+     "packets_after_cap": 0,
+     "dropped": true
+    },
+    "Virut": {
+     "tcp_packets_scanned": 374591,
+     "flows": 26379,
+     "label": 7,
+     "sampled": 1000,
+     "flows_sampled": 920,
+     "largest_flow_share": 0.004
+    },
+    "Zeus": {
+     "tcp_packets_scanned": 63614,
+     "flows": 5780,
+     "label": 8,
+     "sampled": 1000,
+     "flows_sampled": 838,
+     "largest_flow_share": 0.041
+    },
+    "BitTorrent": {
+     "tcp_packets_scanned": 15000,
+     "flows": 7517,
+     "label": 9,
+     "sampled": 1000,
+     "flows_sampled": 965,
+     "largest_flow_share": 0.002
+    },
+    "Facetime": {
+     "tcp_packets_scanned": 0,
+     "flows": 0,
+     "flows_after_cap": 0,
+     "packets_after_cap": 0,
+     "dropped": true
+    },
+    "FTP": {
+     "tcp_packets_scanned": 347702,
+     "flows": 94886,
+     "label": 10,
+     "sampled": 1000,
+     "flows_sampled": 989,
+     "largest_flow_share": 0.002
+    },
+    "Gmail": {
+     "tcp_packets_scanned": 25000,
+     "flows": 8629,
+     "label": 11,
+     "sampled": 1000,
+     "flows_sampled": 948,
+     "largest_flow_share": 0.002
+    },
+    "MySQL": {
+     "tcp_packets_scanned": 186109,
+     "flows": 79141,
+     "label": 12,
+     "sampled": 1000,
+     "flows_sampled": 993,
+     "largest_flow_share": 0.002
+    },
+    "Outlook": {
+     "tcp_packets_scanned": 15000,
+     "flows": 7524,
+     "label": 13,
+     "sampled": 1000,
+     "flows_sampled": 968,
+     "largest_flow_share": 0.002
+    },
+    "Skype": {
+     "tcp_packets_scanned": 12000,
+     "flows": 6321,
+     "label": 14,
+     "sampled": 1000,
+     "flows_sampled": 957,
+     "largest_flow_share": 0.002
+    },
+    "SMB": {
+     "tcp_packets_scanned": 553566,
+     "flows": 23118,
+     "label": 15,
+     "sampled": 1000,
+     "flows_sampled": 971,
+     "largest_flow_share": 0.003
+    },
+    "Weibo": {
+     "tcp_packets_scanned": 853991,
+     "flows": 28210,
+     "label": 16,
+     "sampled": 1000,
+     "flows_sampled": 978,
+     "largest_flow_share": 0.002
+    },
+    "WorldOfWarcraft": {
+     "tcp_packets_scanned": 140000,
+     "flows": 7883,
+     "label": 17,
+     "sampled": 1000,
+     "flows_sampled": 942,
+     "largest_flow_share": 0.003
+    }
+   }
+  },
+  "ustc_malware": {
+   "classes": [
+    "Cridex",
+    "Geodo",
+    "Htbot",
+    "Miuref",
+    "Neris",
+    "Nsis-ay",
+    "Shifu",
+    "Virut",
+    "Zeus"
+   ],
+   "split": {
+    "0": {
+     "flows": 1857,
+     "train_flows": 1300,
+     "train_share": 0.7
+    },
+    "1": {
+     "flows": 1925,
+     "train_flows": 1348,
+     "train_share": 0.7
+    },
+    "2": {
+     "flows": 1037,
+     "train_flows": 726,
+     "train_share": 0.699
+    },
+    "3": {
+     "flows": 1796,
+     "train_flows": 1257,
+     "train_share": 0.7
+    },
+    "4": {
+     "flows": 1438,
+     "train_flows": 1007,
+     "train_share": 0.7
+    },
+    "5": {
+     "flows": 281,
+     "train_flows": 197,
+     "train_share": 0.699
+    },
+    "6": {
+     "flows": 322,
+     "train_flows": 225,
+     "train_share": 0.7
+    },
+    "7": {
+     "flows": 1712,
+     "train_flows": 1198,
+     "train_share": 0.7
+    },
+    "8": {
+     "flows": 1503,
+     "train_flows": 1052,
+     "train_share": 0.7
+    }
+   },
+   "data": {
+    "Cridex": {
+     "tcp_packets_scanned": 389938,
+     "flows": 16378,
+     "label": 0,
+     "sampled": 2000,
+     "flows_sampled": 1857,
+     "largest_flow_share": 0.002
+    },
+    "Geodo": {
+     "tcp_packets_scanned": 166864,
+     "flows": 40278,
+     "label": 1,
+     "sampled": 2000,
+     "flows_sampled": 1925,
+     "largest_flow_share": 0.003
+    },
+    "Htbot": {
+     "tcp_packets_scanned": 160224,
+     "flows": 4689,
+     "label": 2,
+     "sampled": 2000,
+     "flows_sampled": 1037,
+     "largest_flow_share": 0.029
+    },
+    "Miuref": {
+     "tcp_packets_scanned": 72565,
+     "flows": 13426,
+     "label": 3,
+     "sampled": 2000,
+     "flows_sampled": 1796,
+     "largest_flow_share": 0.002
+    },
+    "Neris": {
+     "tcp_packets_scanned": 311249,
+     "flows": 23278,
+     "label": 4,
+     "sampled": 2000,
+     "flows_sampled": 1438,
+     "largest_flow_share": 0.05
+    },
+    "Nsis-ay": {
+     "tcp_packets_scanned": 59290,
+     "flows": 370,
+     "label": 5,
+     "sampled": 2000,
+     "flows_sampled": 281,
+     "largest_flow_share": 0.05
+    },
+    "Shifu": {
+     "tcp_packets_scanned": 4474,
+     "flows": 329,
+     "label": 6,
+     "sampled": 2000,
+     "flows_sampled": 322,
+     "largest_flow_share": 0.011
+    },
+    "Tinba": {
+     "tcp_packets_scanned": 0,
+     "flows": 0,
+     "flows_after_cap": 0,
+     "packets_after_cap": 0,
+     "dropped": true
+    },
+    "Virut": {
+     "tcp_packets_scanned": 374591,
+     "flows": 26379,
+     "label": 7,
+     "sampled": 2000,
+     "flows_sampled": 1712,
+     "largest_flow_share": 0.004
+    },
+    "Zeus": {
+     "tcp_packets_scanned": 63614,
+     "flows": 5780,
+     "label": 8,
+     "sampled": 2000,
+     "flows_sampled": 1503,
+     "largest_flow_share": 0.041
+    }
+   }
+  },
+  "vnat_apps": {
+   "classes": [
+    "ssh",
+    "rdp",
+    "scp",
+    "netflix",
+    "youtube",
+    "vimeo",
+    "skype"
+   ],
+   "split": {
+    "0": {
+     "flows": 560,
+     "train_flows": 392,
+     "train_share": 0.7
+    },
+    "1": {
+     "flows": 13,
+     "train_flows": 9,
+     "train_share": 0.695
+    },
+    "2": {
+     "flows": 26,
+     "train_flows": 18,
+     "train_share": 0.7
+    },
+    "3": {
+     "flows": 70,
+     "train_flows": 49,
+     "train_share": 0.705
+    },
+    "4": {
+     "flows": 155,
+     "train_flows": 108,
+     "train_share": 0.696
+    },
+    "5": {
+     "flows": 308,
+     "train_flows": 216,
+     "train_share": 0.701
+    },
+    "6": {
+     "flows": 635,
+     "train_flows": 444,
+     "train_share": 0.7
+    }
+   },
+   "data": {
+    "ssh": {
+     "tcp_packets_scanned": 47085,
+     "flows": 590,
+     "label": 0,
+     "sampled": 2000,
+     "flows_sampled": 560,
+     "largest_flow_share": 0.005
+    },
+    "rdp": {
+     "tcp_packets_scanned": 48362,
+     "flows": 13,
+     "label": 1,
+     "sampled": 691,
+     "flows_sampled": 13,
+     "largest_flow_share": 0.145
+    },
+    "sftp": {
+     "tcp_packets_scanned": 372859,
+     "flows": 9,
+     "flows_after_cap": 9,
+     "packets_after_cap": 789,
+     "dropped": true
+    },
+    "rsync": {
+     "tcp_packets_scanned": 0,
+     "flows": 0,
+     "flows_after_cap": 0,
+     "packets_after_cap": 0,
+     "dropped": true
+    },
+    "scp": {
+     "tcp_packets_scanned": 398468,
+     "flows": 26,
+     "label": 2,
+     "sampled": 2000,
+     "flows_sampled": 26,
+     "largest_flow_share": 0.05
+    },
+    "netflix": {
+     "tcp_packets_scanned": 240815,
+     "flows": 120,
+     "label": 3,
+     "sampled": 2000,
+     "flows_sampled": 70,
+     "largest_flow_share": 0.05
+    },
+    "youtube": {
+     "tcp_packets_scanned": 281187,
+     "flows": 276,
+     "label": 4,
+     "sampled": 2000,
+     "flows_sampled": 155,
+     "largest_flow_share": 0.05
+    },
+    "vimeo": {
+     "tcp_packets_scanned": 399972,
+     "flows": 739,
+     "label": 5,
+     "sampled": 2000,
+     "flows_sampled": 308,
+     "largest_flow_share": 0.05
+    },
+    "skype": {
+     "tcp_packets_scanned": 301910,
+     "flows": 773,
+     "label": 6,
+     "sampled": 2000,
+     "flows_sampled": 635,
+     "largest_flow_share": 0.05
+    }
+   }
+  }
+ }
+}

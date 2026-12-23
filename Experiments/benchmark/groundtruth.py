@@ -50,6 +50,49 @@ def _apply(packets, field_names, sampler):
     return out
 
 
+def _set_chk(dst, src):
+    """Copy the IP and TCP checksums of `src` into `dst` (in place); both are scapy packets."""
+    if IP in dst and IP in src:
+        dst[IP].chksum = src[IP].chksum
+    from scapy.all import TCP
+    if TCP in dst and TCP in src:
+        dst[TCP].chksum = src[TCP].chksum
+    return dst
+
+
+def _apply_ctrl(packets, field_names, sampler):
+    """do(field := resample) with two matched controls, for the checksum-path correction.
+
+    Returns (full, cs_only, direct, changed):
+      full     the PacketDO packet (field resampled, every dependent field recomputed; valid)
+      cs_only  the ORIGINAL packet carrying the checksums that `full` has: the part of the
+               intervention that reaches the model only through recomputed checksums
+      direct   `full` with the ORIGINAL checksums restored: the field's own bytes only
+      changed  bool array, whether the intervention changed the field's value in each packet
+    The sampler is consumed exactly as by `_apply`, so `full` equals `_apply`'s output.
+    """
+    full, cs, direct, changed = [], [], [], []
+    for pk in packets:
+        p = pk.copy()
+        touched, ch = False, False
+        for fn in field_names:
+            donor = sampler.draw(fn)
+            if donor is not None and F.field_present(p, fn):
+                before = F.REGISTRY[fn].get(p)
+                F.REGISTRY[fn].set(p, donor)
+                touched = True
+                ch = ch or (before != donor)
+        if touched:  # rebuilt even when the value is unchanged, exactly as in `_apply`
+            q = op._rebuild(p)
+            full.append(q)
+            cs.append(_set_chk(pk.copy(), q))
+            direct.append(_set_chk(q.copy(), pk))
+        else:
+            full.append(pk); cs.append(pk); direct.append(pk)
+        changed.append(ch)
+    return full, cs, direct, np.array(changed)
+
+
 def necessity(packets, y, evaluate, sampler, fields=CANDIDATE_FIELDS):
     base = evaluate(packets, y)
     N = {}
@@ -170,7 +213,7 @@ def redundancy(packets, y, evaluate, sampler, fields=CANDIDATE_FIELDS, suff_frac
     fraction is a disclosed parameter (default 0.5, i.e. a set must recover half the model's skill).
     """
     base = evaluate(packets, y)
-    chance = max(np.mean(y == 0), np.mean(y == 1))
+    chance = np.bincount(np.asarray(y)).max() / len(y)  # majority-class rate; equals the binary formula for 2 classes
     thresh = chance + suff_frac * (base - chance)
     pool = list(fields)
     sets = []

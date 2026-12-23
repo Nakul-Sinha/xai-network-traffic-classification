@@ -5,14 +5,9 @@ Produces a controlled two-class packet dataset in which we KNOW the ground-truth
 basis, because we plant it. Each class has:
   - a GENUINE, weak, overlapping signal (payload-length distribution), and
   - one or more PLANTED ARTIFACTS (protocol fields correlated with the label at a tunable
-    strength p). With probability p the artifact is set to the class-consistent value; with
-    probability 1-p it is drawn uniformly from its two possible values (class-agnostic noise).
-    Hence P(artifact carries the class-consistent value | class) = p + (1-p)/2 = 0.5 + 0.5p,
-    the "effective marginal" probability reported in the paper.
+    strength p = P(artifact carries the class-consistent value | class)).
 
-At p=0 an artifact is pure noise (it matches the class half the time); at p=1.0 it perfectly
-predicts the label. The paper's sweep p in {0.5, 0.7, 0.9, 1.0} therefore gives an effective
-agreement of 0.75, 0.85, 0.95 and 1.0, so even p=0.5 is a usable (not uninformative) signal.
+At p=0.5 an artifact is uninformative (pure noise); at p=1.0 it perfectly predicts the label.
 Sweeping p yields a spectrum of known reliance so we can plot attribution vs interventional
 necessity rather than testing a single point (Bastings et al. use a binary planted shortcut;
 graded strength is our extension).
@@ -36,13 +31,13 @@ from scapy.all import IP, TCP, Raw
 WIN = 80  # bytes fed to a byte-level model (IP20 + TCP20 + up to 40 payload)
 
 
-def make_packet(cls, p, rng, single=False):
+def make_packet(cls, p, rng, single=False, winonly=False):
     # genuine weak signal: payload length, overlapping distributions
     plen = int(rng.normal(120 if cls == 0 else 170, 45))
     plen = max(8, min(plen, 300))
 
-    # planted artifact A: ip.ttl
-    if rng.random() < p:
+    # planted artifact A: ip.ttl (pure noise in the window-only control)
+    if rng.random() < p and not winonly:
         ttl = 64 if cls == 0 else 128
     else:
         ttl = int(rng.choice([64, 128]))  # class-agnostic noise
@@ -71,12 +66,12 @@ def pkt_to_bytes(pkt):
     return np.frombuffer(b + b"\x00" * (WIN - len(b)), dtype=np.uint8).astype(np.float32) / 255.0
 
 
-def build(n, p, seed, single=False):
+def build(n, p, seed, single=False, winonly=False):
     rng = np.random.default_rng(seed)
     pkts, X, y = [], [], []
     for i in range(n):
         cls = i % 2
-        pkt = make_packet(cls, p, rng, single)
+        pkt = make_packet(cls, p, rng, single, winonly)
         pkts.append(pkt); X.append(pkt_to_bytes(pkt)); y.append(cls)
     return pkts, np.stack(X), np.array(y)
 

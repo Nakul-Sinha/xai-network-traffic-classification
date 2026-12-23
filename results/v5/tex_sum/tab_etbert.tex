@@ -1,0 +1,12 @@
+\begin{tabular}{@{}llccccccc@{}}
+\toprule
+Task & Input & acc. & chance & eff.-prop. rec. & Attention & Saliency & Integrated Gradients \\
+ & & & & & \multicolumn{3}{c}{$\FC$ / recall / AUROC} \\
+\midrule
+ISCX 2 & header, IPs masked & 1.00 & 0.69 & 0.44 & 0.63 / 0.36 / 0.62 & 0.52 / 0.61 / 0.74 & 0.30 / 0.83 / 0.97 \\
+ISCX 9 apps & header, IPs masked & 1.00 & 0.69 & 0.50 & 0.30 / 0.83 / 0.84 & 0.36 / 0.75 / 0.82 & 0.28 / 0.75 / 0.89 \\
+ISCX 9 apps & native & 0.98 & 0.83 & 1.00 & 0.33 / 1.00 / 1.00 & 0.74 / 1.00 / 0.87 & 0.50 / 1.00 / 1.00 \\
+USTC 2 & header, IPs masked & 0.99 & 0.73 & 0.78 & 0.36 / 1.00 / 1.00 & 0.61 / 1.00 / 0.98 & 0.11 / 1.00 / 1.00 \\
+USTC 9 fam. & header, IPs masked & 0.91 & 0.53 & 0.65 & 0.29 / 0.73 / 0.69 & 0.48 / 0.80 / 0.77 & 0.13 / 0.80 / 0.89 \\
+\bottomrule
+\end{tabular}

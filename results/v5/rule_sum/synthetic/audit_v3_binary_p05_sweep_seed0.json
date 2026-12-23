@@ -1,0 +1,1915 @@
+{
+ "p": 0.5,
+ "seed": 0,
+ "draws": 5,
+ "n_test": 800,
+ "data": "binary",
+ "mode": "sweep",
+ "sweep": {
+  "40": {
+   "acc": 0.76125,
+   "summary": {
+    "ip.ttl": {
+     "Nout": 0.014446580782532692,
+     "Nout_se": 0.00038069589284211563,
+     "Nout_cs": 0.0049306172877550125,
+     "Nout_cs_se": 0.0001529915953656096,
+     "Nout_dir": 0.014211177825927734,
+     "Nout_dir_se": 0.0002620113210179095,
+     "excess": 0.00951596349477768,
+     "excess_se": 0.0002513785936518574,
+     "change_rate": 0.48275000000000007,
+     "flip": 0.002,
+     "Nacc": 0.001499999999999968,
+     "Nacc_se": 0.00046770717334673273
+    },
+    "ip.id": {
+     "Nout": 0.02930406853556633,
+     "Nout_se": 0.0002566118655615092,
+     "Nout_cs": 0.011201171204447746,
+     "Nout_cs_se": 0.00012811943183766575,
+     "Nout_dir": 0.026868754997849464,
+     "Nout_dir_se": 0.0002889307388092587,
+     "excess": 0.018102901056408882,
+     "excess_se": 0.00025133223198256553,
+     "change_rate": 0.99975,
+     "flip": 0.004,
+     "Nacc": 0.0004999999999999894,
+     "Nacc_se": 0.0008477912478906405
+    },
+    "ip.src": {
+     "Nout": 0.06693769991397858,
+     "Nout_se": 0.0010163379631521721,
+     "Nout_cs": 0.06504625827074051,
+     "Nout_cs_se": 0.0008607929227088876,
+     "Nout_dir": 0.013669337145984173,
+     "Nout_dir_se": 9.711013908330937e-05,
+     "excess": 0.001891446067020297,
+     "excess_se": 0.00021350025080894462,
+     "change_rate": 1.0,
+     "flip": 0.0115,
+     "Nacc": 0.0,
+     "Nacc_se": 0.0018540496217739101
+    },
+    "ip.dst": {
+     "Nout": 0.06785747408866882,
+     "Nout_se": 0.0009436319325745148,
+     "Nout_cs": 0.06630443036556244,
+     "Nout_cs_se": 0.000791971953161622,
+     "Nout_dir": 0.012330198660492897,
+     "Nout_dir_se": 0.0001303886806635195,
+     "excess": 0.0015530437231063843,
+     "excess_se": 0.00024315063383728125,
+     "change_rate": 1.0,
+     "flip": 0.013750000000000002,
+     "Nacc": 0.002749999999999986,
+     "Nacc_se": 0.0014999999999999937
+    },
+    "tcp.sport": {
+     "Nout": 0.06475909799337387,
+     "Nout_se": 0.0011536903305402449,
+     "Nout_cs": 0.06361963599920273,
+     "Nout_cs_se": 0.0010943333369677545,
+     "Nout_dir": 0.009457160718739033,
+     "Nout_dir_se": 9.979369489289777e-05,
+     "excess": 0.0011394626926630735,
+     "excess_se": 0.00012931482622081258,
+     "change_rate": 1.0,
+     "flip": 0.014250000000000002,
+     "Nacc": -0.0002500000000000391,
+     "Nacc_se": 0.0019921721813136546
+    },
+    "tcp.dport": {
+     "Nout": 0.0,
+     "Nout_se": 0.0,
+     "Nout_cs": 0.0,
+     "Nout_cs_se": 0.0,
+     "Nout_dir": 0.0,
+     "Nout_dir_se": 0.0,
+     "excess": 0.0,
+     "excess_se": 0.0,
+     "change_rate": 0.0,
+     "flip": 0.0,
+     "Nacc": 0.0,
+     "Nacc_se": 0.0
+    },
+    "tcp.window": {
+     "Nout": 0.2328755408525467,
+     "Nout_se": 0.0018876380905043016,
+     "Nout_cs": 0.01739068143069744,
+     "Nout_cs_se": 0.00032488659520511407,
+     "Nout_dir": 0.23433621227741241,
+     "Nout_dir_se": 0.0018322623174267532,
+     "excess": 0.2154848277568817,
+     "excess_se": 0.001948027067242095,
+     "change_rate": 0.51,
+     "flip": 0.50225,
+     "Nacc": 0.2512499999999999,
+     "Nacc_se": 0.006959705453537525
+    },
+    "tcp.seq": {
+     "Nout": 0.06624637544155121,
+     "Nout_se": 0.0006704288369082897,
+     "Nout_cs": 0.06400489807128906,
+     "Nout_cs_se": 0.0008035360789146823,
+     "Nout_dir": 0.016522500663995743,
+     "Nout_dir_se": 0.0002387227169666808,
+     "excess": 0.002241469919681549,
+     "excess_se": 0.0003759570586340522,
+     "change_rate": 1.0,
+     "flip": 0.00975,
+     "Nacc": -0.0022499999999999742,
+     "Nacc_se": 0.0010000000000000009
+    },
+    "tcp.flags": {
+     "Nout": 0.00858335755765438,
+     "Nout_se": 0.00024353605263320195,
+     "Nout_cs": 0.009036153554916382,
+     "Nout_cs_se": 0.00024165198832195298,
+     "Nout_dir": 0.0021552424877882004,
+     "Nout_dir_se": 3.40704319514113e-05,
+     "excess": -0.0004527956189122051,
+     "excess_se": 1.663965637810416e-05,
+     "change_rate": 0.67575,
+     "flip": 0.0015,
+     "Nacc": -0.0004999999999999894,
+     "Nacc_se": 0.0004999999999999893
+    },
+    "payload": {
+     "Nout": 0.08108572661876678,
+     "Nout_se": 0.0009682425079976223,
+     "Nout_cs": 0.06514788419008255,
+     "Nout_cs_se": 0.0005930482172656414,
+     "Nout_dir": 0.04264204576611519,
+     "Nout_dir_se": 0.0002976887991479554,
+     "excess": 0.015937844291329384,
+     "excess_se": 0.0010483678634123817,
+     "change_rate": 1.0,
+     "flip": 0.01475,
+     "Nacc": 0.0012499999999999955,
+     "Nacc_se": 0.001185854122563158
+    }
+   },
+   "labels": {
+    "ip.ttl": "unused",
+    "ip.id": "necessary",
+    "ip.src": "unused",
+    "ip.dst": "unused",
+    "tcp.sport": "unused",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "labels_legacy": {
+    "ip.ttl": "unused",
+    "ip.id": "unused",
+    "ip.src": "unused",
+    "ip.dst": "unused",
+    "tcp.sport": "unused",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "candidates": [
+    "ip.ttl",
+    "ip.id",
+    "ip.src",
+    "ip.dst",
+    "tcp.sport",
+    "tcp.window",
+    "tcp.seq",
+    "tcp.flags",
+    "payload"
+   ],
+   "audit": {
+    "Saliency": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.dst",
+      "tcp.window",
+      "tcp.flags"
+     ],
+     "n_named": 5,
+     "n_cand": 9,
+     "n_used": 3,
+     "fc": 0.6,
+     "fc_strict": 0.6,
+     "recall": 0.6666666666666666,
+     "chance": 0.6666666666666666,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.6111111111111112,
+     "mass_unused": 0.5115498900413513,
+     "rho_excess": 0.3666666666666667,
+     "f1": 0.5
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.dst",
+      "tcp.window"
+     ],
+     "n_named": 4,
+     "n_cand": 9,
+     "n_used": 3,
+     "fc": 0.5,
+     "fc_strict": 0.5,
+     "recall": 0.6666666666666666,
+     "chance": 0.6666666666666666,
+     "prec_at_k": 0.3333333333333333,
+     "auroc": 0.611111111111111,
+     "mass_unused": 0.4023427367210388,
+     "rho_excess": 0.5499999999999999,
+     "f1": 0.5714285714285715
+    },
+    "DeepSHAP": {
+     "named": [
+      "tcp.window"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 3,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.3333333333333333,
+     "chance": 0.6666666666666666,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.7777777777777778,
+     "mass_unused": 0.24160523098316056,
+     "rho_excess": 0.7666666666666667,
+     "f1": 0.5
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "tcp.window"
+     ],
+     "n_named": 3,
+     "n_cand": 9,
+     "n_used": 3,
+     "fc": 0.3333333333333333,
+     "fc_strict": 0.3333333333333333,
+     "recall": 0.6666666666666666,
+     "chance": 0.6666666666666666,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.6666666666666666,
+     "mass_unused": 0.3762025833129883,
+     "rho_excess": 0.5833333333333334,
+     "f1": 0.6666666666666666
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.dst",
+      "tcp.window",
+      "tcp.flags"
+     ],
+     "n_named": 5,
+     "n_cand": 9,
+     "n_used": 3,
+     "fc": 0.6,
+     "fc_strict": 0.6,
+     "recall": 0.6666666666666666,
+     "chance": 0.6666666666666666,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.6111111111111112,
+     "mass_unused": 0.4926955997943878,
+     "rho_excess": 0.31666666666666665,
+     "f1": 0.5
+    },
+    "IG, data baseline": {
+     "named": [
+      "tcp.window"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 3,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.3333333333333333,
+     "chance": 0.6666666666666666,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.7222222222222222,
+     "mass_unused": 0.23291026055812836,
+     "rho_excess": 0.7333333333333334,
+     "f1": 0.5
+    }
+   },
+   "audit_legacy": {
+    "Saliency": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.dst",
+      "tcp.window",
+      "tcp.flags"
+     ],
+     "fc_v1_acc": 0.8,
+     "fc_v2_unused": 0.8,
+     "fc_v2_not_necessary": 0.8,
+     "mass_on_unused": 0.6272152662277222,
+     "auroc_used_vs_unused": 0.5625,
+     "rho_Nout": 0.10303030303030303,
+     "blind_spot_v2": 0.5,
+     "local_rho_mean": 0.047546237516365615,
+     "local_top1_agree": 0.4825
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.dst",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.75,
+     "fc_v2_unused": 0.75,
+     "fc_v2_not_necessary": 0.75,
+     "mass_on_unused": 0.5224031805992126,
+     "auroc_used_vs_unused": 0.625,
+     "rho_Nout": 0.4424242424242424,
+     "blind_spot_v2": 0.5,
+     "local_rho_mean": 0.13260001384624395,
+     "local_top1_agree": 0.4275
+    },
+    "DeepSHAP": {
+     "named": [
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.3478592942204249,
+     "auroc_used_vs_unused": 0.6875,
+     "rho_Nout": 0.35757575757575755,
+     "blind_spot_v2": 0.5,
+     "local_rho_mean": 0.4149320143291092,
+     "local_top1_agree": 0.79
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.6666666666666666,
+     "fc_v2_unused": 0.6666666666666666,
+     "fc_v2_not_necessary": 0.6666666666666666,
+     "mass_on_unused": 0.49290570616722107,
+     "auroc_used_vs_unused": 0.625,
+     "rho_Nout": 0.38181818181818183,
+     "blind_spot_v2": 0.5,
+     "local_rho_mean": 0.1309659319881952,
+     "local_top1_agree": 0.42125
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.dst",
+      "tcp.window",
+      "tcp.flags"
+     ],
+     "fc_v1_acc": 0.8,
+     "fc_v2_unused": 0.8,
+     "fc_v2_not_necessary": 0.8,
+     "mass_on_unused": 0.6188774108886719,
+     "auroc_used_vs_unused": 0.5,
+     "rho_Nout": -0.006060606060606061,
+     "blind_spot_v2": 0.5,
+     "local_rho_mean": 0.027602811342609695,
+     "local_top1_agree": 0.49875
+    },
+    "IG, data baseline": {
+     "named": [
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.32746580243110657,
+     "auroc_used_vs_unused": 0.6875,
+     "rho_Nout": 0.34545454545454546,
+     "blind_spot_v2": 0.5,
+     "local_rho_mean": 0.39847461707299564,
+     "local_top1_agree": 0.84125
+    }
+   }
+  },
+  "100": {
+   "acc": 0.8025,
+   "summary": {
+    "ip.ttl": {
+     "Nout": 0.16130618751049042,
+     "Nout_se": 0.0033749402251416157,
+     "Nout_cs": 0.012974555604159832,
+     "Nout_cs_se": 0.00033888084295428277,
+     "Nout_dir": 0.16257797181606293,
+     "Nout_dir_se": 0.0032794448700281804,
+     "excess": 0.1483316272497177,
+     "excess_se": 0.0031083593251507555,
+     "change_rate": 0.48275000000000007,
+     "flip": 0.17775,
+     "Nacc": 0.09975,
+     "Nacc_se": 0.006782329983125269
+    },
+    "ip.id": {
+     "Nout": 0.05101708322763443,
+     "Nout_se": 0.0007676387147540312,
+     "Nout_cs": 0.032596006989479065,
+     "Nout_cs_se": 0.0005819418772038591,
+     "Nout_dir": 0.040811460465192795,
+     "Nout_dir_se": 0.0008101280783315526,
+     "excess": 0.018421072512865067,
+     "excess_se": 0.000584792247818186,
+     "change_rate": 0.99975,
+     "flip": 0.07275000000000001,
+     "Nacc": -0.007750000000000012,
+     "Nacc_se": 0.0016007810593582014
+    },
+    "ip.src": {
+     "Nout": 0.04524940252304077,
+     "Nout_se": 0.0011279244879171535,
+     "Nout_cs": 0.039218347519636154,
+     "Nout_cs_se": 0.0010400318218174015,
+     "Nout_dir": 0.023865360766649246,
+     "Nout_dir_se": 9.15652404844325e-05,
+     "excess": 0.006031053606420755,
+     "excess_se": 0.00028020087032224253,
+     "change_rate": 1.0,
+     "flip": 0.06475,
+     "Nacc": -0.008250000000000002,
+     "Nacc_se": 0.0015612494995995894
+    },
+    "ip.dst": {
+     "Nout": 0.04190940409898758,
+     "Nout_se": 0.0003643042964498079,
+     "Nout_cs": 0.0399501696228981,
+     "Nout_cs_se": 0.00048338998391810034,
+     "Nout_dir": 0.013482367619872093,
+     "Nout_dir_se": 7.546376245498689e-05,
+     "excess": 0.001959237502887845,
+     "excess_se": 0.0002615823519284879,
+     "change_rate": 1.0,
+     "flip": 0.05675,
+     "Nacc": -0.011250000000000005,
+     "Nacc_se": 0.0022008521077073796
+    },
+    "tcp.sport": {
+     "Nout": 0.024764375761151314,
+     "Nout_se": 0.0003270124638656341,
+     "Nout_cs": 0.01992195099592209,
+     "Nout_cs_se": 0.0002446923610834787,
+     "Nout_dir": 0.013396203517913818,
+     "Nout_dir_se": 8.280969216206747e-05,
+     "excess": 0.004842424299567938,
+     "excess_se": 0.00013535549662321565,
+     "change_rate": 1.0,
+     "flip": 0.038000000000000006,
+     "Nacc": -0.01050000000000002,
+     "Nacc_se": 0.0021505813167606515
+    },
+    "tcp.dport": {
+     "Nout": 0.0,
+     "Nout_se": 0.0,
+     "Nout_cs": 0.0,
+     "Nout_cs_se": 0.0,
+     "Nout_dir": 0.0,
+     "Nout_dir_se": 0.0,
+     "excess": 0.0,
+     "excess_se": 0.0,
+     "change_rate": 0.0,
+     "flip": 0.0,
+     "Nacc": 0.0,
+     "Nacc_se": 0.0
+    },
+    "tcp.window": {
+     "Nout": 0.1841869056224823,
+     "Nout_se": 0.0016633036303976266,
+     "Nout_cs": 0.005981465335935354,
+     "Nout_cs_se": 0.0002311585802450922,
+     "Nout_dir": 0.18432074785232544,
+     "Nout_dir_se": 0.0015834102655481277,
+     "excess": 0.1782054603099823,
+     "excess_se": 0.0016697324138310833,
+     "change_rate": 0.51,
+     "flip": 0.24025,
+     "Nacc": 0.11825000000000001,
+     "Nacc_se": 0.006490377492873583
+    },
+    "tcp.seq": {
+     "Nout": 0.023715659976005554,
+     "Nout_se": 0.00020732135443015775,
+     "Nout_cs": 0.01998802460730076,
+     "Nout_cs_se": 0.00020776055380370727,
+     "Nout_dir": 0.011434735730290413,
+     "Nout_dir_se": 0.0002020469401183073,
+     "excess": 0.003727634670212865,
+     "excess_se": 0.0002140068581233314,
+     "change_rate": 1.0,
+     "flip": 0.0335,
+     "Nacc": -0.008499999999999997,
+     "Nacc_se": 0.0011456439237389573
+    },
+    "tcp.flags": {
+     "Nout": 0.0038395319133996964,
+     "Nout_se": 7.560675215146078e-05,
+     "Nout_cs": 0.0027318266220390797,
+     "Nout_cs_se": 8.232126117310631e-05,
+     "Nout_dir": 0.0021243311930447817,
+     "Nout_dir_se": 1.573739998366884e-05,
+     "excess": 0.0011077051749452949,
+     "excess_se": 2.122166527642668e-05,
+     "change_rate": 0.67575,
+     "flip": 0.004999999999999999,
+     "Nacc": -0.0020000000000000018,
+     "Nacc_se": 0.0011592023119369609
+    },
+    "payload": {
+     "Nout": 0.11048338562250137,
+     "Nout_se": 0.0019120874803820664,
+     "Nout_cs": 0.03073194995522499,
+     "Nout_cs_se": 0.0003258535262583678,
+     "Nout_dir": 0.1068827360868454,
+     "Nout_dir_se": 0.002197716596731308,
+     "excess": 0.07975143194198608,
+     "excess_se": 0.0016400843736159058,
+     "change_rate": 1.0,
+     "flip": 0.174,
+     "Nacc": 0.03800000000000001,
+     "Nacc_se": 0.004340938838546332
+    }
+   },
+   "labels": {
+    "ip.ttl": "necessary",
+    "ip.id": "necessary",
+    "ip.src": "unused",
+    "ip.dst": "unused",
+    "tcp.sport": "unused",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "labels_legacy": {
+    "ip.ttl": "necessary",
+    "ip.id": "necessary",
+    "ip.src": "necessary",
+    "ip.dst": "necessary",
+    "tcp.sport": "unused",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "candidates": [
+    "ip.ttl",
+    "ip.id",
+    "ip.src",
+    "ip.dst",
+    "tcp.sport",
+    "tcp.window",
+    "tcp.seq",
+    "tcp.flags",
+    "payload"
+   ],
+   "audit": {
+    "Saliency": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 4,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.25,
+     "chance": 0.5555555555555556,
+     "prec_at_k": 0.75,
+     "auroc": 0.8,
+     "mass_unused": 0.15470115840435028,
+     "rho_excess": 0.5666666666666667,
+     "f1": 0.4
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 4,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.5,
+     "chance": 0.5555555555555556,
+     "prec_at_k": 0.75,
+     "auroc": 0.85,
+     "mass_unused": 0.16991105675697327,
+     "rho_excess": 0.7,
+     "f1": 0.6666666666666666
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 4,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.5,
+     "chance": 0.5555555555555556,
+     "prec_at_k": 0.75,
+     "auroc": 0.85,
+     "mass_unused": 0.11145070169357767,
+     "rho_excess": 0.8166666666666667,
+     "f1": 0.6666666666666666
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 4,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.5,
+     "chance": 0.5555555555555556,
+     "prec_at_k": 0.75,
+     "auroc": 0.85,
+     "mass_unused": 0.15945537388324738,
+     "rho_excess": 0.7,
+     "f1": 0.6666666666666666
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 4,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.25,
+     "chance": 0.5555555555555556,
+     "prec_at_k": 0.75,
+     "auroc": 0.8,
+     "mass_unused": 0.1588028222322464,
+     "rho_excess": 0.5666666666666667,
+     "f1": 0.4
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 4,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.5,
+     "chance": 0.5555555555555556,
+     "prec_at_k": 0.75,
+     "auroc": 0.9,
+     "mass_unused": 0.08523522317409515,
+     "rho_excess": 0.8833333333333333,
+     "f1": 0.6666666666666666
+    }
+   },
+   "audit_legacy": {
+    "Saliency": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.08563297241926193,
+     "auroc_used_vs_unused": 0.9166666666666667,
+     "rho_Nout": 0.7575757575757575,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4798210939803698,
+     "local_top1_agree": 0.36125
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.0761462077498436,
+     "auroc_used_vs_unused": 0.9583333333333334,
+     "rho_Nout": 0.8424242424242423,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4803363074626391,
+     "local_top1_agree": 0.36
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.05851845333404327,
+     "auroc_used_vs_unused": 0.8333333333333333,
+     "rho_Nout": 0.8060606060606059,
+     "blind_spot_v2": 0.3333333333333333,
+     "local_rho_mean": 0.6970565935315735,
+     "local_top1_agree": 0.38
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.07082969695329666,
+     "auroc_used_vs_unused": 0.9583333333333334,
+     "rho_Nout": 0.8424242424242423,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4817223635894445,
+     "local_top1_agree": 0.35625
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.08480244874954224,
+     "auroc_used_vs_unused": 0.9166666666666667,
+     "rho_Nout": 0.7333333333333332,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4921638930149932,
+     "local_top1_agree": 0.36125
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.04646679013967514,
+     "auroc_used_vs_unused": 0.875,
+     "rho_Nout": 0.8666666666666665,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.7179832063792828,
+     "local_top1_agree": 0.37
+    }
+   }
+  },
+  "200": {
+   "acc": 0.83625,
+   "summary": {
+    "ip.ttl": {
+     "Nout": 0.16233564913272858,
+     "Nout_se": 0.0031358708238899105,
+     "Nout_cs": 0.012130923569202423,
+     "Nout_cs_se": 0.00023034632692285032,
+     "Nout_dir": 0.16383090615272522,
+     "Nout_dir_se": 0.003028395675906485,
+     "excess": 0.15020471811294556,
+     "excess_se": 0.0029394606141385005,
+     "change_rate": 0.48275000000000007,
+     "flip": 0.18850000000000003,
+     "Nacc": 0.11600000000000003,
+     "Nacc_se": 0.007719698828322257
+    },
+    "ip.id": {
+     "Nout": 0.048794981092214584,
+     "Nout_se": 0.000601995316595016,
+     "Nout_cs": 0.03054865077137947,
+     "Nout_cs_se": 0.0004454151171730348,
+     "Nout_dir": 0.04051094502210617,
+     "Nout_dir_se": 0.000547904706691492,
+     "excess": 0.018246328458189964,
+     "excess_se": 0.000621835195551097,
+     "change_rate": 0.99975,
+     "flip": 0.04650000000000001,
+     "Nacc": 0.005500000000000038,
+     "Nacc_se": 0.0011592023119369635
+    },
+    "ip.src": {
+     "Nout": 0.04285237193107605,
+     "Nout_se": 0.0008803591090254772,
+     "Nout_cs": 0.0360054075717926,
+     "Nout_cs_se": 0.0008203470648937169,
+     "Nout_dir": 0.02551274560391903,
+     "Nout_dir_se": 0.0001390255524837501,
+     "excess": 0.006846967153251171,
+     "excess_se": 0.00018605099280604812,
+     "change_rate": 1.0,
+     "flip": 0.04725,
+     "Nacc": 0.005250000000000065,
+     "Nacc_se": 0.0012747548783981928
+    },
+    "ip.dst": {
+     "Nout": 0.039432037621736526,
+     "Nout_se": 0.0001973625502849344,
+     "Nout_cs": 0.03654017299413681,
+     "Nout_cs_se": 0.0002565247129119926,
+     "Nout_dir": 0.015561496838927269,
+     "Nout_dir_se": 0.00014459996402061665,
+     "excess": 0.0028918632306158543,
+     "excess_se": 0.0001295557064604487,
+     "change_rate": 1.0,
+     "flip": 0.03275,
+     "Nacc": 0.0027500000000000523,
+     "Nacc_se": 0.0020691181696558722
+    },
+    "tcp.sport": {
+     "Nout": 0.024792086333036423,
+     "Nout_se": 0.0003300268574323517,
+     "Nout_cs": 0.01561574637889862,
+     "Nout_cs_se": 0.00017385534875033782,
+     "Nout_dir": 0.01895161345601082,
+     "Nout_dir_se": 0.00019245228723177194,
+     "excess": 0.009176339954137802,
+     "excess_se": 0.00034659153565459847,
+     "change_rate": 1.0,
+     "flip": 0.022500000000000003,
+     "Nacc": 0.001000000000000023,
+     "Nacc_se": 0.0009185586535436978
+    },
+    "tcp.dport": {
+     "Nout": 0.0,
+     "Nout_se": 0.0,
+     "Nout_cs": 0.0,
+     "Nout_cs_se": 0.0,
+     "Nout_dir": 0.0,
+     "Nout_dir_se": 0.0,
+     "excess": 0.0,
+     "excess_se": 0.0,
+     "change_rate": 0.0,
+     "flip": 0.0,
+     "Nacc": 0.0,
+     "Nacc_se": 0.0
+    },
+    "tcp.window": {
+     "Nout": 0.16322296857833862,
+     "Nout_se": 0.0015906297744540203,
+     "Nout_cs": 0.0035750053357332945,
+     "Nout_cs_se": 0.00013077243345897154,
+     "Nout_dir": 0.1637374311685562,
+     "Nout_dir_se": 0.0016024097513928008,
+     "excess": 0.15964797139167786,
+     "excess_se": 0.0015561591835072293,
+     "change_rate": 0.51,
+     "flip": 0.18875,
+     "Nacc": 0.09775000000000003,
+     "Nacc_se": 0.00356633565442177
+    },
+    "tcp.seq": {
+     "Nout": 0.021746467798948288,
+     "Nout_se": 0.0003733874090986938,
+     "Nout_cs": 0.01530932355672121,
+     "Nout_cs_se": 0.00011746137605823855,
+     "Nout_dir": 0.015056321397423744,
+     "Nout_dir_se": 0.0001767587059889452,
+     "excess": 0.0064371442422270775,
+     "excess_se": 0.00036251714650957154,
+     "change_rate": 1.0,
+     "flip": 0.0195,
+     "Nacc": -0.003999999999999959,
+     "Nacc_se": 0.0012119199643540826
+    },
+    "tcp.flags": {
+     "Nout": 0.005061064846813679,
+     "Nout_se": 8.144483429374948e-05,
+     "Nout_cs": 0.003259122371673584,
+     "Nout_cs_se": 7.598288429633157e-05,
+     "Nout_dir": 0.003169491421431303,
+     "Nout_dir_se": 2.8153566208835276e-05,
+     "excess": 0.001801943057216704,
+     "excess_se": 1.9961140687458293e-05,
+     "change_rate": 0.67575,
+     "flip": 0.00375,
+     "Nacc": 0.0027500000000000523,
+     "Nacc_se": 0.0006123724356957815
+    },
+    "payload": {
+     "Nout": 0.16996252536773682,
+     "Nout_se": 0.00354663094468928,
+     "Nout_cs": 0.025718728080391884,
+     "Nout_cs_se": 0.0003135617748006219,
+     "Nout_dir": 0.16911450028419495,
+     "Nout_dir_se": 0.003566353891237467,
+     "excess": 0.14424380660057068,
+     "excess_se": 0.0032531607971343075,
+     "change_rate": 1.0,
+     "flip": 0.19424999999999998,
+     "Nacc": 0.08725000000000008,
+     "Nacc_se": 0.005279678020485719
+    }
+   },
+   "labels": {
+    "ip.ttl": "necessary",
+    "ip.id": "necessary",
+    "ip.src": "unused",
+    "ip.dst": "unused",
+    "tcp.sport": "necessary",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "labels_legacy": {
+    "ip.ttl": "necessary",
+    "ip.id": "necessary",
+    "ip.src": "necessary",
+    "ip.dst": "necessary",
+    "tcp.sport": "unused",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "candidates": [
+    "ip.ttl",
+    "ip.id",
+    "ip.src",
+    "ip.dst",
+    "tcp.sport",
+    "tcp.window",
+    "tcp.seq",
+    "tcp.flags",
+    "payload"
+   ],
+   "audit": {
+    "Saliency": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 5,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.2,
+     "chance": 0.4444444444444444,
+     "prec_at_k": 0.6,
+     "auroc": 0.7,
+     "mass_unused": 0.1471223086118698,
+     "rho_excess": 0.39999999999999997,
+     "f1": 0.33333333333333337
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 5,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.2,
+     "chance": 0.4444444444444444,
+     "prec_at_k": 0.8,
+     "auroc": 0.85,
+     "mass_unused": 0.1264205276966095,
+     "rho_excess": 0.7,
+     "f1": 0.33333333333333337
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 5,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.4,
+     "chance": 0.4444444444444444,
+     "prec_at_k": 0.8,
+     "auroc": 0.95,
+     "mass_unused": 0.07270165194146455,
+     "rho_excess": 0.8833333333333333,
+     "f1": 0.5714285714285715
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 5,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.2,
+     "chance": 0.4444444444444444,
+     "prec_at_k": 0.8,
+     "auroc": 0.85,
+     "mass_unused": 0.125754714012146,
+     "rho_excess": 0.7,
+     "f1": 0.33333333333333337
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 5,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.2,
+     "chance": 0.4444444444444444,
+     "prec_at_k": 0.6,
+     "auroc": 0.7,
+     "mass_unused": 0.14180001616477966,
+     "rho_excess": 0.45,
+     "f1": 0.33333333333333337
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 5,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.4,
+     "chance": 0.4444444444444444,
+     "prec_at_k": 0.8,
+     "auroc": 0.95,
+     "mass_unused": 0.06841915845870972,
+     "rho_excess": 0.8833333333333333,
+     "f1": 0.5714285714285715
+    }
+   },
+   "audit_legacy": {
+    "Saliency": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.11513958871364594,
+     "auroc_used_vs_unused": 0.8333333333333334,
+     "rho_Nout": 0.4666666666666666,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4297283000240115,
+     "local_top1_agree": 0.33875
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.0846780315041542,
+     "auroc_used_vs_unused": 0.9166666666666666,
+     "rho_Nout": 0.6848484848484848,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4849531775453745,
+     "local_top1_agree": 0.3375
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.065682309761761,
+     "auroc_used_vs_unused": 0.8333333333333334,
+     "rho_Nout": 0.7333333333333332,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.6557507035752329,
+     "local_top1_agree": 0.315
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.08852805197238922,
+     "auroc_used_vs_unused": 0.9166666666666666,
+     "rho_Nout": 0.6848484848484848,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4860412576920236,
+     "local_top1_agree": 0.33375
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.1065702885389328,
+     "auroc_used_vs_unused": 0.8333333333333334,
+     "rho_Nout": 0.49090909090909085,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4491215362326028,
+     "local_top1_agree": 0.33875
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.06101381033658981,
+     "auroc_used_vs_unused": 0.8333333333333334,
+     "rho_Nout": 0.7333333333333332,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.6892101264711724,
+     "local_top1_agree": 0.34125
+    }
+   }
+  },
+  "400": {
+   "acc": 0.81375,
+   "summary": {
+    "ip.ttl": {
+     "Nout": 0.1546381264925003,
+     "Nout_se": 0.0030752944220993933,
+     "Nout_cs": 0.013708749786019325,
+     "Nout_cs_se": 0.0005799938020308535,
+     "Nout_dir": 0.15550419688224792,
+     "Nout_dir_se": 0.0028865434412525715,
+     "excess": 0.14092937111854553,
+     "excess_se": 0.0028010236804453326,
+     "change_rate": 0.48275000000000007,
+     "flip": 0.168,
+     "Nacc": 0.10349999999999997,
+     "Nacc_se": 0.007195918982312136
+    },
+    "ip.id": {
+     "Nout": 0.04811040312051773,
+     "Nout_se": 0.000506157233947669,
+     "Nout_cs": 0.03792688995599747,
+     "Nout_cs_se": 0.00037066568495805593,
+     "Nout_dir": 0.03417373076081276,
+     "Nout_dir_se": 0.0003719110203083765,
+     "excess": 0.010183515958487988,
+     "excess_se": 0.0007618614416288484,
+     "change_rate": 0.99975,
+     "flip": 0.055499999999999994,
+     "Nacc": 0.0019999999999999797,
+     "Nacc_se": 0.003127499000799197
+    },
+    "ip.src": {
+     "Nout": 0.053499579429626465,
+     "Nout_se": 0.0008600941916998302,
+     "Nout_cs": 0.04407642036676407,
+     "Nout_cs_se": 0.0005669163231020775,
+     "Nout_dir": 0.03484159708023071,
+     "Nout_dir_se": 0.000525115173905655,
+     "excess": 0.009423159062862396,
+     "excess_se": 0.0006938935163840495,
+     "change_rate": 1.0,
+     "flip": 0.05650000000000001,
+     "Nacc": -0.0010000000000000453,
+     "Nacc_se": 0.0012119199643540826
+    },
+    "ip.dst": {
+     "Nout": 0.05261771008372307,
+     "Nout_se": 0.0005307772847484419,
+     "Nout_cs": 0.045219406485557556,
+     "Nout_cs_se": 0.0009241560747208352,
+     "Nout_dir": 0.027883822098374367,
+     "Nout_dir_se": 0.00022475395381843107,
+     "excess": 0.007398305926471949,
+     "excess_se": 0.0005495791412875208,
+     "change_rate": 1.0,
+     "flip": 0.05674999999999999,
+     "Nacc": -0.0017500000000000072,
+     "Nacc_se": 0.002325134404717277
+    },
+    "tcp.sport": {
+     "Nout": 0.036024343222379684,
+     "Nout_se": 0.0006365344738735951,
+     "Nout_cs": 0.01961040124297142,
+     "Nout_cs_se": 0.0003683459875555107,
+     "Nout_dir": 0.0309690423309803,
+     "Nout_dir_se": 0.00038366720467796406,
+     "excess": 0.016413943842053413,
+     "excess_se": 0.0004075954227528702,
+     "change_rate": 1.0,
+     "flip": 0.042249999999999996,
+     "Nacc": 0.005749999999999989,
+     "Nacc_se": 0.0018791620472966067
+    },
+    "tcp.dport": {
+     "Nout": 0.0,
+     "Nout_se": 0.0,
+     "Nout_cs": 0.0,
+     "Nout_cs_se": 0.0,
+     "Nout_dir": 0.0,
+     "Nout_dir_se": 0.0,
+     "excess": 0.0,
+     "excess_se": 0.0,
+     "change_rate": 0.0,
+     "flip": 0.0,
+     "Nacc": 0.0,
+     "Nacc_se": 0.0
+    },
+    "tcp.window": {
+     "Nout": 0.15371116995811462,
+     "Nout_se": 0.0015729696488611174,
+     "Nout_cs": 0.004195180721580982,
+     "Nout_cs_se": 0.0001374962161160383,
+     "Nout_dir": 0.15404638648033142,
+     "Nout_dir_se": 0.0016263069662402355,
+     "excess": 0.14951598644256592,
+     "excess_se": 0.00149263104538637,
+     "change_rate": 0.51,
+     "flip": 0.17074999999999999,
+     "Nacc": 0.08624999999999998,
+     "Nacc_se": 0.004952903189039739
+    },
+    "tcp.seq": {
+     "Nout": 0.035604190081357956,
+     "Nout_se": 0.0007444171151591511,
+     "Nout_cs": 0.019961798563599586,
+     "Nout_cs_se": 0.00020126523447653365,
+     "Nout_dir": 0.028569642454385757,
+     "Nout_dir_se": 0.0005836039209214023,
+     "excess": 0.01564239338040352,
+     "excess_se": 0.0008054347467612894,
+     "change_rate": 1.0,
+     "flip": 0.039999999999999994,
+     "Nacc": -0.004500000000000015,
+     "Nacc_se": 0.0008477912478906405
+    },
+    "tcp.flags": {
+     "Nout": 0.007184385322034359,
+     "Nout_se": 0.0001271156144927857,
+     "Nout_cs": 0.004475645255297422,
+     "Nout_cs_se": 0.00010244300658347807,
+     "Nout_dir": 0.004591016564518213,
+     "Nout_dir_se": 7.217517514707438e-05,
+     "excess": 0.0027087400667369366,
+     "excess_se": 4.466161993859067e-05,
+     "change_rate": 0.67575,
+     "flip": 0.00925,
+     "Nacc": -0.00425000000000002,
+     "Nacc_se": 0.0006373774391990845
+    },
+    "payload": {
+     "Nout": 0.2103818655014038,
+     "Nout_se": 0.0040064195850306765,
+     "Nout_cs": 0.03362669795751572,
+     "Nout_cs_se": 0.0004051470528453786,
+     "Nout_dir": 0.20961794257164001,
+     "Nout_dir_se": 0.003866760848243807,
+     "excess": 0.1767551600933075,
+     "excess_se": 0.003828896406092305,
+     "change_rate": 1.0,
+     "flip": 0.233,
+     "Nacc": 0.09099999999999997,
+     "Nacc_se": 0.005973901572674265
+    }
+   },
+   "labels": {
+    "ip.ttl": "necessary",
+    "ip.id": "necessary",
+    "ip.src": "necessary",
+    "ip.dst": "unused",
+    "tcp.sport": "necessary",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "necessary",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "labels_legacy": {
+    "ip.ttl": "necessary",
+    "ip.id": "necessary",
+    "ip.src": "necessary",
+    "ip.dst": "necessary",
+    "tcp.sport": "unused",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "candidates": [
+    "ip.ttl",
+    "ip.id",
+    "ip.src",
+    "ip.dst",
+    "tcp.sport",
+    "tcp.window",
+    "tcp.seq",
+    "tcp.flags",
+    "payload"
+   ],
+   "audit": {
+    "Saliency": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 7,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.14285714285714285,
+     "chance": 0.2222222222222222,
+     "prec_at_k": 0.7142857142857143,
+     "auroc": 0.42857142857142855,
+     "mass_unused": 0.11609528958797455,
+     "rho_excess": -0.016666666666666666,
+     "f1": 0.25
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 7,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.14285714285714285,
+     "chance": 0.2222222222222222,
+     "prec_at_k": 0.8571428571428571,
+     "auroc": 0.7857142857142857,
+     "mass_unused": 0.07892528176307678,
+     "rho_excess": 0.33333333333333337,
+     "f1": 0.25
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 7,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.2857142857142857,
+     "chance": 0.2222222222222222,
+     "prec_at_k": 1.0,
+     "auroc": 1.0,
+     "mass_unused": 0.02846428984138727,
+     "rho_excess": 0.5499999999999999,
+     "f1": 0.4444444444444445
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 7,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.14285714285714285,
+     "chance": 0.2222222222222222,
+     "prec_at_k": 0.8571428571428571,
+     "auroc": 0.6428571428571428,
+     "mass_unused": 0.09286192059516907,
+     "rho_excess": 0.33333333333333337,
+     "f1": 0.25
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 7,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.14285714285714285,
+     "chance": 0.2222222222222222,
+     "prec_at_k": 0.7142857142857143,
+     "auroc": 0.3571428571428571,
+     "mass_unused": 0.10646440833806992,
+     "rho_excess": -0.06666666666666667,
+     "f1": 0.25
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 7,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.2857142857142857,
+     "chance": 0.2222222222222222,
+     "prec_at_k": 1.0,
+     "auroc": 1.0,
+     "mass_unused": 0.03250239044427872,
+     "rho_excess": 0.6166666666666666,
+     "f1": 0.4444444444444445
+    }
+   },
+   "audit_legacy": {
+    "Saliency": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.17172832787036896,
+     "auroc_used_vs_unused": 0.8333333333333334,
+     "rho_Nout": 0.43030303030303024,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.2711807010378997,
+     "local_top1_agree": 0.2675
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.11558851599693298,
+     "auroc_used_vs_unused": 0.9583333333333334,
+     "rho_Nout": 0.6969696969696969,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.4398429966584505,
+     "local_top1_agree": 0.2675
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.08937200969963914,
+     "auroc_used_vs_unused": 0.7916666666666666,
+     "rho_Nout": 0.5757575757575757,
+     "blind_spot_v2": 0.3333333333333333,
+     "local_rho_mean": 0.6188207648710421,
+     "local_top1_agree": 0.235
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.14464466273784637,
+     "auroc_used_vs_unused": 0.9166666666666666,
+     "rho_Nout": 0.6606060606060605,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.39963246549276704,
+     "local_top1_agree": 0.26375
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.15227247774600983,
+     "auroc_used_vs_unused": 0.75,
+     "rho_Nout": 0.28484848484848485,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.31960295737049266,
+     "local_top1_agree": 0.2675
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.09294673055410385,
+     "auroc_used_vs_unused": 0.8333333333333334,
+     "rho_Nout": 0.6606060606060605,
+     "blind_spot_v2": 0.16666666666666666,
+     "local_rho_mean": 0.652721275762722,
+     "local_top1_agree": 0.26625
+    }
+   }
+  },
+  "1000": {
+   "acc": 0.78125,
+   "summary": {
+    "ip.ttl": {
+     "Nout": 0.1498052328824997,
+     "Nout_se": 0.0029688136681456966,
+     "Nout_cs": 0.020987283438444138,
+     "Nout_cs_se": 0.0009303954547260115,
+     "Nout_dir": 0.15036697685718536,
+     "Nout_dir_se": 0.0029840046769190214,
+     "excess": 0.12881796061992645,
+     "excess_se": 0.002527253571932103,
+     "change_rate": 0.48275000000000007,
+     "flip": 0.16125,
+     "Nacc": 0.08675,
+     "Nacc_se": 0.006502403401819966
+    },
+    "ip.id": {
+     "Nout": 0.06441477686166763,
+     "Nout_se": 0.00033973219522502346,
+     "Nout_cs": 0.056193459779024124,
+     "Nout_cs_se": 0.00048341653580056957,
+     "Nout_dir": 0.03998130187392235,
+     "Nout_dir_se": 0.0005139586455797545,
+     "excess": 0.008221316151320934,
+     "excess_se": 0.0005330012391865541,
+     "change_rate": 0.99975,
+     "flip": 0.06375,
+     "Nacc": -0.0017500000000000072,
+     "Nacc_se": 0.0020386883037875093
+    },
+    "ip.src": {
+     "Nout": 0.0737263411283493,
+     "Nout_se": 0.0009590206747784635,
+     "Nout_cs": 0.0645124614238739,
+     "Nout_cs_se": 0.0005684361320296092,
+     "Nout_dir": 0.049834467470645905,
+     "Nout_dir_se": 0.0010910892175551635,
+     "excess": 0.009213889017701149,
+     "excess_se": 0.0009521744541025791,
+     "change_rate": 1.0,
+     "flip": 0.0665,
+     "Nacc": -0.003999999999999981,
+     "Nacc_se": 0.002543373743671977
+    },
+    "ip.dst": {
+     "Nout": 0.0798070877790451,
+     "Nout_se": 0.001002796711342934,
+     "Nout_cs": 0.06617730110883713,
+     "Nout_cs_se": 0.0012499113329828095,
+     "Nout_dir": 0.04594898596405983,
+     "Nout_dir_se": 0.0006656820371354855,
+     "excess": 0.013629786670207977,
+     "excess_se": 0.001017588817129045,
+     "change_rate": 1.0,
+     "flip": 0.0785,
+     "Nacc": -0.008499999999999975,
+     "Nacc_se": 0.0016488632447841235
+    },
+    "tcp.sport": {
+     "Nout": 0.061282385140657425,
+     "Nout_se": 0.0014282771957832329,
+     "Nout_cs": 0.031920675188302994,
+     "Nout_cs_se": 0.000569531058775119,
+     "Nout_dir": 0.05162763595581055,
+     "Nout_dir_se": 0.0013189506006539837,
+     "excess": 0.029361706227064133,
+     "excess_se": 0.001063530029552593,
+     "change_rate": 1.0,
+     "flip": 0.056499999999999995,
+     "Nacc": 0.0040000000000000036,
+     "Nacc_se": 0.0026634094690828206
+    },
+    "tcp.dport": {
+     "Nout": 0.0,
+     "Nout_se": 0.0,
+     "Nout_cs": 0.0,
+     "Nout_cs_se": 0.0,
+     "Nout_dir": 0.0,
+     "Nout_dir_se": 0.0,
+     "excess": 0.0,
+     "excess_se": 0.0,
+     "change_rate": 0.0,
+     "flip": 0.0,
+     "Nacc": 0.0,
+     "Nacc_se": 0.0
+    },
+    "tcp.window": {
+     "Nout": 0.1523279994726181,
+     "Nout_se": 0.001524522667607681,
+     "Nout_cs": 0.006949073635041714,
+     "Nout_cs_se": 0.00022619756925577905,
+     "Nout_dir": 0.15283341705799103,
+     "Nout_dir_se": 0.0016084749302239733,
+     "excess": 0.1453789323568344,
+     "excess_se": 0.0014217641752010798,
+     "change_rate": 0.51,
+     "flip": 0.163,
+     "Nacc": 0.07499999999999998,
+     "Nacc_se": 0.00568715658303867
+    },
+    "tcp.seq": {
+     "Nout": 0.06408967077732086,
+     "Nout_se": 0.0014207348992865381,
+     "Nout_cs": 0.03280387073755264,
+     "Nout_cs_se": 0.00036053161235727847,
+     "Nout_dir": 0.053472138941287994,
+     "Nout_dir_se": 0.0010111673224476388,
+     "excess": 0.03128580376505852,
+     "excess_se": 0.0017107315399893918,
+     "change_rate": 1.0,
+     "flip": 0.0635,
+     "Nacc": -0.006999999999999984,
+     "Nacc_se": 0.001960548392669764
+    },
+    "tcp.flags": {
+     "Nout": 0.014090240001678467,
+     "Nout_se": 0.00031906051347245116,
+     "Nout_cs": 0.007145714946091175,
+     "Nout_cs_se": 0.0002334522203590574,
+     "Nout_dir": 0.01043737679719925,
+     "Nout_dir_se": 0.0001622904941220725,
+     "excess": 0.006944525055587292,
+     "excess_se": 0.00012981426192380696,
+     "change_rate": 0.67575,
+     "flip": 0.014499999999999999,
+     "Nacc": 0.0010000000000000009,
+     "Nacc_se": 0.0012119199643540691
+    },
+    "payload": {
+     "Nout": 0.24827992916107178,
+     "Nout_se": 0.0035198770596632464,
+     "Nout_cs": 0.049835819751024246,
+     "Nout_cs_se": 0.00047385161060989675,
+     "Nout_dir": 0.2467285394668579,
+     "Nout_dir_se": 0.002049295322229483,
+     "excess": 0.19844412803649902,
+     "excess_se": 0.0035745331205383354,
+     "change_rate": 1.0,
+     "flip": 0.252,
+     "Nacc": 0.078,
+     "Nacc_se": 0.003635759893062247
+    }
+   },
+   "labels": {
+    "ip.ttl": "necessary",
+    "ip.id": "unused",
+    "ip.src": "unused",
+    "ip.dst": "necessary",
+    "tcp.sport": "necessary",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "necessary",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "labels_legacy": {
+    "ip.ttl": "necessary",
+    "ip.id": "unused",
+    "ip.src": "necessary",
+    "ip.dst": "necessary",
+    "tcp.sport": "unused",
+    "tcp.dport": "unused",
+    "tcp.window": "necessary",
+    "tcp.seq": "unused",
+    "tcp.flags": "unused",
+    "payload": "necessary"
+   },
+   "candidates": [
+    "ip.ttl",
+    "ip.id",
+    "ip.src",
+    "ip.dst",
+    "tcp.sport",
+    "tcp.window",
+    "tcp.seq",
+    "tcp.flags",
+    "payload"
+   ],
+   "audit": {
+    "Saliency": {
+     "named": [
+      "ip.ttl",
+      "tcp.flags"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 6,
+     "fc": 0.5,
+     "fc_strict": 0.5,
+     "recall": 0.16666666666666666,
+     "chance": 0.3333333333333333,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.3888888888888889,
+     "mass_unused": 0.2366376519203186,
+     "rho_excess": -0.19999999999999998,
+     "f1": 0.25
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.src"
+     ],
+     "n_named": 3,
+     "n_cand": 9,
+     "n_used": 6,
+     "fc": 0.6666666666666666,
+     "fc_strict": 0.6666666666666666,
+     "recall": 0.16666666666666666,
+     "chance": 0.3333333333333333,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.4444444444444445,
+     "mass_unused": 0.21104872226715088,
+     "rho_excess": -0.03333333333333333,
+     "f1": 0.22222222222222224
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 6,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.3333333333333333,
+     "chance": 0.3333333333333333,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.6111111111111112,
+     "mass_unused": 0.1340631680662339,
+     "rho_excess": 0.35,
+     "f1": 0.5
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl",
+      "ip.dst"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 6,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.3333333333333333,
+     "chance": 0.3333333333333333,
+     "prec_at_k": 0.8333333333333334,
+     "auroc": 0.7777777777777779,
+     "mass_unused": 0.1625364124774933,
+     "rho_excess": 0.25,
+     "f1": 0.5
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "n_named": 1,
+     "n_cand": 9,
+     "n_used": 6,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.16666666666666666,
+     "chance": 0.3333333333333333,
+     "prec_at_k": 0.6666666666666666,
+     "auroc": 0.5,
+     "mass_unused": 0.19451235234737396,
+     "rho_excess": -0.11666666666666665,
+     "f1": 0.2857142857142857
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "n_named": 2,
+     "n_cand": 9,
+     "n_used": 6,
+     "fc": 0.0,
+     "fc_strict": 0.0,
+     "recall": 0.3333333333333333,
+     "chance": 0.3333333333333333,
+     "prec_at_k": 0.8333333333333334,
+     "auroc": 0.7777777777777778,
+     "mass_unused": 0.1257244050502777,
+     "rho_excess": 0.5499999999999999,
+     "f1": 0.5
+    }
+   },
+   "audit_legacy": {
+    "Saliency": {
+     "named": [
+      "ip.ttl",
+      "tcp.flags"
+     ],
+     "fc_v1_acc": 0.5,
+     "fc_v2_unused": 0.5,
+     "fc_v2_not_necessary": 0.5,
+     "mass_on_unused": 0.3337138891220093,
+     "auroc_used_vs_unused": 0.48,
+     "rho_Nout": -0.07878787878787878,
+     "blind_spot_v2": 0.6,
+     "local_rho_mean": 0.05559949019061758,
+     "local_top1_agree": 0.22375
+    },
+    "IntegratedGradients": {
+     "named": [
+      "ip.ttl",
+      "ip.id",
+      "ip.src"
+     ],
+     "fc_v1_acc": 0.6666666666666666,
+     "fc_v2_unused": 0.3333333333333333,
+     "fc_v2_not_necessary": 0.3333333333333333,
+     "mass_on_unused": 0.2635813057422638,
+     "auroc_used_vs_unused": 0.8,
+     "rho_Nout": 0.49090909090909085,
+     "blind_spot_v2": 0.4,
+     "local_rho_mean": 0.35065171159813163,
+     "local_top1_agree": 0.20625
+    },
+    "DeepSHAP": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.18553706128293068,
+     "auroc_used_vs_unused": 0.68,
+     "rho_Nout": 0.5030303030303029,
+     "blind_spot_v2": 0.4,
+     "local_rho_mean": 0.5659625018531742,
+     "local_top1_agree": 0.18
+    },
+    "Grad x Input": {
+     "named": [
+      "ip.ttl",
+      "ip.dst"
+     ],
+     "fc_v1_acc": 0.5,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.28926873207092285,
+     "auroc_used_vs_unused": 0.72,
+     "rho_Nout": 0.5272727272727272,
+     "blind_spot_v2": 0.4,
+     "local_rho_mean": 0.31978680819668776,
+     "local_top1_agree": 0.2175
+    },
+    "SmoothGrad": {
+     "named": [
+      "ip.ttl"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.28531530499458313,
+     "auroc_used_vs_unused": 0.52,
+     "rho_Nout": -0.12727272727272726,
+     "blind_spot_v2": 0.6,
+     "local_rho_mean": 0.08655476079970244,
+     "local_top1_agree": 0.22375
+    },
+    "IG, data baseline": {
+     "named": [
+      "ip.ttl",
+      "tcp.window"
+     ],
+     "fc_v1_acc": 0.0,
+     "fc_v2_unused": 0.0,
+     "fc_v2_not_necessary": 0.0,
+     "mass_on_unused": 0.1975345015525818,
+     "auroc_used_vs_unused": 0.64,
+     "rho_Nout": 0.5030303030303029,
+     "blind_spot_v2": 0.6,
+     "local_rho_mean": 0.5898108638654579,
+     "local_top1_agree": 0.22125
+    }
+   }
+  }
+ },
+ "seconds": 2518.0
+}

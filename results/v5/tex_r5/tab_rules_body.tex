@@ -1,0 +1,20 @@
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{mean of bytes} & \multicolumn{3}{c}{sum of bytes} & equal-length \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Explainer & FC & below chance & AUROC & FC & below chance & AUROC & concordance \\
+\midrule
+Saliency & 0.21 & 3/7 & 0.59 & 0.06 & 7/7 & 0.96 & 0.96 \\
+SmoothGrad & 0.23 & 3/7 & 0.59 & 0.10 & 7/7 & 0.95 & 0.96 \\
+IG (zero) & 0.12 & 7/7 & 0.87 & 0.09 & 7/7 & 0.96 & 0.92 \\
+Grad\,$\times$\,Input & 0.11 & 7/7 & 0.85 & 0.10 & 7/7 & 0.96 & 0.90 \\
+LIME & 0.15 & 7/7 & 0.78 & 0.05 & 7/7 & 0.98 & 0.98 \\
+DeepSHAP & 0.08 & 7/7 & 0.89 & 0.04 & 7/7 & 0.97 & 0.96 \\
+IG (data) & 0.06 & 7/7 & 0.90 & 0.04 & 7/7 & 0.98 & 0.99 \\
+KernelSHAP & 0.07 & 7/7 & 0.88 & 0.03 & 7/7 & 0.99 & 0.99 \\
+Occlusion$^{a}$ & 0.07 & 7/7 & 0.96 & 0.07 & 7/7 & 0.96 & 0.96 \\
+\midrule
+chance & 0.30 & & & 0.30 & & & 0.50 \\
+length only & & & 0.87 & & & 0.87 & -- \\
+\bottomrule
+\end{tabular}

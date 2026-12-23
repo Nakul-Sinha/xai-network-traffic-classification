@@ -1,0 +1,431 @@
+{
+ "ustc_all|meta": {
+  "classes": [
+   "Cridex",
+   "Geodo",
+   "Htbot",
+   "Miuref",
+   "Neris",
+   "Nsis-ay",
+   "Shifu",
+   "Virut",
+   "Zeus",
+   "BitTorrent",
+   "FTP",
+   "Gmail",
+   "MySQL",
+   "Outlook",
+   "Skype",
+   "SMB",
+   "Weibo",
+   "WorldOfWarcraft"
+  ],
+  "n": 18000,
+  "units": {
+   "Cridex": {
+    "recordings": [
+     [
+      "Cridex.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "Geodo": {
+    "recordings": [
+     [
+      "Geodo.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "Htbot": {
+    "recordings": [
+     [
+      "Htbot.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "Miuref": {
+    "recordings": [
+     [
+      "Miuref.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "Neris": {
+    "recordings": [
+     [
+      "Neris.pcap"
+     ]
+    ],
+    "days": [
+     "08-10"
+    ]
+   },
+   "Nsis-ay": {
+    "recordings": [
+     [
+      "Nsis-ay.pcap"
+     ]
+    ],
+    "days": [
+     "08-19"
+    ]
+   },
+   "Shifu": {
+    "recordings": [
+     [
+      "Shifu.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "Virut": {
+    "recordings": [
+     [
+      "Virut.pcap"
+     ]
+    ],
+    "days": [
+     "08-15"
+    ]
+   },
+   "Zeus": {
+    "recordings": [
+     [
+      "Zeus.pcap"
+     ]
+    ],
+    "days": [
+     "05-29"
+    ]
+   },
+   "BitTorrent": {
+    "recordings": [
+     [
+      "BitTorrent.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "FTP": {
+    "recordings": [
+     [
+      "FTP.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "Gmail": {
+    "recordings": [
+     [
+      "Gmail.pcap"
+     ]
+    ],
+    "days": [
+     "01-03"
+    ]
+   },
+   "MySQL": {
+    "recordings": [
+     [
+      "MySQL.pcap"
+     ]
+    ],
+    "days": [
+     "01-03"
+    ]
+   },
+   "Outlook": {
+    "recordings": [
+     [
+      "Outlook.pcap"
+     ]
+    ],
+    "days": [
+     "01-03"
+    ]
+   },
+   "Skype": {
+    "recordings": [
+     [
+      "Skype.pcap"
+     ]
+    ],
+    "days": [
+     "01-03"
+    ]
+   },
+   "SMB": {
+    "recordings": [
+     [
+      "SMB-1.pcap",
+      "SMB-2.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "Weibo": {
+    "recordings": [
+     [
+      "Weibo-1.pcap",
+      "Weibo-2.pcap",
+      "Weibo-3.pcap",
+      "Weibo-4.pcap"
+     ]
+    ],
+    "days": [
+     "01-01"
+    ]
+   },
+   "WorldOfWarcraft": {
+    "recordings": [
+     [
+      "WorldOfWarcraft.pcap"
+     ]
+    ],
+    "days": [
+     "01-03"
+    ]
+   }
+  },
+  "option_share_by_class": {
+   "Cridex": 0.0,
+   "Geodo": 0.0,
+   "Htbot": 0.0,
+   "Miuref": 0.0,
+   "Neris": 0.0,
+   "Nsis-ay": 0.0,
+   "Shifu": 0.0,
+   "Virut": 0.0,
+   "Zeus": 0.0,
+   "BitTorrent": 1.0,
+   "FTP": 1.0,
+   "Gmail": 1.0,
+   "MySQL": 1.0,
+   "Outlook": 1.0,
+   "Skype": 1.0,
+   "SMB": 1.0,
+   "Weibo": 1.0,
+   "WorldOfWarcraft": 1.0
+  },
+  "spans": {
+   "Zeus.pcap": [
+    "2012-05-29T04:19:31.909061",
+    "2012-05-29T13:22:50.259208"
+   ],
+   "FTP.pcap": [
+    "1970-01-01T06:14:24.511789",
+    "1970-01-01T06:14:24.677282"
+   ],
+   "Geodo.pcap": [
+    "1970-01-01T00:00:00.000020",
+    "1970-02-01T18:23:42.462188"
+   ],
+   "Skype.pcap": [
+    "1970-01-03T02:43:25.234675",
+    "1970-01-03T02:43:27.620357"
+   ],
+   "BitTorrent.pcap": [
+    "1970-01-01T07:46:31.263871",
+    "1970-01-01T07:46:31.284802"
+   ],
+   "SMB-2.pcap": [
+    "1970-01-01T05:14:05.635242",
+    "1970-01-01T05:14:05.809261"
+   ],
+   "SMB-1.pcap": [
+    "1970-01-01T00:06:15.039230",
+    "1970-01-03T02:24:55.186815"
+   ],
+   "Weibo-1.pcap": [
+    "1970-01-01T00:28:36.903275",
+    "1970-01-03T03:33:51.864077"
+   ],
+   "Weibo-2.pcap": [
+    "1970-01-01T04:50:00.800373",
+    "1970-01-01T04:50:00.974595"
+   ],
+   "Weibo-3.pcap": [
+    "1970-01-01T04:56:56.145275",
+    "1970-01-01T04:56:56.319443"
+   ],
+   "Miuref.pcap": [
+    "1970-01-01T00:00:00.000017",
+    "1970-01-06T23:31:19.027414"
+   ],
+   "Htbot.pcap": [
+    "1970-01-01T00:00:00.000021",
+    "1970-01-04T19:35:34.019426"
+   ],
+   "Cridex.pcap": [
+    "1970-01-01T00:00:00.000015",
+    "1970-01-08T00:31:23.778818"
+   ],
+   "Neris.pcap": [
+    "2011-08-10T09:01:40.475792",
+    "2011-08-11T09:27:52.759929"
+   ],
+   "Virut.pcap": [
+    "2011-08-15T15:17:05.350965",
+    "2011-08-16T05:24:16.719548"
+   ],
+   "Outlook.pcap": [
+    "1970-01-03T02:52:17.371558",
+    "1970-01-03T02:52:17.394615"
+   ],
+   "MySQL.pcap": [
+    "1970-01-03T03:09:38.676585",
+    "1970-01-03T03:09:38.768990"
+   ],
+   "WorldOfWarcraft.pcap": [
+    "1970-01-03T04:03:02.087410",
+    "1970-01-03T04:03:02.165225"
+   ],
+   "Shifu.pcap": [
+    "1970-01-01T00:00:00.000015",
+    "1970-01-01T03:15:28.049592"
+   ],
+   "Weibo-4.pcap": [
+    "1970-01-01T05:05:14.550271",
+    "1970-01-01T05:05:14.724253"
+   ],
+   "Gmail.pcap": [
+    "1970-01-03T03:00:57.248935",
+    "1970-01-03T03:00:57.273474"
+   ],
+   "Nsis-ay.pcap": [
+    "2011-08-19T08:41:48.659572",
+    "2011-08-19T09:45:32.168784"
+   ]
+  }
+ },
+ "ustc_all|flow|0": {
+  "presence": 0.1111111111111111,
+  "presence_acc": 0.11109053878911312,
+  "presence@option": 0.1111111111111111,
+  "option": 0.5555555555555556,
+  "option_acc": 0.5554526939455656,
+  "option@option": 1.0,
+  "header": 0.9602134859111603,
+  "header_acc": 0.9601925569339012,
+  "header@option": 0.9977777777777779,
+  "header_option": 0.9604017472622124,
+  "header_option_acc": 0.960377707831883,
+  "header_option@option": 0.9977777777777779,
+  "header_no_ts": 0.9576227390180878,
+  "header_no_ts_acc": 0.9576004443621552,
+  "header_no_ts@option": 0.9918518518518518,
+  "chance": 0.05555555555555555,
+  "majority": 0.05573042029253842,
+  "n_test": 5401,
+  "n_train": 12599,
+  "option_share_test": 0.49990742455100906
+ },
+ "ustc_all|flow|1": {
+  "presence": 0.1111111111111111,
+  "presence_acc": 0.11109053878911312,
+  "presence@option": 0.1111111111111111,
+  "option": 0.5555555555555556,
+  "option_acc": 0.5554526939455656,
+  "option@option": 1.0,
+  "header": 0.9550110741971207,
+  "header_acc": 0.9550083317904092,
+  "header@option": 0.9970370370370369,
+  "header_option": 0.9570493417005045,
+  "header_option_acc": 0.9570449916682096,
+  "header_option@option": 0.9981481481481482,
+  "header_no_ts": 0.951307370493417,
+  "header_no_ts_acc": 0.9513053138307721,
+  "header_no_ts@option": 0.9885185185185187,
+  "chance": 0.05555555555555555,
+  "majority": 0.05573042029253842,
+  "n_test": 5401,
+  "n_train": 12599,
+  "option_share_test": 0.49990742455100906
+ },
+ "ustc_all|flow|2": {
+  "presence": 0.1111111111111111,
+  "presence_acc": 0.11109053878911312,
+  "presence@option": 0.1111111111111111,
+  "option": 0.5555555555555556,
+  "option_acc": 0.5554526939455656,
+  "option@option": 1.0,
+  "header": 0.9596308600959763,
+  "header_acc": 0.9596371042399555,
+  "header@option": 0.9977777777777779,
+  "header_option": 0.9592611049587794,
+  "header_option_acc": 0.9592668024439919,
+  "header_option@option": 0.9985185185185185,
+  "header_no_ts": 0.9559277716254461,
+  "header_no_ts_acc": 0.9559340862803185,
+  "header_no_ts@option": 0.9907407407407409,
+  "chance": 0.05555555555555555,
+  "majority": 0.05573042029253842,
+  "n_test": 5401,
+  "n_train": 12599,
+  "option_share_test": 0.49990742455100906
+ },
+ "ustc_all|flow|3": {
+  "presence": 0.1111111111111111,
+  "presence_acc": 0.11094647156880903,
+  "presence@option": 0.1111111111111111,
+  "option": 0.5551851851851851,
+  "option_acc": 0.5551027968142248,
+  "option@option": 0.9992592592592592,
+  "header": 0.9601683475495406,
+  "header_acc": 0.9601778107056862,
+  "header@option": 0.9970370370370369,
+  "header_option": 0.960908473057108,
+  "header_option_acc": 0.9609186886460456,
+  "header_option@option": 0.9974074074074074,
+  "header_no_ts": 0.9570195800529471,
+  "header_no_ts_acc": 0.957029079459159,
+  "header_no_ts@option": 0.9914814814814815,
+  "chance": 0.05555555555555555,
+  "majority": 0.05575106501203927,
+  "n_test": 5399,
+  "n_train": 12601,
+  "option_share_test": 0.5000926097425449
+ },
+ "ustc_all|flow|4": {
+  "presence": 0.1111111111111111,
+  "presence_acc": 0.11094647156880903,
+  "presence@option": 0.1111111111111111,
+  "option": 0.5555555555555556,
+  "option_acc": 0.5554732357844046,
+  "option@option": 1.0,
+  "header": 0.9544822164963254,
+  "header_acc": 0.9544360066679015,
+  "header@option": 0.9985185185185185,
+  "header_option": 0.9515148934843722,
+  "header_option_acc": 0.9514724949064641,
+  "header_option@option": 0.9988888888888889,
+  "header_no_ts": 0.9541094056469812,
+  "header_no_ts_acc": 0.9540655676977218,
+  "header_no_ts@option": 0.9929629629629628,
+  "chance": 0.05555555555555555,
+  "majority": 0.0559362844971291,
+  "n_test": 5399,
+  "n_train": 12601,
+  "option_share_test": 0.5000926097425449
+ }
+}
