@@ -110,6 +110,12 @@ def _index_roots():
 # Round 3: ISCX non-VPN application captures (the other tasks use only the VPN half). File names are
 # matched by pattern because the capture set mixes .pcap and .pcapng; VPN captures are excluded, and a
 # class with too few TCP flows is dropped by load_classes like any other.
+# ITC-Net-blend-60 applications used in round 10 (archive name -> class name)
+ITC_APPS_BY_ARCHIVE = {"Gmail": "gmail", "Google Maps": "googlemaps", "Google Meet": "googlemeet", "Youtube": "youtube",
+                       "Discord": "discord", "Microsoft Outlook": "outlook", "OneDrive": "onedrive", "Dropbox": "dropbox",
+                       "LinkedIn": "linkedin", "Whatsapp Messenger": "whatsapp", "Skype": "skype", "Spotify": "spotify",
+                       "Facebook Lite": "facebooklite", "Twitter": "twitter", "Instagram": "instagram", "Duolingo": "duolingo"}
+ITC_APPS = tuple(ITC_APPS_BY_ARCHIVE.values())
 PATTERN_TASKS = {
     "iscx_nonvpn_apps": {"cap": 2000, "patterns": {
         "facebook": r"^facebook_?chat", "hangouts": r"^hangouts?_chat", "skype": r"^skype_chat",
@@ -121,6 +127,10 @@ PATTERN_TASKS = {
     "vnat_apps": {"cap": 2000, "patterns": {
         app: rf"^nonvpn_{app}" for app in
         ("ssh", "rdp", "sftp", "rsync", "scp", "netflix", "youtube", "vimeo", "skype", "voip")}},
+    # Round 10: ITC-Net-blend-60 (Mendeley Data, CC BY 4.0; Android apps recorded Oct-Dec 2021 in five
+    # scenarios A-E by different users, phones and networks); a source with TLS 1.3 traffic. The fetch step
+    # of the Kaggle kernel renames every capture to itc_<app>_<scenario>_<k>.pcap.
+    "itc_apps": {"cap": 2000, "patterns": {app: rf"^itc_{app}_[A-E]_" for app in ITC_APPS}},
 }
 
 

@@ -1,4 +1,75 @@
-# Protocol-Valid Faithfulness Evaluation for ML-Based Network Traffic Classifiers
+# Do explanations of network traffic classifiers point at what the model uses?
+
+Code and every per-seed result file for the paper *Do explanations of network traffic classifiers point
+at what the model uses? A protocol-valid interventional audit* by Nakul Sinha, Chinmayee Badiger and
+Anitha E.
+
+**PacketDO** resamples one protocol field from its empirical distribution and rebuilds a valid packet
+(checksums, lengths and offsets recomputed). A field counts as used by a trained model if this moves the
+predicted-class probability beyond a matched control that changes only the checksums. The paper audits
+thirteen explainers (saliency, SmoothGrad, Grad x Input, Integrated Gradients with zero and data
+baselines, DeepSHAP, KernelSHAP, LIME, occlusion, TreeSHAP, impurity/gain importance, attention and
+saliency x spread) on a byte CNN, a fully connected byte model, random forests, XGBoost, ET-BERT and
+YaTC, on synthetic traffic and packet captures from ISCX VPN-nonVPN 2016, USTC-TFC2016, VNAT and
+ITC-Net-blend-60, with controls that ignore the model (field length, change size, byte spread) and a
+test of the TCP timestamp shortcut across recordings, days and capture scenarios.
+
+## Layout of the revised study
+
+```
+Experiments/
+  packetdo/               PacketDO operator, field registry, validity predicates, sampler, tests
+  realdata_v2/            real-packet pipeline: pcap reader (pcapio.py), byte-to-field map (fieldmap.py),
+                          runner (run_real_v2.py: prep / run), timestamp tests (ts_v6.py, ts_v7.py,
+                          ts_gap_r8.py, ts_scen_r10.py), ITC-Net-blend-60 fetch (fetch_itc_r10.py)
+  benchmark/              synthetic generator, models, reference, explainers, audit (run_audit_v3.py)
+  e1_operator_validity/   operator validity and detectability, deletion curves (run_e5_v3.py)
+  etbert_v2/, yatc_v2/    ET-BERT and YaTC fine-tuning and audits
+  analysis/               scripts that rebuild every table and figure from the result files
+                          (r5_* aggregation, r6_length, r6_mlp, r7_cuts, r8_controls, r9_top_rank, ...)
+  kaggle_v4/ v5/ v8/      the Kaggle notebooks that ran the experiments
+results/v3 ... v10/       per-run JSON (reference, labels, audit) and NPZ (field and byte scores) files,
+                          logs and summaries, by revision round
+```
+
+## Running
+
+Python 3.12 with the pinned versions in `Experiments/requirements.txt`. The real-packet runs were
+executed as Kaggle notebooks (CPU for the CNN and tree models, GPU for ET-BERT and YaTC); one cell is
+
+```bash
+cd Experiments
+DATA_ROOTS=/path/to/captures RUN_TAG=real_v5 BYTE_ATTR=1 python realdata_v2/run_real_v2.py prep --task vnat_apps
+DATA_ROOTS=/path/to/captures RUN_TAG=real_v5 BYTE_ATTR=1 python realdata_v2/run_real_v2.py run --task vnat_apps --mask ip --seed 0 --models cnn,rf,xgb --extra
+python analysis/r8_controls.py out/r8_cnn 'realdata_v2/results/real_v5_*_ip_seed*.json' realdata_v2/cache
+```
+
+Tasks are defined in `realdata_v2/run_real_v2.py` (`TASKS`, `PATTERN_TASKS`). The captures are not
+redistributed: ISCX VPN-nonVPN 2016 and USTC-TFC2016 are public (we used the Kaggle copies), VNAT is
+published by MIT Lincoln Laboratory, and ITC-Net-blend-60 (CC BY 4.0) is on Mendeley Data;
+`realdata_v2/fetch_itc_r10.py` downloads and renames the ITC-Net-blend-60 captures used in the paper.
+Every result file is committed, so each number can be checked without rerunning anything.
+
+## Citation
+
+If you use this code, please cite the paper:
+
+> Nakul Sinha, Chinmayee Badiger and Anitha E. Do explanations of network traffic classifiers point at
+> what the model uses? A protocol-valid interventional audit.
+
+```bibtex
+@misc{sinha_packetdo_audit,
+  author = {Nakul Sinha and Chinmayee Badiger and Anitha E},
+  title  = {Do explanations of network traffic classifiers point at what the model uses? {A} protocol-valid interventional audit}
+}
+```
+
+## Version 1 (first submission)
+
+The rest of this file describes the first version of the study, whose code and results are kept
+unchanged.
+
+### Protocol-Valid Faithfulness Evaluation for ML-Based Network Traffic Classifiers
 
 Code, result files and ground-truth tables for the paper *Protocol-Valid Faithfulness Evaluation
 for ML-Based Network Traffic Classifiers* by Nakul Sinha and Chinmayee Badiger.
@@ -114,20 +185,6 @@ S(F) and redundancy R(M) with its disjoint sufficient sets for every synthetic m
 seed; the field-level attributions of every explainer and their audit; N(F) and R(M) for the real
 packet models; and the 52-feature CIC-IDS2017 necessity table next to TreeSHAP and Gini importance.
 See `ground_truth_tables/README.txt` for the column definitions.
-
-## Citation
-
-If you use this code, please cite the paper:
-
-> Nakul Sinha and Chinmayee Badiger. Protocol-Valid Faithfulness Evaluation for ML-Based Network
-> Traffic Classifiers.
-
-```bibtex
-@misc{sinha_protocol_valid_faithfulness,
-  author = {Nakul Sinha and Chinmayee Badiger},
-  title  = {Protocol-Valid Faithfulness Evaluation for {ML}-Based Network Traffic Classifiers}
-}
-```
 
 ## License
 

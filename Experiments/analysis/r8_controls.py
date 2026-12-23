@@ -38,7 +38,7 @@ sys.path.insert(0, os.getcwd())
 from realdata_v2 import fieldmap as FM, pcapio
 
 SOURCE = {"iscx2": "ISCX VPN", "iscx_vpn_apps": "ISCX VPN", "iscx_nonvpn_apps": "ISCX non-VPN", "ustc2": "USTC",
-          "ustc_malware": "USTC", "ustc_all": "USTC", "vnat_apps": "VNAT"}
+          "ustc_malware": "USTC", "ustc_all": "USTC", "vnat_apps": "VNAT", "itc_apps": "ITC-Net"}
 RULES = ("mean", "sum", "max", "l2", "signed_sum")
 CUTS = (0.02, 0.05, 0.10, 0.20)
 DRAWS = 8

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "Protocol-Valid Faithfulness Evaluation for ML-Based Network Traffic Classifiers"
+title: "Do explanations of network traffic classifiers point at what the model uses? A protocol-valid interventional audit"
 type: software
 license: MIT
 authors:
@@ -8,3 +8,5 @@ authors:
     family-names: Sinha
   - given-names: Chinmayee
     family-names: Badiger
+  - given-names: Anitha
+    family-names: E

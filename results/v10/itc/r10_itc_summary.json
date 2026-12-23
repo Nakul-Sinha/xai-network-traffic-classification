@@ -1,0 +1,1080 @@
+{
+ "n_runs": 5,
+ "classes": [
+  "gmail",
+  "googlemaps",
+  "googlemeet",
+  "youtube",
+  "discord",
+  "outlook",
+  "onedrive",
+  "dropbox",
+  "linkedin",
+  "whatsapp",
+  "skype",
+  "spotify",
+  "facebooklite",
+  "twitter",
+  "instagram",
+  "duolingo"
+ ],
+ "fetch": {
+  "archives": 76,
+  "errors": [],
+  "captures": 302,
+  "truncated": 25,
+  "seconds": 165
+ },
+ "tls": {
+  "sh": 11540,
+  "sh13": 4883,
+  "sh13_share": 0.4231369150779896,
+  "ch13_share": 0.7021465041158695,
+  "tcp_ts_share": 0.8690275555100103,
+  "udp443_share_ipv4": 0.22673456505039172,
+  "tcp443_share_tcp": 0.9867592296882519,
+  "by_app": {
+   "gmail": {
+    "sh13_share": 0.6577319587628866,
+    "sh": 970,
+    "tcp_ts_share": 0.9971354707960923,
+    "udp443_share": 0.36125282295406913,
+    "captures": 20,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 4
+    }
+   },
+   "googlemaps": {
+    "sh13_share": 0.5610561056105611,
+    "sh": 606,
+    "tcp_ts_share": 0.9934274115600232,
+    "udp443_share": 0.6152025071232442,
+    "captures": 20,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 4
+    }
+   },
+   "googlemeet": {
+    "sh13_share": 0.484472049689441,
+    "sh": 161,
+    "tcp_ts_share": 0.9987543375745173,
+    "udp443_share": 0.08072159663143869,
+    "captures": 18,
+    "scenarios": {
+     "A": 4,
+     "B": 3,
+     "C": 3,
+     "D": 4,
+     "E": 4
+    }
+   },
+   "youtube": {
+    "sh13_share": 0.9481132075471698,
+    "sh": 424,
+    "tcp_ts_share": 0.9933234040367727,
+    "udp443_share": 0.962579948341072,
+    "captures": 19,
+    "scenarios": {
+     "A": 4,
+     "B": 3,
+     "C": 4,
+     "D": 4,
+     "E": 4
+    }
+   },
+   "discord": {
+    "sh13_share": 0.45454545454545453,
+    "sh": 330,
+    "tcp_ts_share": 0.13123052144993622,
+    "udp443_share": 0.011928304611231441,
+    "captures": 16,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 0
+    }
+   },
+   "outlook": {
+    "sh13_share": 0.4347457627118644,
+    "sh": 1180,
+    "tcp_ts_share": 0.6857179347999617,
+    "udp443_share": 0.015241673675687998,
+    "captures": 16,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 0
+    }
+   },
+   "onedrive": {
+    "sh13_share": 0.00904392764857881,
+    "sh": 774,
+    "tcp_ts_share": 0.02801808518055682,
+    "udp443_share": 0.0,
+    "captures": 20,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 4
+    }
+   },
+   "dropbox": {
+    "sh13_share": 0.022388059701492536,
+    "sh": 804,
+    "tcp_ts_share": 0.9978343357322539,
+    "udp443_share": 0.0,
+    "captures": 18,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 2
+    }
+   },
+   "linkedin": {
+    "sh13_share": 0.7654320987654321,
+    "sh": 486,
+    "tcp_ts_share": 0.8319841977975534,
+    "udp443_share": 0.0,
+    "captures": 15,
+    "scenarios": {
+     "A": 3,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 0
+    }
+   },
+   "whatsapp": {
+    "sh13_share": 0.21739130434782608,
+    "sh": 161,
+    "tcp_ts_share": 0.9829100747865572,
+    "udp443_share": 0.0003648135860026485,
+    "captures": 22,
+    "scenarios": {
+     "A": 4,
+     "B": 3,
+     "C": 4,
+     "D": 8,
+     "E": 3
+    }
+   },
+   "skype": {
+    "sh13_share": 0.1742671009771987,
+    "sh": 1842,
+    "tcp_ts_share": 0.48009575380888175,
+    "udp443_share": 0.0017956368215038458,
+    "captures": 22,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 6,
+     "E": 4
+    }
+   },
+   "spotify": {
+    "sh13_share": 0.3933393339333933,
+    "sh": 1111,
+    "tcp_ts_share": 0.9851794366256266,
+    "udp443_share": 0.0021180720521229903,
+    "captures": 20,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 4
+    }
+   },
+   "facebooklite": {
+    "sh13_share": 0.6908713692946058,
+    "sh": 482,
+    "tcp_ts_share": 0.993091737946739,
+    "udp443_share": 0.00020616883472935954,
+    "captures": 19,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 3,
+     "D": 4,
+     "E": 4
+    }
+   },
+   "twitter": {
+    "sh13_share": 0.9560067681895094,
+    "sh": 591,
+    "tcp_ts_share": 0.9981315632989529,
+    "udp443_share": 0.004843931121882076,
+    "captures": 16,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 0
+    }
+   },
+   "instagram": {
+    "sh13_share": 0.4142857142857143,
+    "sh": 210,
+    "tcp_ts_share": 0.9901861070963367,
+    "udp443_share": 0.8054071319702667,
+    "captures": 21,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 5,
+     "E": 4
+    }
+   },
+   "duolingo": {
+    "sh13_share": 0.4169034090909091,
+    "sh": 1408,
+    "tcp_ts_share": 0.9987841106087677,
+    "udp443_share": 0.0024680830780067844,
+    "captures": 20,
+    "scenarios": {
+     "A": 4,
+     "B": 4,
+     "C": 4,
+     "D": 4,
+     "E": 4
+    }
+   }
+  }
+ },
+ "sample": {
+  "packets": 32000,
+  "flows": 5867,
+  "classes": [
+   "gmail",
+   "googlemaps",
+   "googlemeet",
+   "youtube",
+   "discord",
+   "outlook",
+   "onedrive",
+   "dropbox",
+   "linkedin",
+   "whatsapp",
+   "skype",
+   "spotify",
+   "facebooklite",
+   "twitter",
+   "instagram",
+   "duolingo"
+  ],
+  "by_class": {
+   "gmail": {
+    "packets": 2000,
+    "flows": 403
+   },
+   "googlemaps": {
+    "packets": 2000,
+    "flows": 421
+   },
+   "googlemeet": {
+    "packets": 2000,
+    "flows": 188
+   },
+   "youtube": {
+    "packets": 2000,
+    "flows": 388
+   },
+   "discord": {
+    "packets": 2000,
+    "flows": 351
+   },
+   "outlook": {
+    "packets": 2000,
+    "flows": 615
+   },
+   "onedrive": {
+    "packets": 2000,
+    "flows": 435
+   },
+   "dropbox": {
+    "packets": 2000,
+    "flows": 357
+   },
+   "linkedin": {
+    "packets": 2000,
+    "flows": 201
+   },
+   "whatsapp": {
+    "packets": 2000,
+    "flows": 175
+   },
+   "skype": {
+    "packets": 2000,
+    "flows": 767
+   },
+   "spotify": {
+    "packets": 2000,
+    "flows": 426
+   },
+   "facebooklite": {
+    "packets": 2000,
+    "flows": 254
+   },
+   "twitter": {
+    "packets": 2000,
+    "flows": 184
+   },
+   "instagram": {
+    "packets": 2000,
+    "flows": 319
+   },
+   "duolingo": {
+    "packets": 2000,
+    "flows": 383
+   }
+  },
+  "dropped": []
+ },
+ "models": {
+  "cnn": {
+   "acc": 0.4260474319154438,
+   "acc_min": 0.4094693028095734,
+   "acc_max": 0.4448835274542429,
+   "cand": 12.0,
+   "used": 11.0,
+   "chance": 0.08333333333333337,
+   "top_field": {
+    "tcp.sport": 5
+   },
+   "ts_cand_runs": 5,
+   "ts_used_runs": 5,
+   "ts_top_runs": 0,
+   "runs": 5
+  },
+  "rf": {
+   "acc": 0.5969538510278422,
+   "acc_min": 0.576530612244898,
+   "acc_max": 0.6183126499113568,
+   "cand": 12.0,
+   "used": 12.0,
+   "chance": 0.0,
+   "top_field": {
+    "ip.ttl": 5
+   },
+   "ts_cand_runs": 5,
+   "ts_used_runs": 5,
+   "ts_top_runs": 0,
+   "runs": 5,
+   "explainers": {
+    "Impurity (global)": {
+     "fc": 0.0,
+     "auroc": NaN,
+     "rho": 0.8195804195804197,
+     "recall": 0.8,
+     "below_chance": 0
+    },
+    "TreeSHAP path-dependent": {
+     "fc": 0.0,
+     "auroc": NaN,
+     "rho": 0.8713286713286713,
+     "recall": 0.5833333333333334,
+     "below_chance": 0
+    },
+    "TreeSHAP interventional": {
+     "fc": 0.0,
+     "auroc": NaN,
+     "rho": 0.8741258741258742,
+     "recall": 0.5666666666666667,
+     "below_chance": 0
+    },
+    "KernelSHAP": {
+     "fc": 0.0,
+     "auroc": NaN,
+     "rho": 0.855944055944056,
+     "recall": 0.5333333333333334,
+     "below_chance": 0
+    },
+    "LIME": {
+     "fc": 0.0,
+     "auroc": NaN,
+     "rho": 0.6307692307692309,
+     "recall": 0.5666666666666668,
+     "below_chance": 0
+    }
+   }
+  },
+  "xgb": {
+   "acc": 0.689356164572569,
+   "acc_min": 0.6730307772561294,
+   "acc_max": 0.7075962539021852,
+   "cand": 12.0,
+   "used": 11.8,
+   "chance": 0.016666666666666673,
+   "top_field": {
+    "ip.ttl": 5
+   },
+   "ts_cand_runs": 5,
+   "ts_used_runs": 5,
+   "ts_top_runs": 0,
+   "runs": 5,
+   "explainers": {
+    "Gain (global)": {
+     "fc": 0.02857142857142857,
+     "auroc": 0.36363636363636365,
+     "rho": 0.38741258741258744,
+     "recall": 0.5757575757575758,
+     "below_chance": 0
+    },
+    "TreeSHAP path-dependent": {
+     "fc": 0.0,
+     "auroc": 1.0,
+     "rho": 0.9174825174825176,
+     "recall": 0.5772727272727274,
+     "below_chance": 1
+    },
+    "TreeSHAP interventional": {
+     "fc": 0.0,
+     "auroc": 1.0,
+     "rho": 0.9230769230769231,
+     "recall": 0.509090909090909,
+     "below_chance": 1
+    },
+    "KernelSHAP": {
+     "fc": 0.0,
+     "auroc": 1.0,
+     "rho": 0.8517482517482519,
+     "recall": 0.5606060606060607,
+     "below_chance": 1
+    },
+    "LIME": {
+     "fc": 0.0,
+     "auroc": 0.9090909090909091,
+     "rho": 0.641958041958042,
+     "recall": 0.593939393939394,
+     "below_chance": 1
+    }
+   }
+  }
+ },
+ "controls_runs": 5,
+ "cnn_scorers": {
+  "length|-": {
+   "label": "Length (control)",
+   "auroc": 0.909090909090909,
+   "fc": 0.0,
+   "rho": 0.1324967727787138,
+   "top1": 0.0,
+   "pairs": 0.5,
+   "pairs_n": 10,
+   "auroc@0.2": 0.8111111111111112,
+   "runs": 5
+  },
+  "change size|sum": {
+   "label": "Change size, sum (control)",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.17482517482517484,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.7614814814814814,
+   "runs": 5
+  },
+  "spread|sum": {
+   "label": "Spread, sum (control)",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.29090909090909095,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.8311111111111111,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 0
+  },
+  "Saliency|mean": {
+   "label": "Saliency, mean",
+   "auroc": 0.5999999999999999,
+   "fc": 0.0,
+   "rho": 0.3048951048951049,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.5266666666666667,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 0
+  },
+  "Saliency|sum": {
+   "label": "Saliency, sum",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.725874125874126,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.9481481481481481,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "Saliency x spread|sum": {
+   "label": "Saliency $\\times$ spread, sum",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.8601398601398603,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.9477777777777778,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "IntegratedGradients|sum": {
+   "label": "IG (zero baseline), sum",
+   "auroc": 0.9818181818181818,
+   "fc": 0.0,
+   "rho": 0.7454545454545456,
+   "top1": 0.0,
+   "pairs": 0.9,
+   "pairs_n": 10,
+   "auroc@0.2": 0.9329629629629629,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "IG, data baseline|sum": {
+   "label": "IG (data baseline), sum",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.9286713286713288,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.99,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "IG, data baseline|signed_sum": {
+   "label": "IG (data baseline), $|\\Sigma|$",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.960839160839161,
+   "top1": 0.6,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.99,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "DeepSHAP|sum": {
+   "label": "DeepSHAP, sum",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.9104895104895105,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.99,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "DeepSHAP|signed_sum": {
+   "label": "DeepSHAP, $|\\Sigma|$",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.9566433566433566,
+   "top1": 0.4,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.9751851851851852,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "KernelSHAP|sum": {
+   "label": "KernelSHAP, sum",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.8867132867132869,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.9551851851851852,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "KernelSHAP|signed_sum": {
+   "label": "KernelSHAP, $|\\Sigma|$",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.9300699300699302,
+   "top1": 0.8,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.9751851851851852,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "LIME|sum": {
+   "label": "LIME, sum",
+   "auroc": 1.0,
+   "fc": 0.0,
+   "rho": 0.8517482517482519,
+   "top1": 0.0,
+   "pairs": 1.0,
+   "pairs_n": 10,
+   "auroc@0.2": 0.99,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  },
+  "Occlusion|-": {
+   "label": "Occlusion",
+   "auroc": 0.9818181818181818,
+   "fc": 0.0,
+   "rho": 0.5818181818181818,
+   "top1": 0.4,
+   "pairs": 0.9,
+   "pairs_n": 10,
+   "auroc@0.2": 0.8333333333333333,
+   "runs": 5,
+   "rho>length|-": 5,
+   "rho>change size|sum": 5,
+   "rho>all_controls": 5
+  }
+ },
+ "cnn_unused": 1.0,
+ "cnn_cand": 12.0,
+ "ts": {
+  "meta": {
+   "classes": [
+    "gmail",
+    "googlemaps",
+    "googlemeet",
+    "youtube",
+    "discord",
+    "outlook",
+    "onedrive",
+    "dropbox",
+    "linkedin",
+    "whatsapp",
+    "skype",
+    "spotify",
+    "facebooklite",
+    "twitter",
+    "instagram",
+    "duolingo"
+   ],
+   "n": 32000,
+   "packets_by_class_scenario": {
+    "gmail": {
+     "A": 641,
+     "B": 190,
+     "C": 316,
+     "D": 791,
+     "E": 62
+    },
+    "googlemaps": {
+     "A": 782,
+     "B": 57,
+     "C": 282,
+     "D": 506,
+     "E": 373
+    },
+    "googlemeet": {
+     "A": 675,
+     "B": 273,
+     "C": 402,
+     "D": 475,
+     "E": 175
+    },
+    "youtube": {
+     "A": 221,
+     "B": 165,
+     "C": 373,
+     "D": 1118,
+     "E": 123
+    },
+    "discord": {
+     "A": 415,
+     "B": 127,
+     "C": 546,
+     "D": 912,
+     "E": 0
+    },
+    "outlook": {
+     "A": 326,
+     "B": 543,
+     "C": 902,
+     "D": 229,
+     "E": 0
+    },
+    "onedrive": {
+     "A": 523,
+     "B": 228,
+     "C": 414,
+     "D": 775,
+     "E": 60
+    },
+    "dropbox": {
+     "A": 436,
+     "B": 406,
+     "C": 847,
+     "D": 301,
+     "E": 10
+    },
+    "linkedin": {
+     "A": 486,
+     "B": 329,
+     "C": 743,
+     "D": 442,
+     "E": 0
+    },
+    "whatsapp": {
+     "A": 293,
+     "B": 812,
+     "C": 540,
+     "D": 313,
+     "E": 42
+    },
+    "skype": {
+     "A": 592,
+     "B": 185,
+     "C": 546,
+     "D": 471,
+     "E": 206
+    },
+    "spotify": {
+     "A": 703,
+     "B": 167,
+     "C": 582,
+     "D": 445,
+     "E": 103
+    },
+    "facebooklite": {
+     "A": 199,
+     "B": 429,
+     "C": 525,
+     "D": 624,
+     "E": 223
+    },
+    "twitter": {
+     "A": 736,
+     "B": 265,
+     "C": 746,
+     "D": 253,
+     "E": 0
+    },
+    "instagram": {
+     "A": 55,
+     "B": 564,
+     "C": 466,
+     "D": 858,
+     "E": 57
+    },
+    "duolingo": {
+     "A": 325,
+     "B": 315,
+     "C": 827,
+     "D": 461,
+     "E": 72
+    }
+   },
+   "option_share_by_class": {
+    "gmail": 0.9945,
+    "googlemaps": 0.9895,
+    "googlemeet": 0.9965,
+    "youtube": 0.977,
+    "discord": 0.141,
+    "outlook": 0.6855,
+    "onedrive": 0.03,
+    "dropbox": 0.996,
+    "linkedin": 0.841,
+    "whatsapp": 0.985,
+    "skype": 0.528,
+    "spotify": 0.994,
+    "facebooklite": 0.992,
+    "twitter": 0.9995,
+    "instagram": 0.9895,
+    "duolingo": 0.997
+   },
+   "option_share_by_scenario": {
+    "A": 0.8081803455723542,
+    "B": 0.8777448071216617,
+    "C": 0.8397924257480401,
+    "D": 0.7715622910630711,
+    "E": 0.8751660026560425
+   }
+  },
+  "flow": {
+   "presence": 0.12297872679991291,
+   "option": 0.43633291277259056,
+   "header": 0.5970049220420652,
+   "header_option": 0.6222685306402014,
+   "header_no_ts": 0.542066290718315,
+   "option@option": 0.42515684392249875,
+   "chance": 0.0625
+  },
+  "scenario": {
+   "A": {
+    "presence": 0.1236246306274987,
+    "option": 0.13849214908558605,
+    "header": 0.399901641932299,
+    "header_option": 0.4025599999793191,
+    "header_no_ts": 0.38416578334120544,
+    "option@option": 0.0834708914338484,
+    "chance": 0.0625,
+    "n_classes": 16
+   },
+   "B": {
+    "presence": 0.12362938596491227,
+    "option": 0.16077189829258018,
+    "header": 0.47544174527423716,
+    "header_option": 0.47827779310844737,
+    "header_no_ts": 0.44784789249526,
+    "option@option": 0.1092080123389506,
+    "chance": 0.0625,
+    "n_classes": 16
+   },
+   "C": {
+    "presence": 0.12176868126220577,
+    "option": 0.1070940916107613,
+    "header": 0.3952438295175694,
+    "header_option": 0.3980981987047115,
+    "header_no_ts": 0.36942374992369653,
+    "option@option": 0.05195688922432137,
+    "chance": 0.0625,
+    "n_classes": 16
+   },
+   "D": {
+    "presence": 0.12201612903225806,
+    "option": 0.12370986030055542,
+    "header": 0.46933724304521124,
+    "header_option": 0.46415998483174675,
+    "header_no_ts": 0.4012484706945326,
+    "option@option": 0.06622545368508202,
+    "chance": 0.0625,
+    "n_classes": 16
+   },
+   "E": {
+    "presence": 0.195,
+    "option": 0.1549149498776541,
+    "header": 0.42256272984183346,
+    "header_option": 0.4282429342531479,
+    "header_no_ts": 0.3486157936188745,
+    "option@option": 0.06936569881257124,
+    "chance": 0.1,
+    "n_classes": 10
+   }
+  },
+  "scenario_flow": {
+   "A": {
+    "option": 0.43633291277259056,
+    "header": 0.5970049220420652,
+    "header_no_ts": 0.542066290718315,
+    "option@option": 0.42515684392249875
+   },
+   "B": {
+    "option": 0.43633291277259056,
+    "header": 0.5970049220420652,
+    "header_no_ts": 0.542066290718315,
+    "option@option": 0.42515684392249875
+   },
+   "C": {
+    "option": 0.43633291277259056,
+    "header": 0.5970049220420652,
+    "header_no_ts": 0.542066290718315,
+    "option@option": 0.42515684392249875
+   },
+   "D": {
+    "option": 0.43633291277259056,
+    "header": 0.5970049220420652,
+    "header_no_ts": 0.542066290718315,
+    "option@option": 0.42515684392249875
+   },
+   "E": {
+    "option": 0.5571595054411727,
+    "header": 0.6882186909125636,
+    "header_no_ts": 0.6206731058447145,
+    "option@option": 0.5066845533504264
+   }
+  },
+  "scenario_mean": {
+   "presence": 0.13720776537737495,
+   "option": 0.1369965898334274,
+   "header": 0.43249743792223005,
+   "header_option": 0.4342677821754745,
+   "header_no_ts": 0.3902603380147138,
+   "option@option": 0.07604538909895472,
+   "chance": 0.06999999999999999
+  },
+  "scenario_flow_mean": {
+   "option": 0.460498231306307,
+   "header": 0.6152476758161649,
+   "header_no_ts": 0.5577876537435948,
+   "option@option": 0.4414623858080843
+  },
+  "header_no_ts_beats_option": 5,
+  "recording": {
+   "option": 0.13132528452895698,
+   "header": 0.41073563088356946,
+   "header_no_ts": 0.39668485269672904,
+   "option@option": 0.08088676278016779,
+   "chance": 0.0625,
+   "n": 32
+  },
+  "recording_flow": {
+   "option": 0.43633291277259056,
+   "header": 0.5970049220420652,
+   "header_no_ts": 0.542066290718315,
+   "option@option": 0.42515684392249875
+  },
+  "day": {
+   "option": 0.10478776055977468,
+   "header": 0.3883790003465149,
+   "header_no_ts": 0.37681808747112566,
+   "option@option": 0.05306205774161342,
+   "chance": 0.0625,
+   "n": 32
+  },
+  "day_flow": {
+   "option": 0.43633291277259056,
+   "header": 0.5970049220420652,
+   "header_no_ts": 0.542066290718315,
+   "option@option": 0.42515684392249875
+  },
+  "gap": {
+   "bins": {
+    "under 1 h": {
+     "rows": 443,
+     "recordings": 40,
+     "classes": [
+      "dropbox",
+      "duolingo",
+      "facebooklite",
+      "gmail",
+      "googlemaps",
+      "googlemeet",
+      "instagram",
+      "outlook",
+      "skype",
+      "spotify",
+      "whatsapp",
+      "youtube"
+     ],
+     "same_date_rows": 443,
+     "gap_h_range": [
+      0.010108030835787455,
+      0.8391064930624432
+     ],
+     "option@option": 0.3684506227691848,
+     "header@option": 0.5518148866336711,
+     "header_no_ts@option": 0.4826139883378848,
+     "option": 0.3599958239215164,
+     "header": 0.5478432684464057,
+     "header_no_ts": 0.48110439276128497
+    },
+    "1 to 12 h": {
+     "rows": 440,
+     "recordings": 50,
+     "classes": [
+      "dropbox",
+      "duolingo",
+      "facebooklite",
+      "gmail",
+      "googlemaps",
+      "linkedin",
+      "onedrive",
+      "outlook",
+      "twitter",
+      "youtube"
+     ],
+     "same_date_rows": 423,
+     "gap_h_range": [
+      1.372011829747094,
+      11.711651115020116
+     ],
+     "option@option": 0.07655019737143434,
+     "header@option": 0.36544457662509033,
+     "header_no_ts@option": 0.3694027319030021,
+     "option": 0.0773808916606646,
+     "header": 0.36172461394359035,
+     "header_no_ts": 0.36411961049822783
+    },
+    "12 h or more": {
+     "rows": 2380,
+     "recordings": 200,
+     "classes": [
+      "discord",
+      "dropbox",
+      "duolingo",
+      "facebooklite",
+      "gmail",
+      "googlemaps",
+      "googlemeet",
+      "instagram",
+      "linkedin",
+      "onedrive",
+      "outlook",
+      "skype",
+      "spotify",
+      "twitter",
+      "whatsapp",
+      "youtube"
+     ],
+     "same_date_rows": 49,
+     "gap_h_range": [
+      12.0430577258269,
+      481.89658169832495
+     ],
+     "option@option": 0.060710165114087715,
+     "header@option": 0.3672360129058911,
+     "header_no_ts@option": 0.3697999983392159,
+     "option": 0.05795401900327108,
+     "header": 0.367675700274673,
+     "header_no_ts": 0.36733266359710504
+    }
+   },
+   "assignments_used": 32,
+   "balanced": {
+    "option": 0.13132528452895698,
+    "header": 0.41073563088356946,
+    "header_no_ts": 0.39668485269672904
+   }
+  }
+ }
+}
