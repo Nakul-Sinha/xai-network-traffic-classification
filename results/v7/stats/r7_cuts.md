@@ -1,0 +1,45 @@
+# Length-only comparison at four necessity cuts (masked byte CNN, 7 tasks, 4 sources)
+
+## cut 2%: used 9.02, undefined runs 0, length AUROC 0.913
+- IG, data baseline: mean 0.93 (+0.02, 6/7); sum 0.98 (+0.07, 7/7); signed_sum 0.97 (+0.05, 6/7)
+- DeepSHAP: mean 0.92 (+0.01, 5/7); sum 0.97 (+0.06, 7/7); signed_sum 0.96 (+0.05, 6/7)
+- KernelSHAP: mean 0.91 (-0.00, 4/7); sum 0.99 (+0.08, 7/7); signed_sum 0.98 (+0.07, 7/7)
+- LIME: mean 0.81 (-0.10, 1/7); sum 0.98 (+0.07, 7/7); signed_sum 0.98 (+0.06, 7/7)
+- Occlusion (zero field): mean 0.97 (+0.06, 7/7); sum 0.97 (+0.06, 7/7); signed_sum 0.97 (+0.06, 7/7)
+- Saliency: mean 0.55 (-0.36, 1/7); sum 0.95 (+0.03, 4/7); signed_sum 0.87 (-0.04, 2/7)
+- SmoothGrad: mean 0.54 (-0.38, 1/7); sum 0.94 (+0.02, 4/7); signed_sum 0.84 (-0.07, 2/7)
+- Grad x Input: mean 0.89 (-0.02, 4/7); sum 0.97 (+0.06, 6/7); signed_sum 0.97 (+0.05, 6/7)
+- IntegratedGradients: mean 0.90 (-0.02, 5/7); sum 0.97 (+0.06, 6/7); signed_sum 0.96 (+0.05, 6/7)
+
+## cut 5%: used 7.97, undefined runs 0, length AUROC 0.868
+- IG, data baseline: mean 0.90 (+0.04, 6/7); sum 0.98 (+0.12, 7/7); signed_sum 0.97 (+0.11, 7/7)
+- DeepSHAP: mean 0.89 (+0.02, 6/7); sum 0.97 (+0.11, 7/7); signed_sum 0.96 (+0.09, 6/7)
+- KernelSHAP: mean 0.88 (+0.02, 4/7); sum 0.99 (+0.12, 7/7); signed_sum 0.98 (+0.11, 7/7)
+- LIME: mean 0.78 (-0.08, 2/7); sum 0.98 (+0.11, 7/7); signed_sum 0.97 (+0.10, 7/7)
+- Occlusion (zero field): mean 0.96 (+0.10, 7/7); sum 0.96 (+0.10, 7/7); signed_sum 0.96 (+0.10, 7/7)
+- Saliency: mean 0.59 (-0.27, 1/7); sum 0.96 (+0.09, 6/7); signed_sum 0.87 (+0.00, 3/7)
+- SmoothGrad: mean 0.59 (-0.28, 1/7); sum 0.95 (+0.08, 5/7); signed_sum 0.87 (-0.00, 4/7)
+- Grad x Input: mean 0.85 (-0.02, 3/7); sum 0.96 (+0.09, 7/7); signed_sum 0.94 (+0.08, 6/7)
+- IntegratedGradients: mean 0.87 (+0.00, 4/7); sum 0.96 (+0.10, 7/7); signed_sum 0.95 (+0.08, 6/7)
+
+## cut 10%: used 6.83, undefined runs 0, length AUROC 0.794
+- IG, data baseline: mean 0.86 (+0.07, 4/7); sum 0.99 (+0.20, 7/7); signed_sum 0.98 (+0.19, 6/7)
+- DeepSHAP: mean 0.85 (+0.05, 4/7); sum 0.98 (+0.19, 7/7); signed_sum 0.96 (+0.17, 6/7)
+- KernelSHAP: mean 0.85 (+0.05, 4/7); sum 0.99 (+0.20, 7/7); signed_sum 0.99 (+0.19, 7/7)
+- LIME: mean 0.74 (-0.05, 1/7); sum 0.97 (+0.18, 6/7); signed_sum 0.97 (+0.18, 6/7)
+- Occlusion (zero field): mean 0.90 (+0.11, 6/7); sum 0.90 (+0.11, 6/7); signed_sum 0.90 (+0.11, 6/7)
+- Saliency: mean 0.62 (-0.17, 1/7); sum 0.95 (+0.15, 5/7); signed_sum 0.87 (+0.07, 3/7)
+- SmoothGrad: mean 0.62 (-0.17, 1/7); sum 0.95 (+0.16, 5/7); signed_sum 0.87 (+0.07, 3/7)
+- Grad x Input: mean 0.79 (-0.00, 3/7); sum 0.94 (+0.15, 6/7); signed_sum 0.90 (+0.11, 5/7)
+- IntegratedGradients: mean 0.82 (+0.03, 4/7); sum 0.95 (+0.16, 7/7); signed_sum 0.92 (+0.13, 5/7)
+
+## cut 20%: used 4.42, undefined runs 0, length AUROC 0.582
+- IG, data baseline: mean 0.88 (+0.30, 7/7); sum 0.98 (+0.39, 7/7); signed_sum 0.98 (+0.40, 7/7)
+- DeepSHAP: mean 0.88 (+0.29, 7/7); sum 0.96 (+0.38, 7/7); signed_sum 0.97 (+0.38, 7/7)
+- KernelSHAP: mean 0.89 (+0.31, 7/7); sum 0.96 (+0.38, 7/7); signed_sum 0.99 (+0.41, 7/7)
+- LIME: mean 0.83 (+0.25, 7/7); sum 0.91 (+0.33, 7/7); signed_sum 0.96 (+0.38, 7/7)
+- Occlusion (zero field): mean 0.87 (+0.29, 7/7); sum 0.87 (+0.29, 7/7); signed_sum 0.87 (+0.29, 7/7)
+- Saliency: mean 0.80 (+0.22, 7/7); sum 0.93 (+0.35, 7/7); signed_sum 0.91 (+0.33, 7/7)
+- SmoothGrad: mean 0.80 (+0.22, 7/7); sum 0.94 (+0.36, 7/7); signed_sum 0.92 (+0.34, 7/7)
+- Grad x Input: mean 0.83 (+0.25, 7/7); sum 0.90 (+0.32, 7/7); signed_sum 0.91 (+0.32, 7/7)
+- IntegratedGradients: mean 0.85 (+0.27, 7/7); sum 0.90 (+0.32, 7/7); signed_sum 0.90 (+0.32, 7/7)

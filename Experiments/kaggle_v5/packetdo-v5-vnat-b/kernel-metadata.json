@@ -1,0 +1,18 @@
+{
+ "id": "nakuls1nha/packetdo-v5-vnat-b",
+ "title": "packetdo-v5-vnat-b",
+ "code_file": "run.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "nakuls1nha/packetdo-v2-code"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "nakuls1nha/packetdo-v4-vnat-fetch",
+  "nakuls1nha/packetdo-v5-vnat-fetch"
+ ]
+}

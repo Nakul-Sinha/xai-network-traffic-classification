@@ -1,0 +1,30 @@
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Model & Explainer & mean & sum & max & L2 & $|\Sigma|$ & conc. \\
+\midrule
+CNN, masked & Saliency & 0.59 & 0.96 & 0.79 & 0.88 & 0.87 & 0.96 \\
+ & SmoothGrad & 0.59 & 0.95 & 0.75 & 0.85 & 0.87 & 0.96 \\
+ & IG (zero) & 0.87 & 0.96 & 0.94 & 0.96 & 0.95 & 0.92 \\
+ & Grad\,$\times$\,Input & 0.85 & 0.96 & 0.94 & 0.94 & 0.94 & 0.90 \\
+ & LIME & 0.78 & 0.98 & 0.94 & 0.97 & 0.97 & 0.98 \\
+ & DeepSHAP & 0.89 & 0.97 & 0.94 & 0.95 & 0.96 & 0.96 \\
+ & IG (data) & 0.90 & 0.98 & 0.96 & 0.97 & 0.97 & 0.99 \\
+ & KernelSHAP & 0.88 & 0.99 & 0.96 & 0.98 & 0.98 & 0.99 \\
+ & \emph{length only} & \multicolumn{5}{c}{0.87} & -- \\
+\midrule
+CNN, unmasked & Saliency & 0.81 & 0.97 & 0.89 & 0.92 & 0.91 & 0.90 \\
+ & SmoothGrad & 0.82 & 0.96 & 0.88 & 0.92 & 0.91 & 0.90 \\
+ & IG (zero) & 0.87 & 0.97 & 0.95 & 0.97 & 0.96 & 0.86 \\
+ & Grad\,$\times$\,Input & 0.86 & 0.98 & 0.94 & 0.96 & 0.95 & 0.87 \\
+ & LIME & 0.81 & 0.96 & 0.90 & 0.95 & 0.94 & 0.89 \\
+ & DeepSHAP & 0.88 & 0.98 & 0.94 & 0.97 & 0.97 & 0.93 \\
+ & IG (data) & 0.90 & 0.98 & 0.95 & 0.97 & 0.98 & 0.98 \\
+ & KernelSHAP & 0.89 & 0.99 & 0.96 & 0.99 & 0.99 & 0.98 \\
+ & \emph{length only} & \multicolumn{5}{c}{0.86} & -- \\
+\midrule
+ET-BERT & Attention & 0.83 & 0.79 & 0.82 & 0.80 & 0.79 & 0.88 \\
+ & Saliency & 0.87 & 0.83 & 0.85 & 0.84 & 0.83 & 0.95 \\
+ & IG (zero) & 0.89 & 0.94 & 0.89 & 0.92 & 0.94 & 0.97 \\
+ & \emph{length only} & \multicolumn{5}{c}{0.49} & -- \\
+\bottomrule
+\end{tabular}

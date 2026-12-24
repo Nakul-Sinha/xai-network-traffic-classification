@@ -1,0 +1,5305 @@
+{
+ "runs": [
+  {
+   "task": "itc_apps",
+   "seed": 3,
+   "same_sample": true,
+   "n_cand": 12,
+   "n_unused": 1,
+   "acc": 0.41607663473552686,
+   "model": "cnn",
+   "pad_share": {
+    "Saliency": 0.05565083399415016,
+    "IntegratedGradients": 0.0,
+    "DeepSHAP": 0.07923360168933868,
+    "Grad x Input": 0.0,
+    "SmoothGrad": 0.057521138340234756,
+    "IG, data baseline": 0.06780771911144257,
+    "KernelSHAP": 0.07732556015253067,
+    "LIME": 0.09195245057344437,
+    "Saliency x spread": 0.10187124460935593,
+    "bytes": 0.120171875
+   },
+   "scores": {
+    "length|-": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.10614382349675966,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "spread|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.3846153846153847,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7407407407407407
+    },
+    "change size|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.1188811188811189,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "spread|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.2657342657342658,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "change size|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.1328671328671329,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7777777777777778
+    },
+    "Saliency|mean": {
+     "auroc": 0.5454545454545454,
+     "fc": 0.0,
+     "rho": 0.30069930069930073,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.5454545454545454,
+     "auroc@0.05": 0.5454545454545454,
+     "auroc@0.1": 0.5454545454545454,
+     "auroc@0.2": 0.4444444444444444
+    },
+    "IntegratedGradients|mean": {
+     "auroc": 0.8181818181818182,
+     "fc": 0.0,
+     "rho": 0.6643356643356644,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.8181818181818182,
+     "auroc@0.05": 0.8181818181818182,
+     "auroc@0.1": 0.8181818181818182,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "DeepSHAP|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7412587412587414,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7407407407407407
+    },
+    "Grad x Input|mean": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.7622377622377624,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "SmoothGrad|mean": {
+     "auroc": 0.5454545454545454,
+     "fc": 0.0,
+     "rho": 0.30069930069930073,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.5454545454545454,
+     "auroc@0.05": 0.5454545454545454,
+     "auroc@0.1": 0.5454545454545454,
+     "auroc@0.2": 0.4444444444444444
+    },
+    "IG, data baseline|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7202797202797203,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "KernelSHAP|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7202797202797203,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "LIME|mean": {
+     "auroc": 0.8181818181818182,
+     "fc": 0.0,
+     "rho": 0.49650349650349657,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.8181818181818182,
+     "auroc@0.05": 0.8181818181818182,
+     "auroc@0.1": 0.8181818181818182,
+     "auroc@0.2": 0.5555555555555556
+    },
+    "Saliency x spread|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6643356643356644,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.6296296296296297
+    },
+    "Saliency|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7552447552447553,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "IntegratedGradients|sum": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.6503496503496504,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "DeepSHAP|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9090909090909092,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "Grad x Input|sum": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.7832167832167832,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 1.0
+    },
+    "SmoothGrad|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7552447552447553,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "IG, data baseline|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8811188811188813,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "KernelSHAP|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8811188811188813,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "LIME|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8041958041958043,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "Saliency x spread|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8531468531468532,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "Saliency|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.5874125874125874,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.6666666666666666
+    },
+    "IntegratedGradients|max": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.7762237762237763,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "DeepSHAP|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9090909090909092,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "Grad x Input|max": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.8111888111888113,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "SmoothGrad|max": {
+     "auroc": 0.6363636363636364,
+     "fc": 0.0,
+     "rho": 0.4895104895104896,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.6363636363636364,
+     "auroc@0.05": 0.6363636363636364,
+     "auroc@0.1": 0.6363636363636364,
+     "auroc@0.2": 0.5555555555555556
+    },
+    "IG, data baseline|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9370629370629372,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8888888888888888
+    },
+    "KernelSHAP|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9090909090909092,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "LIME|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7902097902097903,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "Saliency x spread|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8461538461538463,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "Saliency|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6433566433566434,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "IntegratedGradients|l2": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.8531468531468532,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 1.0
+    },
+    "DeepSHAP|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9720279720279721,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "Grad x Input|l2": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.9300699300699302,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 1.0
+    },
+    "SmoothGrad|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6783216783216784,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7777777777777778
+    },
+    "IG, data baseline|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9790209790209792,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "KernelSHAP|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9860139860139862,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "LIME|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8251748251748254,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "Saliency x spread|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8951048951048951,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8888888888888888
+    },
+    "Saliency|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6083916083916086,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "IntegratedGradients|signed_sum": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.7622377622377624,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 1.0
+    },
+    "DeepSHAP|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9720279720279721,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "Grad x Input|signed_sum": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.9020979020979022,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "SmoothGrad|signed_sum": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.6363636363636365,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "IG, data baseline|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9790209790209792,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "KernelSHAP|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9090909090909092,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "LIME|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7342657342657343,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "Saliency x spread|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9090909090909092,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8888888888888888
+    },
+    "Occlusion|-": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.5174825174825175,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9090909090909091,
+     "auroc@0.2": 0.8888888888888888
+    }
+   },
+   "n_used@0.02": 11,
+   "n_used@0.05": 11,
+   "n_used@0.1": 11,
+   "n_used@0.2": 9
+  },
+  {
+   "task": "itc_apps",
+   "seed": 4,
+   "same_sample": true,
+   "n_cand": 12,
+   "n_unused": 1,
+   "acc": 0.4448835274542429,
+   "model": "cnn",
+   "pad_share": {
+    "Saliency": 0.05975811928510666,
+    "IntegratedGradients": 0.0,
+    "DeepSHAP": 0.08275692909955978,
+    "Grad x Input": 0.0,
+    "SmoothGrad": 0.05112059786915779,
+    "IG, data baseline": 0.0797600969672203,
+    "KernelSHAP": 0.08160997182130814,
+    "LIME": 0.1037096381187439,
+    "Saliency x spread": 0.0991760715842247,
+    "bytes": 0.132484375
+   },
+   "scores": {
+    "length|-": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.15006540563334989,
+     "top1": 0.0,
+     "pairs": [
+      1.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.75,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "spread|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.4125874125874127,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.65,
+     "auroc@0.2": 0.7407407407407407
+    },
+    "change size|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.10489510489510491,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.6,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "spread|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.3076923076923077,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.8,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "change size|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.1958041958041958,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.7,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "Saliency|mean": {
+     "auroc": 0.6363636363636364,
+     "fc": 0.0,
+     "rho": 0.2657342657342658,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.6363636363636364,
+     "auroc@0.05": 0.6363636363636364,
+     "auroc@0.1": 0.6,
+     "auroc@0.2": 0.4444444444444444
+    },
+    "IntegratedGradients|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6713286713286714,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.75,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "DeepSHAP|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6923076923076924,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.85,
+     "auroc@0.2": 0.7407407407407407
+    },
+    "Grad x Input|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7272727272727274,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.75,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "SmoothGrad|mean": {
+     "auroc": 0.5454545454545454,
+     "fc": 0.0,
+     "rho": 0.2657342657342658,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.5454545454545454,
+     "auroc@0.05": 0.5454545454545454,
+     "auroc@0.1": 0.65,
+     "auroc@0.2": 0.48148148148148145
+    },
+    "IG, data baseline|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6923076923076924,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.85,
+     "auroc@0.2": 0.7407407407407407
+    },
+    "KernelSHAP|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6713286713286714,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.85,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "LIME|mean": {
+     "auroc": 0.9090909090909091,
+     "fc": 0.0,
+     "rho": 0.5664335664335665,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 0.9090909090909091,
+     "auroc@0.05": 0.9090909090909091,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.7037037037037037
+    },
+    "Saliency x spread|mean": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6153846153846154,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.75,
+     "auroc@0.2": 0.6296296296296297
+    },
+    "Saliency|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6923076923076924,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "IntegratedGradients|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7552447552447553,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.85,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "DeepSHAP|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8601398601398602,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "Grad x Input|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8391608391608393,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "SmoothGrad|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6783216783216784,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "IG, data baseline|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9440559440559443,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "KernelSHAP|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8531468531468532,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "LIME|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8321678321678322,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "Saliency x spread|sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8461538461538463,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "Saliency|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6223776223776225,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.7407407407407407
+    },
+    "IntegratedGradients|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7832167832167832,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "DeepSHAP|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9370629370629372,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "Grad x Input|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7762237762237763,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.85,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "SmoothGrad|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6363636363636365,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "IG, data baseline|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9300699300699302,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "KernelSHAP|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8741258741258742,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "LIME|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8601398601398602,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8518518518518519
+    },
+    "Saliency x spread|max": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8531468531468532,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.85,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "Saliency|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7272727272727274,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "IntegratedGradients|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8181818181818183,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "DeepSHAP|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9720279720279721,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "Grad x Input|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8601398601398602,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "SmoothGrad|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6643356643356644,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "IG, data baseline|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9930069930069931,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "KernelSHAP|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9160839160839163,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "LIME|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9160839160839163,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8888888888888888
+    },
+    "Saliency x spread|l2": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9790209790209792,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "Saliency|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6713286713286714,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.7407407407407407
+    },
+    "IntegratedGradients|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.7832167832167832,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "DeepSHAP|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9510489510489512,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.95,
+     "auroc@0.2": 1.0
+    },
+    "Grad x Input|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8601398601398602,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9629629629629629
+    },
+    "SmoothGrad|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6713286713286714,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.8148148148148148
+    },
+    "IG, data baseline|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9790209790209792,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 1.0
+    },
+    "KernelSHAP|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9020979020979022,
+     "top1": 1.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.9,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "LIME|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.8811188811188813,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 1.0,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "Saliency x spread|signed_sum": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.9370629370629372,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.85,
+     "auroc@0.2": 0.9259259259259259
+    },
+    "Occlusion|-": {
+     "auroc": 1.0,
+     "fc": 0.0,
+     "rho": 0.6433566433566434,
+     "top1": 0.0,
+     "pairs": [
+      2.0,
+      2
+     ],
+     "auroc@0.02": 1.0,
+     "auroc@0.05": 1.0,
+     "auroc@0.1": 0.8,
+     "auroc@0.2": 0.8888888888888888
+    }
+   },
+   "n_used@0.02": 11,
+   "n_used@0.05": 11,
+   "n_used@0.1": 10,
+   "n_used@0.2": 9
+  }
+ ],
+ "summary": {
+  "tasks": [
+   "itc_apps"
+  ],
+  "runs": {
+   "itc_apps": 2
+  },
+  "same_sample": {
+   "itc_apps": true
+  },
+  "n_unused": {
+   "itc_apps": 1.0
+  },
+  "pad_share": {
+   "itc_apps": {
+    "Saliency": 0.05770447663962841,
+    "IntegratedGradients": 0.0,
+    "DeepSHAP": 0.08099526539444923,
+    "Grad x Input": 0.0,
+    "SmoothGrad": 0.054320868104696274,
+    "IG, data baseline": 0.07378390803933144,
+    "KernelSHAP": 0.0794677659869194,
+    "LIME": 0.09783104434609413,
+    "Saliency x spread": 0.10052365809679031,
+    "bytes": 0.12632812499999999
+   }
+  },
+  "scores": {
+   "length|-": {
+    "auroc": 0.9090909090909091,
+    "auroc_task": {
+     "itc_apps": 0.9090909090909091
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.1281046145650548,
+    "rho_task": {
+     "itc_apps": 0.1281046145650548
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9090909090909091,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9090909090909091
+    },
+    "auroc@0.05": 0.9090909090909091,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9090909090909091
+    },
+    "auroc@0.1": 0.8295454545454546,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8295454545454546
+    },
+    "auroc@0.2": 0.8518518518518519,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8518518518518519
+    },
+    "pairs_pooled_count": [
+     2.0,
+     4
+    ],
+    "pairs_source_mean": 0.5,
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     0,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     1,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     0,
+     2
+    ]
+   },
+   "spread|mean": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.3986013986013987,
+    "rho_task": {
+     "itc_apps": 0.3986013986013987
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.825,
+    "auroc@0.1_task": {
+     "itc_apps": 0.825
+    },
+    "auroc@0.2": 0.7407407407407407,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7407407407407407
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 0,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "change size|mean": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.1118881118881119,
+    "rho_task": {
+     "itc_apps": 0.1118881118881119
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.8,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8
+    },
+    "auroc@0.2": 0.7037037037037037,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7037037037037037
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 0,
+    "beats length@0.2": 0,
+    "rho above length": [
+     1,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     0,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     0,
+     2
+    ]
+   },
+   "spread|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.2867132867132868,
+    "rho_task": {
+     "itc_apps": 0.2867132867132868
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.9,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9
+    },
+    "auroc@0.2": 0.8518518518518519,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8518518518518519
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ]
+   },
+   "change size|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.16433566433566435,
+    "rho_task": {
+     "itc_apps": 0.16433566433566435
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.85,
+    "auroc@0.1_task": {
+     "itc_apps": 0.85
+    },
+    "auroc@0.2": 0.7962962962962963,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7962962962962963
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     0,
+     2
+    ]
+   },
+   "Saliency|mean": {
+    "auroc": 0.5909090909090908,
+    "auroc_task": {
+     "itc_apps": 0.5909090909090908
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.28321678321678323,
+    "rho_task": {
+     "itc_apps": 0.28321678321678323
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.5909090909090908,
+    "auroc@0.02_task": {
+     "itc_apps": 0.5909090909090908
+    },
+    "auroc@0.05": 0.5909090909090908,
+    "auroc@0.05_task": {
+     "itc_apps": 0.5909090909090908
+    },
+    "auroc@0.1": 0.5727272727272728,
+    "auroc@0.1_task": {
+     "itc_apps": 0.5727272727272728
+    },
+    "auroc@0.2": 0.4444444444444444,
+    "auroc@0.2_task": {
+     "itc_apps": 0.4444444444444444
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 0,
+    "beats length@0.02": 0,
+    "beats length@0.05": 0,
+    "beats length@0.1": 0,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 0,
+    "beats change size (mean)@0.2": 0,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     1,
+     2
+    ]
+   },
+   "IntegratedGradients|mean": {
+    "auroc": 0.9090909090909092,
+    "auroc_task": {
+     "itc_apps": 0.9090909090909092
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.6678321678321679,
+    "rho_task": {
+     "itc_apps": 0.6678321678321679
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9090909090909092,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9090909090909092
+    },
+    "auroc@0.05": 0.9090909090909092,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9090909090909092
+    },
+    "auroc@0.1": 0.7840909090909092,
+    "auroc@0.1_task": {
+     "itc_apps": 0.7840909090909092
+    },
+    "auroc@0.2": 0.8333333333333333,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8333333333333333
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 0,
+    "beats length@0.02": 0,
+    "beats length@0.05": 0,
+    "beats length@0.1": 0,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 0,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "DeepSHAP|mean": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7167832167832169,
+    "rho_task": {
+     "itc_apps": 0.7167832167832169
+    },
+    "top1": 0.5,
+    "top1_task": {
+     "itc_apps": 0.5
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.925,
+    "auroc@0.1_task": {
+     "itc_apps": 0.925
+    },
+    "auroc@0.2": 0.7407407407407407,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7407407407407407
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Grad x Input|mean": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7447552447552449,
+    "rho_task": {
+     "itc_apps": 0.7447552447552449
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.8295454545454546,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8295454545454546
+    },
+    "auroc@0.2": 0.8518518518518519,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8518518518518519
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 0,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "SmoothGrad|mean": {
+    "auroc": 0.5454545454545454,
+    "auroc_task": {
+     "itc_apps": 0.5454545454545454
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.28321678321678323,
+    "rho_task": {
+     "itc_apps": 0.28321678321678323
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.5454545454545454,
+    "auroc@0.02_task": {
+     "itc_apps": 0.5454545454545454
+    },
+    "auroc@0.05": 0.5454545454545454,
+    "auroc@0.05_task": {
+     "itc_apps": 0.5454545454545454
+    },
+    "auroc@0.1": 0.5977272727272727,
+    "auroc@0.1_task": {
+     "itc_apps": 0.5977272727272727
+    },
+    "auroc@0.2": 0.4629629629629629,
+    "auroc@0.2_task": {
+     "itc_apps": 0.4629629629629629
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 0,
+    "beats length@0.02": 0,
+    "beats length@0.05": 0,
+    "beats length@0.1": 0,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 0,
+    "beats change size (mean)@0.2": 0,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     1,
+     2
+    ]
+   },
+   "IG, data baseline|mean": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7062937062937064,
+    "rho_task": {
+     "itc_apps": 0.7062937062937064
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.925,
+    "auroc@0.1_task": {
+     "itc_apps": 0.925
+    },
+    "auroc@0.2": 0.7222222222222222,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7222222222222222
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "KernelSHAP|mean": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.6958041958041958,
+    "rho_task": {
+     "itc_apps": 0.6958041958041958
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.925,
+    "auroc@0.1_task": {
+     "itc_apps": 0.925
+    },
+    "auroc@0.2": 0.7037037037037037,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7037037037037037
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 0,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "LIME|mean": {
+    "auroc": 0.8636363636363636,
+    "auroc_task": {
+     "itc_apps": 0.8636363636363636
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.5314685314685315,
+    "rho_task": {
+     "itc_apps": 0.5314685314685315
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.8636363636363636,
+    "auroc@0.02_task": {
+     "itc_apps": 0.8636363636363636
+    },
+    "auroc@0.05": 0.8636363636363636,
+    "auroc@0.05_task": {
+     "itc_apps": 0.8636363636363636
+    },
+    "auroc@0.1": 0.8590909090909091,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8590909090909091
+    },
+    "auroc@0.2": 0.6296296296296297,
+    "auroc@0.2_task": {
+     "itc_apps": 0.6296296296296297
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 0,
+    "beats length@0.02": 0,
+    "beats length@0.05": 0,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 0,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency x spread|mean": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.6398601398601399,
+    "rho_task": {
+     "itc_apps": 0.6398601398601399
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.875,
+    "auroc@0.1_task": {
+     "itc_apps": 0.875
+    },
+    "auroc@0.2": 0.6296296296296297,
+    "auroc@0.2_task": {
+     "itc_apps": 0.6296296296296297
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 0,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7237762237762239,
+    "rho_task": {
+     "itc_apps": 0.7237762237762239
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.9259259259259259,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9259259259259259
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IntegratedGradients|sum": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7027972027972029,
+    "rho_task": {
+     "itc_apps": 0.7027972027972029
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.8795454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8795454545454545
+    },
+    "auroc@0.2": 0.9444444444444444,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9444444444444444
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "DeepSHAP|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8846153846153847,
+    "rho_task": {
+     "itc_apps": 0.8846153846153847
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.975,
+    "auroc@0.1_task": {
+     "itc_apps": 0.975
+    },
+    "auroc@0.2": 1.0,
+    "auroc@0.2_task": {
+     "itc_apps": 1.0
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Grad x Input|sum": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8111888111888113,
+    "rho_task": {
+     "itc_apps": 0.8111888111888113
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.9295454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9295454545454545
+    },
+    "auroc@0.2": 1.0,
+    "auroc@0.2_task": {
+     "itc_apps": 1.0
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "SmoothGrad|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7167832167832169,
+    "rho_task": {
+     "itc_apps": 0.7167832167832169
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.9259259259259259,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9259259259259259
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IG, data baseline|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9125874125874127,
+    "rho_task": {
+     "itc_apps": 0.9125874125874127
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.975,
+    "auroc@0.1_task": {
+     "itc_apps": 0.975
+    },
+    "auroc@0.2": 1.0,
+    "auroc@0.2_task": {
+     "itc_apps": 1.0
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "KernelSHAP|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8671328671328673,
+    "rho_task": {
+     "itc_apps": 0.8671328671328673
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.962962962962963,
+    "auroc@0.2_task": {
+     "itc_apps": 0.962962962962963
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "LIME|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8181818181818182,
+    "rho_task": {
+     "itc_apps": 0.8181818181818182
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 1.0,
+    "auroc@0.2_task": {
+     "itc_apps": 1.0
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency x spread|sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8496503496503498,
+    "rho_task": {
+     "itc_apps": 0.8496503496503498
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.9629629629629629,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9629629629629629
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency|max": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.604895104895105,
+    "rho_task": {
+     "itc_apps": 0.604895104895105
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.7037037037037037,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7037037037037037
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 0,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IntegratedGradients|max": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7797202797202798,
+    "rho_task": {
+     "itc_apps": 0.7797202797202798
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.9295454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9295454545454545
+    },
+    "auroc@0.2": 0.962962962962963,
+    "auroc@0.2_task": {
+     "itc_apps": 0.962962962962963
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "DeepSHAP|max": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9230769230769231,
+    "rho_task": {
+     "itc_apps": 0.9230769230769231
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.9074074074074074,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9074074074074074
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Grad x Input|max": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7937062937062938,
+    "rho_task": {
+     "itc_apps": 0.7937062937062938
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.8795454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8795454545454545
+    },
+    "auroc@0.2": 0.9259259259259259,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9259259259259259
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "SmoothGrad|max": {
+    "auroc": 0.8181818181818181,
+    "auroc_task": {
+     "itc_apps": 0.8181818181818181
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.562937062937063,
+    "rho_task": {
+     "itc_apps": 0.562937062937063
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.8181818181818181,
+    "auroc@0.02_task": {
+     "itc_apps": 0.8181818181818181
+    },
+    "auroc@0.05": 0.8181818181818181,
+    "auroc@0.05_task": {
+     "itc_apps": 0.8181818181818181
+    },
+    "auroc@0.1": 0.8181818181818181,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8181818181818181
+    },
+    "auroc@0.2": 0.6851851851851851,
+    "auroc@0.2_task": {
+     "itc_apps": 0.6851851851851851
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 0,
+    "beats length@0.02": 0,
+    "beats length@0.05": 0,
+    "beats length@0.1": 0,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 0,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 0,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IG, data baseline|max": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9335664335664338,
+    "rho_task": {
+     "itc_apps": 0.9335664335664338
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.9074074074074074,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9074074074074074
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "KernelSHAP|max": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8916083916083917,
+    "rho_task": {
+     "itc_apps": 0.8916083916083917
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.8888888888888888,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8888888888888888
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "LIME|max": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8251748251748252,
+    "rho_task": {
+     "itc_apps": 0.8251748251748252
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.8333333333333333,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8333333333333333
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency x spread|max": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8496503496503498,
+    "rho_task": {
+     "itc_apps": 0.8496503496503498
+    },
+    "top1": 0.5,
+    "top1_task": {
+     "itc_apps": 0.5
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.925,
+    "auroc@0.1_task": {
+     "itc_apps": 0.925
+    },
+    "auroc@0.2": 0.8888888888888888,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8888888888888888
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency|l2": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.6853146853146854,
+    "rho_task": {
+     "itc_apps": 0.6853146853146854
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.7592592592592593,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7592592592592593
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IntegratedGradients|l2": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8356643356643358,
+    "rho_task": {
+     "itc_apps": 0.8356643356643358
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.9045454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9045454545454545
+    },
+    "auroc@0.2": 0.9814814814814814,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9814814814814814
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "DeepSHAP|l2": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9720279720279721,
+    "rho_task": {
+     "itc_apps": 0.9720279720279721
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.975,
+    "auroc@0.1_task": {
+     "itc_apps": 0.975
+    },
+    "auroc@0.2": 0.9814814814814814,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9814814814814814
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Grad x Input|l2": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8951048951048952,
+    "rho_task": {
+     "itc_apps": 0.8951048951048952
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.9295454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9295454545454545
+    },
+    "auroc@0.2": 1.0,
+    "auroc@0.2_task": {
+     "itc_apps": 1.0
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "SmoothGrad|l2": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.6713286713286715,
+    "rho_task": {
+     "itc_apps": 0.6713286713286715
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.7962962962962963,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7962962962962963
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IG, data baseline|l2": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9860139860139862,
+    "rho_task": {
+     "itc_apps": 0.9860139860139862
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 1.0,
+    "auroc@0.2_task": {
+     "itc_apps": 1.0
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "KernelSHAP|l2": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9510489510489513,
+    "rho_task": {
+     "itc_apps": 0.9510489510489513
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.962962962962963,
+    "auroc@0.2_task": {
+     "itc_apps": 0.962962962962963
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "LIME|l2": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8706293706293708,
+    "rho_task": {
+     "itc_apps": 0.8706293706293708
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.8703703703703703,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8703703703703703
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency x spread|l2": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9370629370629371,
+    "rho_task": {
+     "itc_apps": 0.9370629370629371
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.975,
+    "auroc@0.1_task": {
+     "itc_apps": 0.975
+    },
+    "auroc@0.2": 0.9444444444444444,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9444444444444444
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency|signed_sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.63986013986014,
+    "rho_task": {
+     "itc_apps": 0.63986013986014
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.7222222222222222,
+    "auroc@0.2_task": {
+     "itc_apps": 0.7222222222222222
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 0,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IntegratedGradients|signed_sum": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.7727272727272728,
+    "rho_task": {
+     "itc_apps": 0.7727272727272728
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.9045454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9045454545454545
+    },
+    "auroc@0.2": 0.9814814814814814,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9814814814814814
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "DeepSHAP|signed_sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9615384615384617,
+    "rho_task": {
+     "itc_apps": 0.9615384615384617
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.975,
+    "auroc@0.1_task": {
+     "itc_apps": 0.975
+    },
+    "auroc@0.2": 0.9814814814814814,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9814814814814814
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Grad x Input|signed_sum": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8811188811188813,
+    "rho_task": {
+     "itc_apps": 0.8811188811188813
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.9045454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9045454545454545
+    },
+    "auroc@0.2": 0.9629629629629629,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9629629629629629
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "SmoothGrad|signed_sum": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.653846153846154,
+    "rho_task": {
+     "itc_apps": 0.653846153846154
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.9545454545454546,
+    "auroc@0.1_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.2": 0.8148148148148148,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8148148148148148
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 0,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 0,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "IG, data baseline|signed_sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9790209790209792,
+    "rho_task": {
+     "itc_apps": 0.9790209790209792
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 1.0,
+    "auroc@0.2_task": {
+     "itc_apps": 1.0
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "KernelSHAP|signed_sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9055944055944056,
+    "rho_task": {
+     "itc_apps": 0.9055944055944056
+    },
+    "top1": 1.0,
+    "top1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.95,
+    "auroc@0.1_task": {
+     "itc_apps": 0.95
+    },
+    "auroc@0.2": 0.962962962962963,
+    "auroc@0.2_task": {
+     "itc_apps": 0.962962962962963
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "LIME|signed_sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.8076923076923077,
+    "rho_task": {
+     "itc_apps": 0.8076923076923077
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 1.0,
+    "auroc@0.1_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.2": 0.8703703703703703,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8703703703703703
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Saliency x spread|signed_sum": {
+    "auroc": 1.0,
+    "auroc_task": {
+     "itc_apps": 1.0
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.9230769230769231,
+    "rho_task": {
+     "itc_apps": 0.9230769230769231
+    },
+    "top1": 0.5,
+    "top1_task": {
+     "itc_apps": 0.5
+    },
+    "auroc@0.02": 1.0,
+    "auroc@0.02_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.05": 1.0,
+    "auroc@0.05_task": {
+     "itc_apps": 1.0
+    },
+    "auroc@0.1": 0.925,
+    "auroc@0.1_task": {
+     "itc_apps": 0.925
+    },
+    "auroc@0.2": 0.9074074074074074,
+    "auroc@0.2_task": {
+     "itc_apps": 0.9074074074074074
+    },
+    "pairs_pooled_count": [
+     4.0,
+     4
+    ],
+    "pairs_source_mean": 1.0,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 1,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   },
+   "Occlusion|-": {
+    "auroc": 0.9545454545454546,
+    "auroc_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "fc": 0.0,
+    "fc_task": {
+     "itc_apps": 0.0
+    },
+    "rho": 0.5804195804195804,
+    "rho_task": {
+     "itc_apps": 0.5804195804195804
+    },
+    "top1": 0.0,
+    "top1_task": {
+     "itc_apps": 0.0
+    },
+    "auroc@0.02": 0.9545454545454546,
+    "auroc@0.02_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.05": 0.9545454545454546,
+    "auroc@0.05_task": {
+     "itc_apps": 0.9545454545454546
+    },
+    "auroc@0.1": 0.8545454545454545,
+    "auroc@0.1_task": {
+     "itc_apps": 0.8545454545454545
+    },
+    "auroc@0.2": 0.8888888888888888,
+    "auroc@0.2_task": {
+     "itc_apps": 0.8888888888888888
+    },
+    "pairs_pooled_count": [
+     3.0,
+     4
+    ],
+    "pairs_source_mean": 0.75,
+    "beats length": 1,
+    "beats length@0.02": 1,
+    "beats length@0.05": 1,
+    "beats length@0.1": 1,
+    "beats length@0.2": 1,
+    "rho above length": [
+     2,
+     2
+    ],
+    "beats change size": 0,
+    "beats change size@0.02": 0,
+    "beats change size@0.05": 0,
+    "beats change size@0.1": 1,
+    "beats change size@0.2": 1,
+    "rho above change size": [
+     2,
+     2
+    ],
+    "beats change size (mean)": 0,
+    "beats change size (mean)@0.02": 0,
+    "beats change size (mean)@0.05": 0,
+    "beats change size (mean)@0.1": 1,
+    "beats change size (mean)@0.2": 1,
+    "rho above change size (mean)": [
+     2,
+     2
+    ],
+    "beats spread": 0,
+    "beats spread@0.02": 0,
+    "beats spread@0.05": 0,
+    "beats spread@0.1": 0,
+    "beats spread@0.2": 1,
+    "rho above spread": [
+     2,
+     2
+    ]
+   }
+  }
+ }
+}

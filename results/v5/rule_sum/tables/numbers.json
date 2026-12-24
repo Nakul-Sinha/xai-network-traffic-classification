@@ -1,0 +1,1520 @@
+{
+ "real|ip|cnn|Saliency": {
+  "fc": 0.0667511853226139,
+  "chance": 0.30844155844155846,
+  "recall": 0.8716089466089466,
+  "auroc": 0.9474573971002542
+ },
+ "real|ip|cnn|SmoothGrad": {
+  "fc": 0.12273757988043701,
+  "chance": 0.30844155844155846,
+  "recall": 0.8852143887858173,
+  "auroc": 0.9365361952861952
+ },
+ "real|ip|cnn|IntegratedGradients": {
+  "fc": 0.11588435374149661,
+  "chance": 0.30844155844155846,
+  "recall": 0.8377499484642341,
+  "auroc": 0.963807634164777
+ },
+ "real|ip|cnn|Grad x Input": {
+  "fc": 0.11778911564625852,
+  "chance": 0.30844155844155846,
+  "recall": 0.8594063079777366,
+  "auroc": 0.9560600907029478
+ },
+ "real|ip|cnn|Occlusion (zero field)": {
+  "fc": 0.06773242630385488,
+  "chance": 0.30844155844155846,
+  "recall": 0.8257452071737786,
+  "auroc": 0.9634079743008315
+ },
+ "real|ip|cnn|DeepSHAP": {
+  "fc": 0.055272108843537414,
+  "chance": 0.30844155844155846,
+  "recall": 0.7500082457225314,
+  "auroc": 0.9744038170823884
+ },
+ "real|ip|cnn|IG, data baseline": {
+  "fc": 0.058163265306122446,
+  "chance": 0.30844155844155846,
+  "recall": 0.7361647083075654,
+  "auroc": 0.9837859032501889
+ },
+ "real|ip|cnn|KernelSHAP": {
+  "fc": 0.044897959183673466,
+  "chance": 0.30844155844155846,
+  "recall": 0.7982168625025767,
+  "auroc": 0.983037603930461
+ },
+ "real|ip|cnn|LIME": {
+  "fc": 0.07809523809523809,
+  "chance": 0.30844155844155846,
+  "recall": 0.6840445269016697,
+  "auroc": 0.9702390400604687
+ },
+ "real|ip|rf|Impurity (global)": {
+  "fc": 0.0,
+  "chance": 0.08904761904761904,
+  "recall": 0.6174675324675325,
+  "auroc": 0.9755681818181818
+ },
+ "real|ip|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "chance": 0.08904761904761904,
+  "recall": 0.5931385281385282,
+  "auroc": 0.9856060606060607
+ },
+ "real|ip|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "chance": 0.08904761904761904,
+  "recall": 0.5985930735930737,
+  "auroc": 0.9856060606060607
+ },
+ "real|ip|rf|KernelSHAP": {
+  "fc": 0.0,
+  "chance": 0.08904761904761904,
+  "recall": 0.5731385281385281,
+  "auroc": 0.9643181818181819
+ },
+ "real|ip|rf|LIME": {
+  "fc": 0.0,
+  "chance": 0.08904761904761904,
+  "recall": 0.4796165739022881,
+  "auroc": 0.9182196969696971
+ },
+ "real|ip|xgb|Gain (global)": {
+  "fc": 0.17295918367346938,
+  "chance": 0.42913419913419915,
+  "recall": 0.5488095238095239,
+  "auroc": 0.7215107709750567
+ },
+ "real|ip|xgb|TreeSHAP path-dependent": {
+  "fc": 0.025714285714285714,
+  "chance": 0.42913419913419915,
+  "recall": 0.7297278911564625,
+  "auroc": 0.9626870748299321
+ },
+ "real|ip|xgb|TreeSHAP interventional": {
+  "fc": 0.024761904761904763,
+  "chance": 0.42913419913419915,
+  "recall": 0.7123129251700681,
+  "auroc": 0.9640816326530611
+ },
+ "real|ip|xgb|KernelSHAP": {
+  "fc": 0.019047619047619046,
+  "chance": 0.42913419913419915,
+  "recall": 0.6663265306122449,
+  "auroc": 0.9431122448979592
+ },
+ "real|ip|xgb|LIME": {
+  "fc": 0.1101360544217687,
+  "chance": 0.42913419913419915,
+  "recall": 0.5745918367346938,
+  "auroc": 0.8686281179138323
+ },
+ "real|none|cnn|Saliency": {
+  "fc": 0.20357142857142857,
+  "chance": 0.4627594627594627,
+  "recall": 0.8422222222222221,
+  "auroc": 0.9671941638608306
+ },
+ "real|none|cnn|SmoothGrad": {
+  "fc": 0.19396825396825396,
+  "chance": 0.4627594627594627,
+  "recall": 0.805925925925926,
+  "auroc": 0.9609155042488375
+ },
+ "real|none|cnn|IntegratedGradients": {
+  "fc": 0.17238095238095236,
+  "chance": 0.4627594627594627,
+  "recall": 0.8488888888888889,
+  "auroc": 0.9677092352092351
+ },
+ "real|none|cnn|Grad x Input": {
+  "fc": 0.1880952380952381,
+  "chance": 0.4627594627594627,
+  "recall": 0.8355555555555556,
+  "auroc": 0.9815151515151515
+ },
+ "real|none|cnn|Occlusion (zero field)": {
+  "fc": 0.026666666666666665,
+  "chance": 0.4627594627594627,
+  "recall": 0.7337037037037037,
+  "auroc": 0.9599118165784833
+ },
+ "real|none|cnn|DeepSHAP": {
+  "fc": 0.15238095238095237,
+  "chance": 0.4627594627594627,
+  "recall": 0.7651851851851853,
+  "auroc": 0.9770640933140934
+ },
+ "real|none|cnn|IG, data baseline": {
+  "fc": 0.1587301587301587,
+  "chance": 0.4627594627594627,
+  "recall": 0.7414814814814814,
+  "auroc": 0.98492784992785
+ },
+ "real|none|cnn|KernelSHAP": {
+  "fc": 0.08888888888888888,
+  "chance": 0.4627594627594627,
+  "recall": 0.8362962962962964,
+  "auroc": 0.9890614478114479
+ },
+ "real|none|cnn|LIME": {
+  "fc": 0.20740740740740743,
+  "chance": 0.4627594627594627,
+  "recall": 0.831111111111111,
+  "auroc": 0.9503156565656565
+ },
+ "real|none|rf|Impurity (global)": {
+  "fc": 0.0,
+  "chance": 0.20934065934065932,
+  "recall": 0.6980952380952381,
+  "auroc": 0.9657655423280423
+ },
+ "real|none|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "chance": 0.20934065934065932,
+  "recall": 0.6698124098124099,
+  "auroc": 0.9498166185666186
+ },
+ "real|none|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "chance": 0.20934065934065932,
+  "recall": 0.6563443963443963,
+  "auroc": 0.9830853174603175
+ },
+ "real|none|rf|KernelSHAP": {
+  "fc": 0.0,
+  "chance": 0.20934065934065932,
+  "recall": 0.6698845598845599,
+  "auroc": 0.9660323472823473
+ },
+ "real|none|rf|LIME": {
+  "fc": 0.0,
+  "chance": 0.20934065934065932,
+  "recall": 0.5371404521404521,
+  "auroc": 0.8675835738335739
+ },
+ "real|none|xgb|Gain (global)": {
+  "fc": 0.14370370370370372,
+  "chance": 0.5722832722832722,
+  "recall": 0.7246825396825397,
+  "auroc": 0.8853486394557823
+ },
+ "real|none|xgb|TreeSHAP path-dependent": {
+  "fc": 0.0419047619047619,
+  "chance": 0.5722832722832722,
+  "recall": 0.8099999999999999,
+  "auroc": 0.9705102040816327
+ },
+ "real|none|xgb|TreeSHAP interventional": {
+  "fc": 0.03833333333333333,
+  "chance": 0.5722832722832722,
+  "recall": 0.8389682539682539,
+  "auroc": 0.9674943310657597
+ },
+ "real|none|xgb|KernelSHAP": {
+  "fc": 0.0,
+  "chance": 0.5722832722832722,
+  "recall": 0.6319047619047619,
+  "auroc": 0.9618509070294783
+ },
+ "real|none|xgb|LIME": {
+  "fc": 0.05444444444444445,
+  "chance": 0.5722832722832722,
+  "recall": 0.6863492063492063,
+  "auroc": 0.9267460317460318
+ },
+ "synth|binary|0.5|cnn|Saliency": {
+  "fc": 0.06666666666666667,
+  "recall": 0.4633333333333334,
+  "chance": 0.4,
+  "auroc": 0.8144444444444445
+ },
+ "synth|binary|0.5|cnn|SmoothGrad": {
+  "fc": 0.13333333333333333,
+  "recall": 0.4966666666666667,
+  "chance": 0.4,
+  "auroc": 0.8044444444444444
+ },
+ "synth|binary|0.5|cnn|IntegratedGradients": {
+  "fc": 0.11666666666666665,
+  "recall": 0.47000000000000003,
+  "chance": 0.4,
+  "auroc": 0.8244444444444445
+ },
+ "synth|binary|0.5|cnn|Grad x Input": {
+  "fc": 0.09,
+  "recall": 0.5433333333333333,
+  "chance": 0.4,
+  "auroc": 0.8244444444444445
+ },
+ "synth|binary|0.5|cnn|DeepSHAP": {
+  "fc": 0.0,
+  "recall": 0.6766666666666666,
+  "chance": 0.4,
+  "auroc": 0.9777777777777779
+ },
+ "synth|binary|0.5|cnn|IG, data baseline": {
+  "fc": 0.0,
+  "recall": 0.61,
+  "chance": 0.4,
+  "auroc": 0.9666666666666668
+ },
+ "synth|binary|0.5|cnn|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.6033333333333333,
+  "chance": 0.4,
+  "auroc": 0.9555555555555555
+ },
+ "synth|binary|0.5|cnn|LIME": {
+  "fc": 0.0,
+  "recall": 0.5700000000000001,
+  "chance": 0.4,
+  "auroc": 0.7844444444444445
+ },
+ "synth|binary|0.5|cnn|Occlusion (global, v1)": {
+  "fc": 0.0,
+  "recall": 0.38,
+  "chance": 0.4,
+  "auroc": 0.7966666666666666
+ },
+ "synth|binary|0.5|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.888888888888889,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.5|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.5|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.5|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.5|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.7|cnn|Saliency": {
+  "fc": 0.22333333333333333,
+  "recall": 0.7333333333333333,
+  "chance": 0.5777777777777778,
+  "auroc": 0.9388888888888889
+ },
+ "synth|binary|0.7|cnn|SmoothGrad": {
+  "fc": 0.2,
+  "recall": 0.8,
+  "chance": 0.5777777777777778,
+  "auroc": 0.9388888888888889
+ },
+ "synth|binary|0.7|cnn|IntegratedGradients": {
+  "fc": 0.05,
+  "recall": 0.7333333333333333,
+  "chance": 0.5777777777777778,
+  "auroc": 0.99
+ },
+ "synth|binary|0.7|cnn|Grad x Input": {
+  "fc": 0.0,
+  "recall": 0.8333333333333333,
+  "chance": 0.5777777777777778,
+  "auroc": 0.9800000000000001
+ },
+ "synth|binary|0.7|cnn|DeepSHAP": {
+  "fc": 0.0,
+  "recall": 0.85,
+  "chance": 0.5777777777777778,
+  "auroc": 0.9800000000000001
+ },
+ "synth|binary|0.7|cnn|IG, data baseline": {
+  "fc": 0.0,
+  "recall": 0.8,
+  "chance": 0.5777777777777778,
+  "auroc": 0.99
+ },
+ "synth|binary|0.7|cnn|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.8,
+  "chance": 0.5777777777777778,
+  "auroc": 0.99
+ },
+ "synth|binary|0.7|cnn|LIME": {
+  "fc": 0.0,
+  "recall": 0.8,
+  "chance": 0.5777777777777778,
+  "auroc": 0.9099999999999999
+ },
+ "synth|binary|0.7|cnn|Occlusion (global, v1)": {
+  "fc": 0.0,
+  "recall": 0.31666666666666665,
+  "chance": 0.5777777777777778,
+  "auroc": 0.6977777777777778
+ },
+ "synth|binary|0.7|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.7|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.7|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.7|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.7|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|binary|0.9|cnn|Saliency": {
+  "fc": 0.18,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 0.9777777777777779
+ },
+ "synth|binary|0.9|cnn|SmoothGrad": {
+  "fc": 0.26,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 0.9888888888888889
+ },
+ "synth|binary|0.9|cnn|IntegratedGradients": {
+  "fc": 0.2,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|cnn|Grad x Input": {
+  "fc": 0.15,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|cnn|DeepSHAP": {
+  "fc": 0.05,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|cnn|IG, data baseline": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|cnn|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|cnn|LIME": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|cnn|Occlusion (global, v1)": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.6666666666666666,
+  "auroc": 0.8555555555555557
+ },
+ "synth|binary|0.9|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.7999999999999999,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|0.9|rf|LIME": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|cnn|Saliency": {
+  "fc": 0.7,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 0.925
+ },
+ "synth|binary|1.0|cnn|SmoothGrad": {
+  "fc": 0.7,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 0.975
+ },
+ "synth|binary|1.0|cnn|IntegratedGradients": {
+  "fc": 0.5333333333333333,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|cnn|Grad x Input": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|cnn|DeepSHAP": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|cnn|IG, data baseline": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|cnn|KernelSHAP": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|cnn|LIME": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|cnn|Occlusion (global, v1)": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.888888888888889,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|binary|1.0|rf|LIME": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|Saliency": {
+  "fc": 0.0,
+  "recall": 0.8333333333333334,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|SmoothGrad": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|IntegratedGradients": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|Grad x Input": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|DeepSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|IG, data baseline": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|LIME": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.7777777777777778,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|cnn|Occlusion (global, v1)": {
+  "fc": 0.0,
+  "recall": 0.5,
+  "chance": 0.7777777777777778,
+  "auroc": 0.7142857142857143
+ },
+ "synth|winonly|0.7|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.2857142857142857,
+  "chance": 0.2222222222222222,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.2857142857142857,
+  "chance": 0.2222222222222222,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.2857142857142857,
+  "chance": 0.2222222222222222,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.2857142857142857,
+  "chance": 0.2222222222222222,
+  "auroc": 1.0
+ },
+ "synth|winonly|0.7|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.2857142857142857,
+  "chance": 0.2222222222222222,
+  "auroc": 0.6666666666666666
+ },
+ "synth|winonly|1.0|cnn|Saliency": {
+  "fc": 0.611111111111111,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 0.875
+ },
+ "synth|winonly|1.0|cnn|SmoothGrad": {
+  "fc": 0.611111111111111,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|cnn|IntegratedGradients": {
+  "fc": 0.5555555555555555,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|cnn|Grad x Input": {
+  "fc": 0.5555555555555555,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|cnn|DeepSHAP": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|cnn|IG, data baseline": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|cnn|KernelSHAP": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|cnn|LIME": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|cnn|Occlusion (global, v1)": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|winonly|1.0|rf|LIME": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.8888888888888888,
+  "auroc": 1.0
+ },
+ "synth|xor|0.9|cnn|Saliency": {
+  "fc": 0.0,
+  "recall": 0.3611111111111111,
+  "chance": 0.6666666666666666,
+  "auroc": 0.8611111111111112
+ },
+ "synth|xor|0.9|cnn|SmoothGrad": {
+  "fc": 0.0,
+  "recall": 0.3611111111111111,
+  "chance": 0.6666666666666666,
+  "auroc": 0.8796296296296297
+ },
+ "synth|xor|0.9|cnn|IntegratedGradients": {
+  "fc": 0.0,
+  "recall": 0.3611111111111111,
+  "chance": 0.6666666666666666,
+  "auroc": 0.8611111111111112
+ },
+ "synth|xor|0.9|cnn|Grad x Input": {
+  "fc": 0.0,
+  "recall": 0.3611111111111111,
+  "chance": 0.6666666666666666,
+  "auroc": 0.8962962962962964
+ },
+ "synth|xor|0.9|cnn|DeepSHAP": {
+  "fc": 0.0,
+  "recall": 0.5277777777777778,
+  "chance": 0.6666666666666666,
+  "auroc": 0.9648148148148149
+ },
+ "synth|xor|0.9|cnn|IG, data baseline": {
+  "fc": 0.0,
+  "recall": 0.3611111111111111,
+  "chance": 0.6666666666666666,
+  "auroc": 0.9833333333333334
+ },
+ "synth|xor|0.9|cnn|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.3611111111111111,
+  "chance": 0.6666666666666666,
+  "auroc": 0.9243386243386243
+ },
+ "synth|xor|0.9|cnn|LIME": {
+  "fc": 0.0,
+  "recall": 0.3611111111111111,
+  "chance": 0.6666666666666666,
+  "auroc": 0.8063492063492065
+ },
+ "synth|xor|0.9|cnn|Occlusion (global, v1)": {
+  "fc": 0.5714285714285715,
+  "recall": 0.6388888888888888,
+  "chance": 0.6666666666666666,
+  "auroc": 0.625
+ },
+ "synth|xor|0.9|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.48148148148148145,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|xor|0.9|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|xor|0.9|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|xor|0.9|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.3333333333333333,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|xor|0.9|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.1111111111111111,
+  "chance": 0.0,
+  "auroc": NaN
+ },
+ "synth|4class|0.9|cnn|Saliency": {
+  "fc": 0.25,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|SmoothGrad": {
+  "fc": 0.25,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|IntegratedGradients": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|Grad x Input": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|DeepSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|IG, data baseline": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|LIME": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|cnn|Occlusion (global, v1)": {
+  "fc": 0.0,
+  "recall": 0.6666666666666666,
+  "chance": 0.6666666666666666,
+  "auroc": 0.851851851851852
+ },
+ "synth|4class|0.9|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "synth|4class|0.9|rf|LIME": {
+  "fc": 0.0,
+  "recall": 1.0,
+  "chance": 0.6666666666666666,
+  "auroc": 1.0
+ },
+ "sweep|0.5": {
+  "Saliency": {
+   "40": 0.5,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.333
+  },
+  "IntegratedGradients": {
+   "40": 0.361,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.222
+  },
+  "DeepSHAP": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "IG, data baseline": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  }
+ },
+ "sweep|0.7": {
+  "Saliency": {
+   "40": 0.617,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "IntegratedGradients": {
+   "40": 0.389,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "DeepSHAP": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "IG, data baseline": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  }
+ },
+ "sweep|0.9": {
+  "Saliency": {
+   "40": 0.667,
+   "100": 0.111,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "IntegratedGradients": {
+   "40": 0.278,
+   "100": 0.111,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "DeepSHAP": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "IG, data baseline": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  }
+ },
+ "sweep|1.0": {
+  "Saliency": {
+   "40": 0.5,
+   "100": 0.611,
+   "200": 0.611,
+   "400": 0.611,
+   "1000": 0.556
+  },
+  "IntegratedGradients": {
+   "40": 0.333,
+   "100": 0.167,
+   "200": 0.333,
+   "400": 0.333,
+   "1000": 0.333
+  },
+  "DeepSHAP": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  },
+  "IG, data baseline": {
+   "40": 0.0,
+   "100": 0.0,
+   "200": 0.0,
+   "400": 0.0,
+   "1000": 0.0
+  }
+ },
+ "refop|cnn|Saliency|packetdo": {
+  "fc": 0.07914519343090771,
+  "recall": 0.8661375661375661
+ },
+ "refop|cnn|Saliency|cond_group": {
+  "fc": 0.08522641379784236,
+  "recall": 0.8388098673812959
+ },
+ "refop|cnn|Saliency|cond_knn": {
+  "fc": 0.13709372637944067,
+  "recall": 0.8193310657596371
+ },
+ "refop|cnn|Saliency|mean_fix": {
+  "fc": 0.08955541812684668,
+  "recall": 0.8856953892668179
+ },
+ "refop|cnn|Saliency|zero_fix": {
+  "fc": 0.04877344877344877,
+  "recall": 0.7705146705146705
+ },
+ "refop|cnn|Saliency|zero_mask": {
+  "fc": 0.04877344877344877,
+  "recall": 0.758080808080808
+ },
+ "refop|cnn|SmoothGrad|packetdo": {
+  "fc": 0.10805675805675806,
+  "recall": 0.8782312925170067
+ },
+ "refop|cnn|SmoothGrad|cond_group": {
+  "fc": 0.11487493987493987,
+  "recall": 0.8509035937607365
+ },
+ "refop|cnn|SmoothGrad|cond_knn": {
+  "fc": 0.16942554799697657,
+  "recall": 0.8320861678004533
+ },
+ "refop|cnn|SmoothGrad|mean_fix": {
+  "fc": 0.11920394420394419,
+  "recall": 0.8984504913076342
+ },
+ "refop|cnn|SmoothGrad|zero_fix": {
+  "fc": 0.04401154401154401,
+  "recall": 0.8222342472342472
+ },
+ "refop|cnn|SmoothGrad|zero_mask": {
+  "fc": 0.04401154401154401,
+  "recall": 0.8086099086099086
+ },
+ "refop|cnn|IntegratedGradients|packetdo": {
+  "fc": 0.10910808767951626,
+  "recall": 0.822127739984883
+ },
+ "refop|cnn|IntegratedGradients|cond_group": {
+  "fc": 0.10090702947845806,
+  "recall": 0.8111214182642754
+ },
+ "refop|cnn|IntegratedGradients|cond_knn": {
+  "fc": 0.08558201058201058,
+  "recall": 0.8446145124716553
+ },
+ "refop|cnn|IntegratedGradients|mean_fix": {
+  "fc": 0.12167422524565381,
+  "recall": 0.8348828420256992
+ },
+ "refop|cnn|IntegratedGradients|zero_fix": {
+  "fc": 0.05,
+  "recall": 0.7673160173160173
+ },
+ "refop|cnn|IntegratedGradients|zero_mask": {
+  "fc": 0.05,
+  "recall": 0.7538239538239537
+ },
+ "refop|cnn|Grad x Input|packetdo": {
+  "fc": 0.11619425547996975,
+  "recall": 0.8491307634164776
+ },
+ "refop|cnn|Grad x Input|cond_group": {
+  "fc": 0.10119047619047619,
+  "recall": 0.8345736274307702
+ },
+ "refop|cnn|Grad x Input|cond_knn": {
+  "fc": 0.10580120937263793,
+  "recall": 0.8638321995464853
+ },
+ "refop|cnn|Grad x Input|mean_fix": {
+  "fc": 0.13641345427059712,
+  "recall": 0.8554610733182163
+ },
+ "refop|cnn|Grad x Input|zero_fix": {
+  "fc": 0.05,
+  "recall": 0.7981721981721981
+ },
+ "refop|cnn|Grad x Input|zero_mask": {
+  "fc": 0.05,
+  "recall": 0.7846801346801345
+ },
+ "refop|cnn|Occlusion (zero field)|packetdo": {
+  "fc": 0.07955404383975814,
+  "recall": 0.804572940287226
+ },
+ "refop|cnn|Occlusion (zero field)|cond_group": {
+  "fc": 0.07605820105820106,
+  "recall": 0.7865045007902152
+ },
+ "refop|cnn|Occlusion (zero field)|cond_knn": {
+  "fc": 0.10421390778533636,
+  "recall": 0.7897203325774754
+ },
+ "refop|cnn|Occlusion (zero field)|mean_fix": {
+  "fc": 0.09608843537414966,
+  "recall": 0.8181783824640968
+ },
+ "refop|cnn|Occlusion (zero field)|zero_fix": {
+  "fc": 0.0,
+  "recall": 0.7574915824915825
+ },
+ "refop|cnn|Occlusion (zero field)|zero_mask": {
+  "fc": 0.0,
+  "recall": 0.7462481962481963
+ },
+ "refop|cnn|DeepSHAP|packetdo": {
+  "fc": 0.06235827664399093,
+  "recall": 0.7557256235827664
+ },
+ "refop|cnn|DeepSHAP|cond_group": {
+  "fc": 0.07312925170068027,
+  "recall": 0.7264137978423693
+ },
+ "refop|cnn|DeepSHAP|cond_knn": {
+  "fc": 0.07397959183673468,
+  "recall": 0.7477513227513227
+ },
+ "refop|cnn|DeepSHAP|mean_fix": {
+  "fc": 0.07908163265306123,
+  "recall": 0.7660241874527588
+ },
+ "refop|cnn|DeepSHAP|zero_fix": {
+  "fc": 0.047619047619047616,
+  "recall": 0.6483645983645984
+ },
+ "refop|cnn|DeepSHAP|zero_mask": {
+  "fc": 0.047619047619047616,
+  "recall": 0.6393698893698894
+ },
+ "refop|cnn|IG, data baseline|packetdo": {
+  "fc": 0.05839002267573696,
+  "recall": 0.7358276643990929
+ },
+ "refop|cnn|IG, data baseline|cond_group": {
+  "fc": 0.0691609977324263,
+  "recall": 0.7051535765821481
+ },
+ "refop|cnn|IG, data baseline|cond_knn": {
+  "fc": 0.06717687074829932,
+  "recall": 0.7290249433106576
+ },
+ "refop|cnn|IG, data baseline|mean_fix": {
+  "fc": 0.07511337868480725,
+  "recall": 0.7449924414210128
+ },
+ "refop|cnn|IG, data baseline|zero_fix": {
+  "fc": 0.047619047619047616,
+  "recall": 0.6258778258778258
+ },
+ "refop|cnn|IG, data baseline|zero_mask": {
+  "fc": 0.047619047619047616,
+  "recall": 0.6168831168831169
+ },
+ "refop|cnn|KernelSHAP|packetdo": {
+  "fc": 0.043083900226757364,
+  "recall": 0.7910997732426305
+ },
+ "refop|cnn|KernelSHAP|cond_group": {
+  "fc": 0.058956916099773236,
+  "recall": 0.7531505531505532
+ },
+ "refop|cnn|KernelSHAP|cond_knn": {
+  "fc": 0.0496031746031746,
+  "recall": 0.7905517762660619
+ },
+ "refop|cnn|KernelSHAP|mean_fix": {
+  "fc": 0.06575963718820861,
+  "recall": 0.794973544973545
+ },
+ "refop|cnn|KernelSHAP|zero_fix": {
+  "fc": 0.031746031746031744,
+  "recall": 0.6780663780663782
+ },
+ "refop|cnn|KernelSHAP|zero_mask": {
+  "fc": 0.031746031746031744,
+  "recall": 0.6680134680134681
+ },
+ "refop|cnn|LIME|packetdo": {
+  "fc": 0.08253968253968255,
+  "recall": 0.6820294784580498
+ },
+ "refop|cnn|LIME|cond_group": {
+  "fc": 0.09206349206349206,
+  "recall": 0.6590084518655948
+ },
+ "refop|cnn|LIME|cond_knn": {
+  "fc": 0.12607709750566892,
+  "recall": 0.6598072562358277
+ },
+ "refop|cnn|LIME|mean_fix": {
+  "fc": 0.09206349206349206,
+  "recall": 0.6968631897203325
+ },
+ "refop|cnn|LIME|zero_fix": {
+  "fc": 0.06666666666666667,
+  "recall": 0.6066979316979316
+ },
+ "refop|cnn|LIME|zero_mask": {
+  "fc": 0.06666666666666667,
+  "recall": 0.5930735930735931
+ },
+ "refop|rf|Impurity (global)|packetdo": {
+  "fc": 0.0,
+  "recall": 0.630002405002405
+ },
+ "refop|rf|Impurity (global)|cond_group": {
+  "fc": 0.04705215419501133,
+  "recall": 0.5976465333608191
+ },
+ "refop|rf|Impurity (global)|cond_knn": {
+  "fc": 0.027494331065759638,
+  "recall": 0.6165704665704667
+ },
+ "refop|rf|Impurity (global)|mean_fix": {
+  "fc": 0.0,
+  "recall": 0.6619769119769119
+ },
+ "refop|rf|Impurity (global)|zero_fix": {
+  "fc": 0.02040816326530612,
+  "recall": 0.5638528138528138
+ },
+ "refop|rf|Impurity (global)|zero_mask": {
+  "fc": 0.02040816326530612,
+  "recall": 0.5638528138528138
+ },
+ "refop|rf|TreeSHAP path-dependent|packetdo": {
+  "fc": 0.0,
+  "recall": 0.6072029822029822
+ },
+ "refop|rf|TreeSHAP path-dependent|cond_group": {
+  "fc": 0.048922902494331066,
+  "recall": 0.5741737098879955
+ },
+ "refop|rf|TreeSHAP path-dependent|cond_knn": {
+  "fc": 0.04693877551020408,
+  "recall": 0.579004329004329
+ },
+ "refop|rf|TreeSHAP path-dependent|mean_fix": {
+  "fc": 0.0,
+  "recall": 0.6398989898989899
+ },
+ "refop|rf|TreeSHAP path-dependent|zero_fix": {
+  "fc": 0.02040816326530612,
+  "recall": 0.541053391053391
+ },
+ "refop|rf|TreeSHAP path-dependent|zero_mask": {
+  "fc": 0.02040816326530612,
+  "recall": 0.541053391053391
+ },
+ "refop|rf|TreeSHAP interventional|packetdo": {
+  "fc": 0.0,
+  "recall": 0.6127585377585377
+ },
+ "refop|rf|TreeSHAP interventional|cond_group": {
+  "fc": 0.042970521541950114,
+  "recall": 0.5836975194118051
+ },
+ "refop|rf|TreeSHAP interventional|cond_knn": {
+  "fc": 0.04421768707482993,
+  "recall": 0.5856180856180856
+ },
+ "refop|rf|TreeSHAP interventional|mean_fix": {
+  "fc": 0.0,
+  "recall": 0.645093795093795
+ },
+ "refop|rf|TreeSHAP interventional|zero_fix": {
+  "fc": 0.02040816326530612,
+  "recall": 0.5466089466089467
+ },
+ "refop|rf|TreeSHAP interventional|zero_mask": {
+  "fc": 0.02040816326530612,
+  "recall": 0.5466089466089467
+ },
+ "refop|rf|KernelSHAP|packetdo": {
+  "fc": 0.0,
+  "recall": 0.5857744107744108
+ },
+ "refop|rf|KernelSHAP|cond_group": {
+  "fc": 0.04705215419501134,
+  "recall": 0.5554627911770769
+ },
+ "refop|rf|KernelSHAP|cond_knn": {
+  "fc": 0.03741496598639455,
+  "recall": 0.5618085618085618
+ },
+ "refop|rf|KernelSHAP|mean_fix": {
+  "fc": 0.0,
+  "recall": 0.6173881673881674
+ },
+ "refop|rf|KernelSHAP|zero_fix": {
+  "fc": 0.02040816326530612,
+  "recall": 0.5196248196248197
+ },
+ "refop|rf|KernelSHAP|zero_mask": {
+  "fc": 0.02040816326530612,
+  "recall": 0.5196248196248197
+ },
+ "refop|rf|LIME|packetdo": {
+  "fc": 0.0,
+  "recall": 0.48072218786504495
+ },
+ "refop|rf|LIME|cond_group": {
+  "fc": 0.047619047619047616,
+  "recall": 0.4621005978148835
+ },
+ "refop|rf|LIME|cond_knn": {
+  "fc": 0.030612244897959183,
+  "recall": 0.48215488215488217
+ },
+ "refop|rf|LIME|mean_fix": {
+  "fc": 0.0,
+  "recall": 0.5043582079296365
+ },
+ "refop|rf|LIME|zero_fix": {
+  "fc": 0.0,
+  "recall": 0.4399711399711399
+ },
+ "refop|rf|LIME|zero_mask": {
+  "fc": 0.0,
+  "recall": 0.4399711399711399
+ },
+ "etbert|ISCX 2|header_masked|Attention": {
+  "fc": 0.6333333333333333,
+  "recall": 0.3611111111111111,
+  "chance": 0.6944444444444443,
+  "auroc": 0.6226851851851852
+ },
+ "etbert|ISCX 2|header_masked|Saliency": {
+  "fc": 0.5222222222222223,
+  "recall": 0.611111111111111,
+  "chance": 0.6944444444444443,
+  "auroc": 0.742283950617284
+ },
+ "etbert|ISCX 2|header_masked|IntegratedGradients": {
+  "fc": 0.3,
+  "recall": 0.8333333333333334,
+  "chance": 0.6944444444444443,
+  "auroc": 0.9668209876543209
+ },
+ "etbert|ISCX 9 apps|header_masked|Attention": {
+  "fc": 0.3,
+  "recall": 0.8333333333333334,
+  "chance": 0.6944444444444443,
+  "auroc": 0.8418209876543209
+ },
+ "etbert|ISCX 9 apps|header_masked|Saliency": {
+  "fc": 0.3611111111111111,
+  "recall": 0.75,
+  "chance": 0.6944444444444443,
+  "auroc": 0.8190586419753085
+ },
+ "etbert|ISCX 9 apps|header_masked|IntegratedGradients": {
+  "fc": 0.27777777777777773,
+  "recall": 0.75,
+  "chance": 0.6944444444444443,
+  "auroc": 0.8939043209876543
+ },
+ "etbert|ISCX 9 apps|native|Attention": {
+  "fc": 0.3333333333333333,
+  "recall": 1.0,
+  "chance": 0.8333333333333334,
+  "auroc": 1.0
+ },
+ "etbert|ISCX 9 apps|native|Saliency": {
+  "fc": 0.7388888888888889,
+  "recall": 1.0,
+  "chance": 0.8333333333333334,
+  "auroc": 0.8666666666666667
+ },
+ "etbert|ISCX 9 apps|native|IntegratedGradients": {
+  "fc": 0.5,
+  "recall": 1.0,
+  "chance": 0.8333333333333334,
+  "auroc": 1.0
+ },
+ "etbert|USTC 2|header_masked|Attention": {
+  "fc": 0.35555555555555557,
+  "recall": 1.0,
+  "chance": 0.7333333333333334,
+  "auroc": 1.0
+ },
+ "etbert|USTC 2|header_masked|Saliency": {
+  "fc": 0.6071428571428571,
+  "recall": 1.0,
+  "chance": 0.7333333333333334,
+  "auroc": 0.9841269841269842
+ },
+ "etbert|USTC 2|header_masked|IntegratedGradients": {
+  "fc": 0.1111111111111111,
+  "recall": 1.0,
+  "chance": 0.7333333333333334,
+  "auroc": 1.0
+ },
+ "etbert|USTC 9 fam.|header_masked|Attention": {
+  "fc": 0.2888888888888889,
+  "recall": 0.7333333333333334,
+  "chance": 0.5333333333333333,
+  "auroc": 0.6916666666666668
+ },
+ "etbert|USTC 9 fam.|header_masked|Saliency": {
+  "fc": 0.4761904761904761,
+  "recall": 0.7999999999999999,
+  "chance": 0.5333333333333333,
+  "auroc": 0.7727777777777778
+ },
+ "etbert|USTC 9 fam.|header_masked|IntegratedGradients": {
+  "fc": 0.13333333333333333,
+  "recall": 0.7999999999999999,
+  "chance": 0.5333333333333333,
+  "auroc": 0.8933333333333334
+ },
+ "yatc|ISCX 2|ip|Attention": {
+  "fc": 0.5833333333333334,
+  "recall": 0.8888888888888888,
+  "chance": 0.8333333333333334,
+  "auroc": 0.869023569023569
+ },
+ "yatc|ISCX 2|ip|Saliency": {
+  "fc": 0.6158730158730158,
+  "recall": 0.8888888888888888,
+  "chance": 0.8333333333333334,
+  "auroc": 0.7659371492704826
+ },
+ "yatc|ISCX 2|ip|IntegratedGradients": {
+  "fc": 0.5833333333333334,
+  "recall": 0.8888888888888888,
+  "chance": 0.8333333333333334,
+  "auroc": 0.8969135802469136
+ },
+ "yatc|ISCX 9 apps|ip|Attention": {
+  "fc": 0.45476190476190476,
+  "recall": 0.7222222222222222,
+  "chance": 0.6944444444444443,
+  "auroc": 0.6766975308641975
+ },
+ "yatc|ISCX 9 apps|ip|Saliency": {
+  "fc": 0.5555555555555555,
+  "recall": 0.7222222222222222,
+  "chance": 0.6944444444444443,
+  "auroc": 0.6747685185185185
+ },
+ "yatc|ISCX 9 apps|ip|IntegratedGradients": {
+  "fc": 0.6349206349206349,
+  "recall": 0.7222222222222222,
+  "chance": 0.6944444444444443,
+  "auroc": 0.7326388888888888
+ },
+ "yatc|USTC 2|ip|Attention": {
+  "fc": 0.674074074074074,
+  "recall": 0.6,
+  "chance": 0.7000000000000001,
+  "auroc": 0.5599999999999999
+ },
+ "yatc|USTC 2|ip|Saliency": {
+  "fc": 0.7063492063492064,
+  "recall": 0.6,
+  "chance": 0.7000000000000001,
+  "auroc": 0.48583333333333334
+ },
+ "yatc|USTC 2|ip|IntegratedGradients": {
+  "fc": 0.2222222222222222,
+  "recall": 0.5333333333333333,
+  "chance": 0.7000000000000001,
+  "auroc": 0.7041666666666666
+ },
+ "yatc|USTC 9 fam.|ip|Attention": {
+  "fc": 0.4761904761904762,
+  "recall": 0.8000000000000002,
+  "chance": 0.5,
+  "auroc": 0.7066666666666667
+ },
+ "yatc|USTC 9 fam.|ip|Saliency": {
+  "fc": 0.3,
+  "recall": 0.6,
+  "chance": 0.5,
+  "auroc": 0.68
+ },
+ "yatc|USTC 9 fam.|ip|IntegratedGradients": {
+  "fc": 0.3333333333333333,
+  "recall": 0.8000000000000002,
+  "chance": 0.5,
+  "auroc": 0.68
+ }
+}

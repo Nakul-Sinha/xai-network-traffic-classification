@@ -1,0 +1,2242 @@
+{
+ "nused|k2_rel0.02|cnn": [
+  9.041666666666668,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.02|cnn": 0.20662878787878788,
+ "nused|k2_rel0.02|rf": [
+  11.225,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.02|rf": 0.010416666666666666,
+ "nused|k2_rel0.02|xgb": [
+  7.616666666666666,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.02|xgb": 0.33204545454545453,
+ "nused|k2_rel0.05|cnn": [
+  7.975,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.05|cnn": 0.30170454545454545,
+ "nused|k2_rel0.05|rf": [
+  10.491666666666667,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.05|rf": 0.07208333333333333,
+ "nused|k2_rel0.05|xgb": [
+  6.875,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.05|xgb": 0.39761363636363634,
+ "nused|k2_rel0.1|cnn": [
+  6.833333333333333,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.1|cnn": 0.4016666666666666,
+ "nused|k2_rel0.1|rf": [
+  8.691666666666666,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.1|rf": 0.23314393939393938,
+ "nused|k2_rel0.1|xgb": [
+  5.391666666666667,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.1|xgb": 0.5244318181818182,
+ "nused|k2_rel0.2|cnn": [
+  4.5249999999999995,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.2|cnn": 0.6045075757575757,
+ "nused|k2_rel0.2|rf": [
+  6.691666666666667,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.2|rf": 0.41117424242424244,
+ "nused|k2_rel0.2|xgb": [
+  4.058333333333334,
+  11.333333333333334
+ ],
+ "chance|k2_rel0.2|xgb": 0.6422348484848485,
+ "nused|k3_rel0.02|cnn": [
+  9.016666666666666,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.02|cnn": 0.2087121212121212,
+ "nused|k3_rel0.02|rf": [
+  11.225,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.02|rf": 0.010416666666666666,
+ "nused|k3_rel0.02|xgb": [
+  7.616666666666666,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.02|xgb": 0.33204545454545453,
+ "nused|k3_rel0.05|cnn": [
+  7.975,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.05|cnn": 0.30170454545454545,
+ "nused|k3_rel0.05|rf": [
+  10.491666666666667,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.05|rf": 0.07208333333333333,
+ "nused|k3_rel0.05|xgb": [
+  6.875,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.05|xgb": 0.39761363636363634,
+ "nused|k3_rel0.1|cnn": [
+  6.833333333333333,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.1|cnn": 0.4016666666666666,
+ "nused|k3_rel0.1|rf": [
+  8.691666666666666,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.1|rf": 0.23314393939393938,
+ "nused|k3_rel0.1|xgb": [
+  5.391666666666667,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.1|xgb": 0.5244318181818182,
+ "nused|k3_rel0.2|cnn": [
+  4.5249999999999995,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.2|cnn": 0.6045075757575757,
+ "nused|k3_rel0.2|rf": [
+  6.691666666666667,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.2|rf": 0.41117424242424244,
+ "nused|k3_rel0.2|xgb": [
+  4.058333333333334,
+  11.333333333333334
+ ],
+ "chance|k3_rel0.2|xgb": 0.6422348484848485,
+ "nused|k4_rel0.02|cnn": [
+  9.016666666666666,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.02|cnn": 0.2087121212121212,
+ "nused|k4_rel0.02|rf": [
+  11.225,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.02|rf": 0.010416666666666666,
+ "nused|k4_rel0.02|xgb": [
+  7.616666666666666,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.02|xgb": 0.33204545454545453,
+ "nused|k4_rel0.05|cnn": [
+  7.975,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.05|cnn": 0.30170454545454545,
+ "nused|k4_rel0.05|rf": [
+  10.491666666666667,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.05|rf": 0.07208333333333333,
+ "nused|k4_rel0.05|xgb": [
+  6.875,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.05|xgb": 0.39761363636363634,
+ "nused|k4_rel0.1|cnn": [
+  6.833333333333333,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.1|cnn": 0.4016666666666666,
+ "nused|k4_rel0.1|rf": [
+  8.691666666666666,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.1|rf": 0.23314393939393938,
+ "nused|k4_rel0.1|xgb": [
+  5.391666666666667,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.1|xgb": 0.5244318181818182,
+ "nused|k4_rel0.2|cnn": [
+  4.5249999999999995,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.2|cnn": 0.6045075757575757,
+ "nused|k4_rel0.2|rf": [
+  6.691666666666667,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.2|rf": 0.41117424242424244,
+ "nused|k4_rel0.2|xgb": [
+  4.058333333333334,
+  11.333333333333334
+ ],
+ "chance|k4_rel0.2|xgb": 0.6422348484848485,
+ "k2_rel0.02_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.02222222222222222,
+  "recall": 0.4914099326599326,
+  "auroc": 0.9298346560846561,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|cnn|Grad x Input": {
+  "fc": 0.034999999999999996,
+  "recall": 0.6426010101010101,
+  "auroc": 0.8956866281866283,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.0027777777777777775,
+  "recall": 0.4753409090909091,
+  "auroc": 0.9346957671957672,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.05305555555555555,
+  "recall": 0.6550631313131313,
+  "auroc": 0.9043734968734969,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.015625,
+  "recall": 0.5175378787878787,
+  "auroc": 0.9160209235209236,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|cnn|LIME": {
+  "fc": 0.07616642616642617,
+  "recall": 0.6977861952861953,
+  "auroc": 0.8133056758056758,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.013611111111111112,
+  "recall": 0.7441540404040404,
+  "auroc": 0.9770833333333334,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|cnn|Saliency": {
+  "fc": 0.1416657647907648,
+  "recall": 0.6233333333333333,
+  "auroc": 0.5540361952861952,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k2_rel0.02_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.15810756373256374,
+  "recall": 0.6158796296296296,
+  "auroc": 0.534162457912458,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k2_rel0.05_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.08214285714285714,
+  "recall": 0.5418232924482924,
+  "auroc": 0.8921908068783069,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|cnn|Grad x Input": {
+  "fc": 0.11036706349206347,
+  "recall": 0.6910296416546415,
+  "auroc": 0.8500404341029341,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.06329365079365079,
+  "recall": 0.5257584776334776,
+  "auroc": 0.9032969576719577,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.12430555555555556,
+  "recall": 0.7072002765752765,
+  "auroc": 0.871431727994228,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.06607142857142857,
+  "recall": 0.5821407527657527,
+  "auroc": 0.8846660052910054,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|cnn|LIME": {
+  "fc": 0.15435094997595,
+  "recall": 0.7273469817219818,
+  "auroc": 0.7848478084415584,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.06501984126984128,
+  "recall": 0.8193855218855219,
+  "auroc": 0.9648222552910053,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|cnn|Saliency": {
+  "fc": 0.20532016594516594,
+  "recall": 0.6722020803270804,
+  "auroc": 0.5940604707792208,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k2_rel0.05_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.2289841871091871,
+  "recall": 0.65699044011544,
+  "auroc": 0.5900458453583454,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k2_rel0.1_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.13833333333333334,
+  "recall": 0.5765211640211639,
+  "auroc": 0.8490947420634921,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|cnn|Grad x Input": {
+  "fc": 0.20805555555555555,
+  "recall": 0.7128505291005292,
+  "auroc": 0.7936797288359787,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.10178571428571428,
+  "recall": 0.5712731481481481,
+  "auroc": 0.8602678571428573,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.22899470899470897,
+  "recall": 0.7251223544973544,
+  "auroc": 0.8238814484126984,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.12098214285714284,
+  "recall": 0.6295998677248678,
+  "auroc": 0.8486689814814816,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|cnn|LIME": {
+  "fc": 0.2531508537758538,
+  "recall": 0.7545436507936507,
+  "auroc": 0.7400239748677249,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k2_rel0.1_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.18198412698412697,
+  "recall": 0.8313723544973546,
+  "auroc": 0.9028678902116402,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|cnn|Saliency": {
+  "fc": 0.27887536075036073,
+  "recall": 0.7049702380952382,
+  "auroc": 0.6226793981481482,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k2_rel0.1_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.29712932900432903,
+  "recall": 0.6934490740740741,
+  "auroc": 0.6193270502645503,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k2_rel0.2_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.2170238095238095,
+  "recall": 0.7372222222222222,
+  "auroc": 0.8677261904761904,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|cnn|Grad x Input": {
+  "fc": 0.36559523809523814,
+  "recall": 0.8242063492063493,
+  "auroc": 0.8228240740740741,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.17098214285714286,
+  "recall": 0.7431349206349207,
+  "auroc": 0.8741746031746032,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.3943088624338625,
+  "recall": 0.8244444444444445,
+  "auroc": 0.8409920634920636,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.18618055555555554,
+  "recall": 0.8312301587301587,
+  "auroc": 0.8833346560846562,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|cnn|LIME": {
+  "fc": 0.42488516113516117,
+  "recall": 0.833531746031746,
+  "auroc": 0.8180006613756614,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k2_rel0.2_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.4049007936507937,
+  "recall": 0.8941666666666667,
+  "auroc": 0.8581455026455027,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|cnn|Saliency": {
+  "fc": 0.3908216089466089,
+  "recall": 0.8426587301587302,
+  "auroc": 0.7829166666666667,
+  "tasks_above_chance": [
+   "iscx2"
+  ]
+ },
+ "k2_rel0.2_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.4166284872534872,
+  "recall": 0.8152777777777778,
+  "auroc": 0.7813201058201058,
+  "tasks_above_chance": [
+   "iscx2",
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.02_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.025793650793650792,
+  "recall": 0.49057659932659925,
+  "auroc": 0.9233531746031747,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|cnn|Grad x Input": {
+  "fc": 0.03777777777777777,
+  "recall": 0.6423232323232324,
+  "auroc": 0.8892051467051467,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.006349206349206349,
+  "recall": 0.47450757575757574,
+  "auroc": 0.9309920634920635,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.05583333333333333,
+  "recall": 0.6547853535353535,
+  "auroc": 0.8978920153920155,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.018750000000000003,
+  "recall": 0.5169823232323232,
+  "auroc": 0.9126412938912939,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|cnn|LIME": {
+  "fc": 0.07616642616642617,
+  "recall": 0.6994528619528619,
+  "auroc": 0.8111760461760462,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.01673611111111111,
+  "recall": 0.7435984848484849,
+  "auroc": 0.9743055555555556,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|cnn|Saliency": {
+  "fc": 0.14444354256854255,
+  "recall": 0.6225,
+  "auroc": 0.5538973063973063,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.02_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.1608853415103415,
+  "recall": 0.6150462962962963,
+  "auroc": 0.5359217171717172,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.05_thr0.1|cnn|DeepSHAP": {
+  "fc": 0.11436868686868687,
+  "recall": 0.7527858946608946,
+  "auroc": 0.8921908068783069,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|cnn|Grad x Input": {
+  "fc": 0.18306727994227995,
+  "recall": 0.8625766594516593,
+  "auroc": 0.8500404341029341,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|cnn|IG, data baseline": {
+  "fc": 0.1040909090909091,
+  "recall": 0.7637515031265032,
+  "auroc": 0.9032969576719577,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|cnn|IntegratedGradients": {
+  "fc": 0.19128697691197688,
+  "recall": 0.8662052068302067,
+  "auroc": 0.871431727994228,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|cnn|KernelSHAP": {
+  "fc": 0.1482142857142857,
+  "recall": 0.8262118205868205,
+  "auroc": 0.8846660052910054,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|cnn|LIME": {
+  "fc": 0.274760101010101,
+  "recall": 0.9727314814814815,
+  "auroc": 0.7848478084415584,
+  "tasks_above_chance": [
+   "iscx_vpn_apps",
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.05_thr0.1|cnn|Occlusion (zero field)": {
+  "fc": 0.13071729196729198,
+  "recall": 0.9788888888888888,
+  "auroc": 0.9648222552910053,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|cnn|Saliency": {
+  "fc": 0.23262506012506012,
+  "recall": 0.8413152356902357,
+  "auroc": 0.5940604707792208,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.05_thr0.1|cnn|SmoothGrad": {
+  "fc": 0.24259199134199133,
+  "recall": 0.8503099446849447,
+  "auroc": 0.5900458453583454,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.05_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.08214285714285714,
+  "recall": 0.5418232924482924,
+  "auroc": 0.8921908068783069,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|cnn|Grad x Input": {
+  "fc": 0.11036706349206347,
+  "recall": 0.6910296416546415,
+  "auroc": 0.8500404341029341,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.06329365079365079,
+  "recall": 0.5257584776334776,
+  "auroc": 0.9032969576719577,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.12430555555555556,
+  "recall": 0.7072002765752765,
+  "auroc": 0.871431727994228,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.06607142857142857,
+  "recall": 0.5821407527657527,
+  "auroc": 0.8846660052910054,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|cnn|LIME": {
+  "fc": 0.15435094997595,
+  "recall": 0.7273469817219818,
+  "auroc": 0.7848478084415584,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.06501984126984128,
+  "recall": 0.8193855218855219,
+  "auroc": 0.9648222552910053,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|cnn|Saliency": {
+  "fc": 0.20532016594516594,
+  "recall": 0.6722020803270804,
+  "auroc": 0.5940604707792208,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.05_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.2289841871091871,
+  "recall": 0.65699044011544,
+  "auroc": 0.5900458453583454,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.05_thr0.3|cnn|DeepSHAP": {
+  "fc": 0.04300595238095238,
+  "recall": 0.45875691438191435,
+  "auroc": 0.8921908068783069,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|cnn|Grad x Input": {
+  "fc": 0.10724206349206349,
+  "recall": 0.5219934463684464,
+  "auroc": 0.8500404341029341,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|cnn|IG, data baseline": {
+  "fc": 0.020863095238095236,
+  "recall": 0.4696407527657528,
+  "auroc": 0.9032969576719577,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|cnn|IntegratedGradients": {
+  "fc": 0.08839285714285713,
+  "recall": 0.5307897426647427,
+  "auroc": 0.871431727994228,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|cnn|KernelSHAP": {
+  "fc": 0.04488095238095238,
+  "recall": 0.4873556998556998,
+  "auroc": 0.8846660052910054,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|cnn|LIME": {
+  "fc": 0.0675,
+  "recall": 0.5606734006734008,
+  "auroc": 0.7848478084415584,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|cnn|Occlusion (zero field)": {
+  "fc": 0.020833333333333332,
+  "recall": 0.6790473184223185,
+  "auroc": 0.9648222552910053,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|cnn|Saliency": {
+  "fc": 0.15941468253968255,
+  "recall": 0.5249732443482443,
+  "auroc": 0.5940604707792208,
+  "tasks_above_chance": [
+   "iscx_nonvpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.05_thr0.3|cnn|SmoothGrad": {
+  "fc": 0.19131944444444443,
+  "recall": 0.5024600168350168,
+  "auroc": 0.5900458453583454,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.05_thr0.5|cnn|DeepSHAP": {
+  "fc": 0.023333333333333334,
+  "recall": 0.40590698653198654,
+  "auroc": 0.8921908068783069,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|Grad x Input": {
+  "fc": 0.041249999999999995,
+  "recall": 0.37488936988936994,
+  "auroc": 0.8500404341029341,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|IG, data baseline": {
+  "fc": 0.004166666666666667,
+  "recall": 0.4199158249158249,
+  "auroc": 0.9032969576719577,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|IntegratedGradients": {
+  "fc": 0.021071428571428567,
+  "recall": 0.38624518999519,
+  "auroc": 0.871431727994228,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|KernelSHAP": {
+  "fc": 0.004166666666666667,
+  "recall": 0.3938528138528139,
+  "auroc": 0.8846660052910054,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|LIME": {
+  "fc": 0.0,
+  "recall": 0.3309559884559885,
+  "auroc": 0.7848478084415584,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|Occlusion (zero field)": {
+  "fc": 0.0125,
+  "recall": 0.5072035834535834,
+  "auroc": 0.9648222552910053,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|Saliency": {
+  "fc": 0.03638888888888889,
+  "recall": 0.35320797258297254,
+  "auroc": 0.5940604707792208,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|cnn|SmoothGrad": {
+  "fc": 0.042777777777777776,
+  "recall": 0.36127675565175565,
+  "auroc": 0.5900458453583454,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.13833333333333334,
+  "recall": 0.5765211640211639,
+  "auroc": 0.8490947420634921,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|cnn|Grad x Input": {
+  "fc": 0.20805555555555555,
+  "recall": 0.7128505291005292,
+  "auroc": 0.7936797288359787,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.10178571428571428,
+  "recall": 0.5712731481481481,
+  "auroc": 0.8602678571428573,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.22899470899470897,
+  "recall": 0.7251223544973544,
+  "auroc": 0.8238814484126984,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.12098214285714284,
+  "recall": 0.6295998677248678,
+  "auroc": 0.8486689814814816,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|cnn|LIME": {
+  "fc": 0.2531508537758538,
+  "recall": 0.7545436507936507,
+  "auroc": 0.7400239748677249,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.1_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.18198412698412697,
+  "recall": 0.8313723544973546,
+  "auroc": 0.9028678902116402,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|cnn|Saliency": {
+  "fc": 0.27887536075036073,
+  "recall": 0.7049702380952382,
+  "auroc": 0.6226793981481482,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.1_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.29712932900432903,
+  "recall": 0.6934490740740741,
+  "auroc": 0.6193270502645503,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.2_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.2170238095238095,
+  "recall": 0.7372222222222222,
+  "auroc": 0.8677261904761904,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|cnn|Grad x Input": {
+  "fc": 0.36559523809523814,
+  "recall": 0.8242063492063493,
+  "auroc": 0.8228240740740741,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.17098214285714286,
+  "recall": 0.7431349206349207,
+  "auroc": 0.8741746031746032,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.3943088624338625,
+  "recall": 0.8244444444444445,
+  "auroc": 0.8409920634920636,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.18618055555555554,
+  "recall": 0.8312301587301587,
+  "auroc": 0.8833346560846562,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|cnn|LIME": {
+  "fc": 0.42488516113516117,
+  "recall": 0.833531746031746,
+  "auroc": 0.8180006613756614,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.2_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.4049007936507937,
+  "recall": 0.8941666666666667,
+  "auroc": 0.8581455026455027,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|cnn|Saliency": {
+  "fc": 0.3908216089466089,
+  "recall": 0.8426587301587302,
+  "auroc": 0.7829166666666667,
+  "tasks_above_chance": [
+   "iscx2"
+  ]
+ },
+ "k3_rel0.2_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.4166284872534872,
+  "recall": 0.8152777777777778,
+  "auroc": 0.7813201058201058,
+  "tasks_above_chance": [
+   "iscx2",
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.02_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.025793650793650792,
+  "recall": 0.49057659932659925,
+  "auroc": 0.9233531746031747,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|cnn|Grad x Input": {
+  "fc": 0.03777777777777777,
+  "recall": 0.6423232323232324,
+  "auroc": 0.8892051467051467,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.006349206349206349,
+  "recall": 0.47450757575757574,
+  "auroc": 0.9309920634920635,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.05583333333333333,
+  "recall": 0.6547853535353535,
+  "auroc": 0.8978920153920155,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.018750000000000003,
+  "recall": 0.5169823232323232,
+  "auroc": 0.9126412938912939,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|cnn|LIME": {
+  "fc": 0.07616642616642617,
+  "recall": 0.6994528619528619,
+  "auroc": 0.8111760461760462,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.01673611111111111,
+  "recall": 0.7435984848484849,
+  "auroc": 0.9743055555555556,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|cnn|Saliency": {
+  "fc": 0.14444354256854255,
+  "recall": 0.6225,
+  "auroc": 0.5538973063973063,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.02_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.1608853415103415,
+  "recall": 0.6150462962962963,
+  "auroc": 0.5359217171717172,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.05_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.08214285714285714,
+  "recall": 0.5418232924482924,
+  "auroc": 0.8921908068783069,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|cnn|Grad x Input": {
+  "fc": 0.11036706349206347,
+  "recall": 0.6910296416546415,
+  "auroc": 0.8500404341029341,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.06329365079365079,
+  "recall": 0.5257584776334776,
+  "auroc": 0.9032969576719577,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.12430555555555556,
+  "recall": 0.7072002765752765,
+  "auroc": 0.871431727994228,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.06607142857142857,
+  "recall": 0.5821407527657527,
+  "auroc": 0.8846660052910054,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|cnn|LIME": {
+  "fc": 0.15435094997595,
+  "recall": 0.7273469817219818,
+  "auroc": 0.7848478084415584,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.06501984126984128,
+  "recall": 0.8193855218855219,
+  "auroc": 0.9648222552910053,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|cnn|Saliency": {
+  "fc": 0.20532016594516594,
+  "recall": 0.6722020803270804,
+  "auroc": 0.5940604707792208,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.05_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.2289841871091871,
+  "recall": 0.65699044011544,
+  "auroc": 0.5900458453583454,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.1_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.13833333333333334,
+  "recall": 0.5765211640211639,
+  "auroc": 0.8490947420634921,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|cnn|Grad x Input": {
+  "fc": 0.20805555555555555,
+  "recall": 0.7128505291005292,
+  "auroc": 0.7936797288359787,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.10178571428571428,
+  "recall": 0.5712731481481481,
+  "auroc": 0.8602678571428573,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.22899470899470897,
+  "recall": 0.7251223544973544,
+  "auroc": 0.8238814484126984,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.12098214285714284,
+  "recall": 0.6295998677248678,
+  "auroc": 0.8486689814814816,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|cnn|LIME": {
+  "fc": 0.2531508537758538,
+  "recall": 0.7545436507936507,
+  "auroc": 0.7400239748677249,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.1_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.18198412698412697,
+  "recall": 0.8313723544973546,
+  "auroc": 0.9028678902116402,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|cnn|Saliency": {
+  "fc": 0.27887536075036073,
+  "recall": 0.7049702380952382,
+  "auroc": 0.6226793981481482,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k4_rel0.1_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.29712932900432903,
+  "recall": 0.6934490740740741,
+  "auroc": 0.6193270502645503,
+  "tasks_above_chance": [
+   "iscx2",
+   "iscx_nonvpn_apps",
+   "iscx_vpn_apps",
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k4_rel0.2_thr0.2|cnn|DeepSHAP": {
+  "fc": 0.2170238095238095,
+  "recall": 0.7372222222222222,
+  "auroc": 0.8677261904761904,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|cnn|Grad x Input": {
+  "fc": 0.36559523809523814,
+  "recall": 0.8242063492063493,
+  "auroc": 0.8228240740740741,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|cnn|IG, data baseline": {
+  "fc": 0.17098214285714286,
+  "recall": 0.7431349206349207,
+  "auroc": 0.8741746031746032,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|cnn|IntegratedGradients": {
+  "fc": 0.3943088624338625,
+  "recall": 0.8244444444444445,
+  "auroc": 0.8409920634920636,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|cnn|KernelSHAP": {
+  "fc": 0.18618055555555554,
+  "recall": 0.8312301587301587,
+  "auroc": 0.8833346560846562,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|cnn|LIME": {
+  "fc": 0.42488516113516117,
+  "recall": 0.833531746031746,
+  "auroc": 0.8180006613756614,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.2_thr0.2|cnn|Occlusion (zero field)": {
+  "fc": 0.4049007936507937,
+  "recall": 0.8941666666666667,
+  "auroc": 0.8581455026455027,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|cnn|Saliency": {
+  "fc": 0.3908216089466089,
+  "recall": 0.8426587301587302,
+  "auroc": 0.7829166666666667,
+  "tasks_above_chance": [
+   "iscx2"
+  ]
+ },
+ "k4_rel0.2_thr0.2|cnn|SmoothGrad": {
+  "fc": 0.4166284872534872,
+  "recall": 0.8152777777777778,
+  "auroc": 0.7813201058201058,
+  "tasks_above_chance": [
+   "iscx2",
+   "ustc_all"
+  ]
+ },
+ "gap|k2_rel0.02_thr0.2": {
+  "fc": 0.1281240981240981,
+  "auroc": -0.372814253647587
+ },
+ "gap|k2_rel0.05_thr0.2": {
+  "fc": 0.13481752044252043,
+  "auroc": -0.29932411916786916
+ },
+ "gap|k2_rel0.1_thr0.2": {
+  "fc": 0.15850829725829724,
+  "auroc": -0.22999779541446208
+ },
+ "gap|k2_rel0.2_thr0.2": {
+  "fc": 0.19942610630110624,
+  "auroc": -0.09216181657848321
+ },
+ "gap|k3_rel0.02_thr0.2": {
+  "fc": 0.12747925685425684,
+  "auroc": -0.36843153759820435
+ },
+ "gap|k3_rel0.05_thr0.1": {
+  "fc": 0.1104004329004329,
+  "auroc": -0.29932411916786916
+ },
+ "gap|k3_rel0.05_thr0.2": {
+  "fc": 0.13481752044252043,
+  "auroc": -0.29932411916786916
+ },
+ "gap|k3_rel0.05_thr0.3": {
+  "fc": 0.12316468253968255,
+  "auroc": -0.29932411916786916
+ },
+ "gap|k3_rel0.05_thr0.5": {
+  "fc": 0.025833333333333333,
+  "auroc": -0.29932411916786916
+ },
+ "gap|k3_rel0.1_thr0.2": {
+  "fc": 0.15850829725829724,
+  "auroc": -0.22999779541446208
+ },
+ "gap|k3_rel0.2_thr0.2": {
+  "fc": 0.19942610630110624,
+  "auroc": -0.09216181657848321
+ },
+ "gap|k4_rel0.02_thr0.2": {
+  "fc": 0.12747925685425684,
+  "auroc": -0.36843153759820435
+ },
+ "gap|k4_rel0.05_thr0.2": {
+  "fc": 0.13481752044252043,
+  "auroc": -0.29932411916786916
+ },
+ "gap|k4_rel0.1_thr0.2": {
+  "fc": 0.15850829725829724,
+  "auroc": -0.22999779541446208
+ },
+ "gap|k4_rel0.2_thr0.2": {
+  "fc": 0.19942610630110624,
+  "auroc": -0.09216181657848321
+ },
+ "k2_rel0.02_thr0.2|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.5799957912457913,
+  "auroc": 0.9545454545454546,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.5460563973063973,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.4588804713804714,
+  "auroc": 0.8636363636363636,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.5781397306397306,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.5743897306397306,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.632114898989899,
+  "auroc": 0.9816761363636364,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.5981755050505051,
+  "auroc": 0.9732386363636364,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.4998412698412698,
+  "auroc": 0.9324147727272727,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.6304482323232323,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.6265088383838384,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|rf|Impurity (global)": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7612977994227994,
+  "auroc": 0.9597951388888888,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|rf|KernelSHAP": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7284406565656566,
+  "auroc": 0.9559090909090909,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.6123584054834055,
+  "auroc": 0.8926780303030302,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7638383838383839,
+  "auroc": 0.9768888888888889,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7590467171717171,
+  "auroc": 0.9659444444444445,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|rf|Impurity (global)": {
+  "fc": 0.07418650793650794,
+  "recall": 0.9205357142857143,
+  "auroc": 0.9209375000000001,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|rf|KernelSHAP": {
+  "fc": 0.054325396825396825,
+  "recall": 0.8949404761904762,
+  "auroc": 0.9625496031746033,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k2_rel0.2_thr0.2|rf|LIME": {
+  "fc": 0.041071428571428564,
+  "recall": 0.7446428571428572,
+  "auroc": 0.9084126984126983,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k2_rel0.2_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.05209325396825397,
+  "recall": 0.9422619047619047,
+  "auroc": 0.9729662698412698,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k2_rel0.2_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.052658730158730155,
+  "recall": 0.9366071428571429,
+  "auroc": 0.9673412698412699,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.02_thr0.2|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.5799957912457913,
+  "auroc": 0.9545454545454546,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.5460563973063973,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.4588804713804714,
+  "auroc": 0.8636363636363636,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.5781397306397306,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.5743897306397306,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.8265719696969697,
+  "auroc": 0.9816761363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|rf|KernelSHAP": {
+  "fc": 0.0125,
+  "recall": 0.718375420875421,
+  "auroc": 0.9732386363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|rf|LIME": {
+  "fc": 0.003125,
+  "recall": 0.6439330808080809,
+  "auroc": 0.9324147727272727,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.7274010942760942,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|rf|TreeSHAP path-dependent": {
+  "fc": 0.009375,
+  "recall": 0.725307239057239,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.632114898989899,
+  "auroc": 0.9816761363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.5981755050505051,
+  "auroc": 0.9732386363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.4998412698412698,
+  "auroc": 0.9324147727272727,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.6304482323232323,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.6265088383838384,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.4859785353535354,
+  "auroc": 0.9816761363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.5045391414141414,
+  "auroc": 0.9732386363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.3560290404040404,
+  "auroc": 0.9324147727272727,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.49481240981240976,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.504202441077441,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.30941107503607507,
+  "auroc": 0.9816761363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.3200009018759019,
+  "auroc": 0.9732386363636364,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.2130420274170274,
+  "auroc": 0.9324147727272727,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.33422438672438676,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.34783639971139974,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|rf|Impurity (global)": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7612977994227994,
+  "auroc": 0.9597951388888888,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|rf|KernelSHAP": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7284406565656566,
+  "auroc": 0.9559090909090909,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.6123584054834055,
+  "auroc": 0.8926780303030302,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7638383838383839,
+  "auroc": 0.9768888888888889,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7590467171717171,
+  "auroc": 0.9659444444444445,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|rf|Impurity (global)": {
+  "fc": 0.07418650793650794,
+  "recall": 0.9205357142857143,
+  "auroc": 0.9209375000000001,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|rf|KernelSHAP": {
+  "fc": 0.054325396825396825,
+  "recall": 0.8949404761904762,
+  "auroc": 0.9625496031746033,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.2_thr0.2|rf|LIME": {
+  "fc": 0.041071428571428564,
+  "recall": 0.7446428571428572,
+  "auroc": 0.9084126984126983,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.2_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.05209325396825397,
+  "recall": 0.9422619047619047,
+  "auroc": 0.9729662698412698,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.2_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.052658730158730155,
+  "recall": 0.9366071428571429,
+  "auroc": 0.9673412698412699,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k4_rel0.02_thr0.2|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.5799957912457913,
+  "auroc": 0.9545454545454546,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.5460563973063973,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.4588804713804714,
+  "auroc": 0.8636363636363636,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.5781397306397306,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.5743897306397306,
+  "auroc": 1.0,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|rf|Impurity (global)": {
+  "fc": 0.0,
+  "recall": 0.632114898989899,
+  "auroc": 0.9816761363636364,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|rf|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.5981755050505051,
+  "auroc": 0.9732386363636364,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.4998412698412698,
+  "auroc": 0.9324147727272727,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.6304482323232323,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.6265088383838384,
+  "auroc": 0.9860795454545455,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|rf|Impurity (global)": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7612977994227994,
+  "auroc": 0.9597951388888888,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|rf|KernelSHAP": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7284406565656566,
+  "auroc": 0.9559090909090909,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|rf|LIME": {
+  "fc": 0.0,
+  "recall": 0.6123584054834055,
+  "auroc": 0.8926780303030302,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7638383838383839,
+  "auroc": 0.9768888888888889,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.007142857142857143,
+  "recall": 0.7590467171717171,
+  "auroc": 0.9659444444444445,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|rf|Impurity (global)": {
+  "fc": 0.07418650793650794,
+  "recall": 0.9205357142857143,
+  "auroc": 0.9209375000000001,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|rf|KernelSHAP": {
+  "fc": 0.054325396825396825,
+  "recall": 0.8949404761904762,
+  "auroc": 0.9625496031746033,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k4_rel0.2_thr0.2|rf|LIME": {
+  "fc": 0.041071428571428564,
+  "recall": 0.7446428571428572,
+  "auroc": 0.9084126984126983,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k4_rel0.2_thr0.2|rf|TreeSHAP interventional": {
+  "fc": 0.05209325396825397,
+  "recall": 0.9422619047619047,
+  "auroc": 0.9729662698412698,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k4_rel0.2_thr0.2|rf|TreeSHAP path-dependent": {
+  "fc": 0.052658730158730155,
+  "recall": 0.9366071428571429,
+  "auroc": 0.9673412698412699,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k2_rel0.02_thr0.2|xgb|Gain (global)": {
+  "fc": 0.11041666666666666,
+  "recall": 0.44958333333333333,
+  "auroc": 0.7479596560846561,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.0125,
+  "recall": 0.583125,
+  "auroc": 0.92895667989418,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|xgb|LIME": {
+  "fc": 0.06273809523809523,
+  "recall": 0.5679166666666666,
+  "auroc": 0.8170072751322751,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k2_rel0.02_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.017499999999999998,
+  "recall": 0.6515972222222222,
+  "auroc": 0.9724487433862434,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.02_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.018333333333333333,
+  "recall": 0.6795601851851851,
+  "auroc": 0.9810044642857143,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|xgb|Gain (global)": {
+  "fc": 0.15401785714285715,
+  "recall": 0.4751984126984127,
+  "auroc": 0.7358159722222223,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k2_rel0.05_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.016666666666666666,
+  "recall": 0.6359623015873016,
+  "auroc": 0.9370089285714286,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|xgb|LIME": {
+  "fc": 0.09468253968253967,
+  "recall": 0.5974404761904761,
+  "auroc": 0.8480654761904762,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.021666666666666664,
+  "recall": 0.7055654761904762,
+  "auroc": 0.9695238095238096,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.05_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.0225,
+  "recall": 0.736279761904762,
+  "auroc": 0.974186507936508,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|xgb|Gain (global)": {
+  "fc": 0.21790674603174603,
+  "recall": 0.5032738095238095,
+  "auroc": 0.8070069444444445,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.029166666666666667,
+  "recall": 0.7526190476190475,
+  "auroc": 0.9828824404761904,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|xgb|LIME": {
+  "fc": 0.10509920634920634,
+  "recall": 0.7346825396825397,
+  "auroc": 0.9364404761904762,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.035,
+  "recall": 0.8390674603174604,
+  "auroc": 0.9830585317460317,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.1_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.035833333333333335,
+  "recall": 0.8873214285714286,
+  "auroc": 0.9812996031746032,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|xgb|Gain (global)": {
+  "fc": 0.536656746031746,
+  "recall": 0.5555555555555556,
+  "auroc": 0.7783258928571429,
+  "tasks_above_chance": [
+   "iscx_nonvpn_apps"
+  ]
+ },
+ "k2_rel0.2_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.11666666666666664,
+  "recall": 0.888888888888889,
+  "auroc": 0.9839087301587301,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|xgb|LIME": {
+  "fc": 0.23117063492063492,
+  "recall": 0.8097222222222222,
+  "auroc": 0.9037896825396825,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.1372222222222222,
+  "recall": 0.9805555555555555,
+  "auroc": 0.9959920634920635,
+  "tasks_above_chance": []
+ },
+ "k2_rel0.2_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.185,
+  "recall": 0.9888888888888889,
+  "auroc": 0.9912152777777778,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|xgb|Gain (global)": {
+  "fc": 0.11041666666666666,
+  "recall": 0.44958333333333333,
+  "auroc": 0.7479596560846561,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.0125,
+  "recall": 0.583125,
+  "auroc": 0.92895667989418,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|xgb|LIME": {
+  "fc": 0.06273809523809523,
+  "recall": 0.5679166666666666,
+  "auroc": 0.8170072751322751,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.02_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.017499999999999998,
+  "recall": 0.6515972222222222,
+  "auroc": 0.9724487433862434,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.02_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.018333333333333333,
+  "recall": 0.6795601851851851,
+  "auroc": 0.9810044642857143,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|xgb|Gain (global)": {
+  "fc": 0.15828373015873015,
+  "recall": 0.6568650793650794,
+  "auroc": 0.7358159722222223,
+  "tasks_above_chance": [
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.05_thr0.1|xgb|KernelSHAP": {
+  "fc": 0.035416666666666666,
+  "recall": 0.802906746031746,
+  "auroc": 0.9370089285714286,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|xgb|LIME": {
+  "fc": 0.17260281385281384,
+  "recall": 0.8959027777777778,
+  "auroc": 0.8480654761904762,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|xgb|TreeSHAP interventional": {
+  "fc": 0.03571428571428571,
+  "recall": 0.8411706349206349,
+  "auroc": 0.9695238095238096,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.1|xgb|TreeSHAP path-dependent": {
+  "fc": 0.05496031746031746,
+  "recall": 0.9385019841269842,
+  "auroc": 0.974186507936508,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|xgb|Gain (global)": {
+  "fc": 0.15401785714285715,
+  "recall": 0.4751984126984127,
+  "auroc": 0.7358159722222223,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.05_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.016666666666666666,
+  "recall": 0.6359623015873016,
+  "auroc": 0.9370089285714286,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|xgb|LIME": {
+  "fc": 0.09468253968253967,
+  "recall": 0.5974404761904761,
+  "auroc": 0.8480654761904762,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.021666666666666664,
+  "recall": 0.7055654761904762,
+  "auroc": 0.9695238095238096,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.0225,
+  "recall": 0.736279761904762,
+  "auroc": 0.974186507936508,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|xgb|Gain (global)": {
+  "fc": 0.14985119047619047,
+  "recall": 0.4495535714285714,
+  "auroc": 0.7358159722222223,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k3_rel0.05_thr0.3|xgb|KernelSHAP": {
+  "fc": 0.009166666666666667,
+  "recall": 0.5020436507936508,
+  "auroc": 0.9370089285714286,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|xgb|LIME": {
+  "fc": 0.04345238095238095,
+  "recall": 0.5047123015873016,
+  "auroc": 0.8480654761904762,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|xgb|TreeSHAP interventional": {
+  "fc": 0.03208333333333333,
+  "recall": 0.5487103174603175,
+  "auroc": 0.9695238095238096,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.3|xgb|TreeSHAP path-dependent": {
+  "fc": 0.03125,
+  "recall": 0.5587003968253967,
+  "auroc": 0.974186507936508,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|xgb|Gain (global)": {
+  "fc": 0.11763888888888888,
+  "recall": 0.35641865079365076,
+  "auroc": 0.7358159722222223,
+  "tasks_above_chance": [
+   "ustc_all",
+   "ustc_malware"
+  ]
+ },
+ "k3_rel0.05_thr0.5|xgb|KernelSHAP": {
+  "fc": 0.0,
+  "recall": 0.2975992063492064,
+  "auroc": 0.9370089285714286,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|xgb|LIME": {
+  "fc": 0.0,
+  "recall": 0.3115575396825397,
+  "auroc": 0.8480654761904762,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|xgb|TreeSHAP interventional": {
+  "fc": 0.0,
+  "recall": 0.260625,
+  "auroc": 0.9695238095238096,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.05_thr0.5|xgb|TreeSHAP path-dependent": {
+  "fc": 0.0,
+  "recall": 0.30316468253968254,
+  "auroc": 0.974186507936508,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|xgb|Gain (global)": {
+  "fc": 0.21790674603174603,
+  "recall": 0.5032738095238095,
+  "auroc": 0.8070069444444445,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.029166666666666667,
+  "recall": 0.7526190476190475,
+  "auroc": 0.9828824404761904,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|xgb|LIME": {
+  "fc": 0.10509920634920634,
+  "recall": 0.7346825396825397,
+  "auroc": 0.9364404761904762,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.035,
+  "recall": 0.8390674603174604,
+  "auroc": 0.9830585317460317,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.1_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.035833333333333335,
+  "recall": 0.8873214285714286,
+  "auroc": 0.9812996031746032,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|xgb|Gain (global)": {
+  "fc": 0.536656746031746,
+  "recall": 0.5555555555555556,
+  "auroc": 0.7783258928571429,
+  "tasks_above_chance": [
+   "iscx_nonvpn_apps"
+  ]
+ },
+ "k3_rel0.2_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.11666666666666664,
+  "recall": 0.888888888888889,
+  "auroc": 0.9839087301587301,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|xgb|LIME": {
+  "fc": 0.23117063492063492,
+  "recall": 0.8097222222222222,
+  "auroc": 0.9037896825396825,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.1372222222222222,
+  "recall": 0.9805555555555555,
+  "auroc": 0.9959920634920635,
+  "tasks_above_chance": []
+ },
+ "k3_rel0.2_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.185,
+  "recall": 0.9888888888888889,
+  "auroc": 0.9912152777777778,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|xgb|Gain (global)": {
+  "fc": 0.11041666666666666,
+  "recall": 0.44958333333333333,
+  "auroc": 0.7479596560846561,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.0125,
+  "recall": 0.583125,
+  "auroc": 0.92895667989418,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|xgb|LIME": {
+  "fc": 0.06273809523809523,
+  "recall": 0.5679166666666666,
+  "auroc": 0.8170072751322751,
+  "tasks_above_chance": [
+   "ustc_malware"
+  ]
+ },
+ "k4_rel0.02_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.017499999999999998,
+  "recall": 0.6515972222222222,
+  "auroc": 0.9724487433862434,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.02_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.018333333333333333,
+  "recall": 0.6795601851851851,
+  "auroc": 0.9810044642857143,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|xgb|Gain (global)": {
+  "fc": 0.15401785714285715,
+  "recall": 0.4751984126984127,
+  "auroc": 0.7358159722222223,
+  "tasks_above_chance": [
+   "ustc_all"
+  ]
+ },
+ "k4_rel0.05_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.016666666666666666,
+  "recall": 0.6359623015873016,
+  "auroc": 0.9370089285714286,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|xgb|LIME": {
+  "fc": 0.09468253968253967,
+  "recall": 0.5974404761904761,
+  "auroc": 0.8480654761904762,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.021666666666666664,
+  "recall": 0.7055654761904762,
+  "auroc": 0.9695238095238096,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.05_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.0225,
+  "recall": 0.736279761904762,
+  "auroc": 0.974186507936508,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|xgb|Gain (global)": {
+  "fc": 0.21790674603174603,
+  "recall": 0.5032738095238095,
+  "auroc": 0.8070069444444445,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.029166666666666667,
+  "recall": 0.7526190476190475,
+  "auroc": 0.9828824404761904,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|xgb|LIME": {
+  "fc": 0.10509920634920634,
+  "recall": 0.7346825396825397,
+  "auroc": 0.9364404761904762,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.035,
+  "recall": 0.8390674603174604,
+  "auroc": 0.9830585317460317,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.1_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.035833333333333335,
+  "recall": 0.8873214285714286,
+  "auroc": 0.9812996031746032,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|xgb|Gain (global)": {
+  "fc": 0.536656746031746,
+  "recall": 0.5555555555555556,
+  "auroc": 0.7783258928571429,
+  "tasks_above_chance": [
+   "iscx_nonvpn_apps"
+  ]
+ },
+ "k4_rel0.2_thr0.2|xgb|KernelSHAP": {
+  "fc": 0.11666666666666664,
+  "recall": 0.888888888888889,
+  "auroc": 0.9839087301587301,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|xgb|LIME": {
+  "fc": 0.23117063492063492,
+  "recall": 0.8097222222222222,
+  "auroc": 0.9037896825396825,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|xgb|TreeSHAP interventional": {
+  "fc": 0.1372222222222222,
+  "recall": 0.9805555555555555,
+  "auroc": 0.9959920634920635,
+  "tasks_above_chance": []
+ },
+ "k4_rel0.2_thr0.2|xgb|TreeSHAP path-dependent": {
+  "fc": 0.185,
+  "recall": 0.9888888888888889,
+  "auroc": 0.9912152777777778,
+  "tasks_above_chance": []
+ },
+ "top|cnn|DeepSHAP": {
+  "first": 0.7142857142857143,
+  "top2": 0.8857142857142857,
+  "mean": 1.4857142857142858
+ },
+ "top|cnn|Grad x Input": {
+  "first": 0.42857142857142855,
+  "top2": 0.8285714285714286,
+  "mean": 1.7428571428571429
+ },
+ "top|cnn|IG, data baseline": {
+  "first": 0.6857142857142857,
+  "top2": 0.8285714285714286,
+  "mean": 1.6
+ },
+ "top|cnn|IntegratedGradients": {
+  "first": 0.6,
+  "top2": 0.8,
+  "mean": 1.6
+ },
+ "top|cnn|KernelSHAP": {
+  "first": 0.7714285714285715,
+  "top2": 0.9142857142857143,
+  "mean": 1.3428571428571427
+ },
+ "top|cnn|LIME": {
+  "first": 0.4857142857142857,
+  "top2": 0.7714285714285715,
+  "mean": 1.9714285714285715
+ },
+ "top|cnn|Occlusion (zero field)": {
+  "first": 0.5714285714285714,
+  "top2": 0.7428571428571429,
+  "mean": 1.7142857142857142
+ },
+ "top|cnn|Saliency": {
+  "first": 0.37142857142857144,
+  "top2": 0.8571428571428571,
+  "mean": 1.9428571428571428
+ },
+ "top|cnn|SmoothGrad": {
+  "first": 0.37142857142857144,
+  "top2": 0.8285714285714286,
+  "mean": 2.057142857142857
+ },
+ "top|rf|Impurity (global)": {
+  "first": 0.6,
+  "top2": 0.8857142857142857,
+  "mean": 1.6571428571428573
+ },
+ "top|rf|KernelSHAP": {
+  "first": 0.5428571428571428,
+  "top2": 0.8285714285714286,
+  "mean": 1.6571428571428573
+ },
+ "top|rf|LIME": {
+  "first": 0.17142857142857143,
+  "top2": 0.2857142857142857,
+  "mean": 3.257142857142857
+ },
+ "top|rf|TreeSHAP interventional": {
+  "first": 0.6,
+  "top2": 0.9428571428571428,
+  "mean": 1.457142857142857
+ },
+ "top|rf|TreeSHAP path-dependent": {
+  "first": 0.7142857142857143,
+  "top2": 0.8571428571428571,
+  "mean": 1.4285714285714286
+ },
+ "top|xgb|Gain (global)": {
+  "first": 0.22857142857142856,
+  "top2": 0.34285714285714286,
+  "mean": 3.6285714285714286
+ },
+ "top|xgb|KernelSHAP": {
+  "first": 0.6285714285714286,
+  "top2": 0.9428571428571428,
+  "mean": 1.4285714285714286
+ },
+ "top|xgb|LIME": {
+  "first": 0.5142857142857142,
+  "top2": 0.6285714285714286,
+  "mean": 2.0285714285714285
+ },
+ "top|xgb|TreeSHAP interventional": {
+  "first": 0.6857142857142857,
+  "top2": 0.9714285714285714,
+  "mean": 1.3428571428571427
+ },
+ "top|xgb|TreeSHAP path-dependent": {
+  "first": 0.6857142857142857,
+  "top2": 1.0,
+  "mean": 1.3142857142857143
+ }
+}

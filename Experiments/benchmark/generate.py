@@ -36,13 +36,13 @@ from scapy.all import IP, TCP, Raw
 WIN = 80  # bytes fed to a byte-level model (IP20 + TCP20 + up to 40 payload)
 
 
-def make_packet(cls, p, rng, single=False):
+def make_packet(cls, p, rng, single=False, winonly=False):
     # genuine weak signal: payload length, overlapping distributions
     plen = int(rng.normal(120 if cls == 0 else 170, 45))
     plen = max(8, min(plen, 300))
 
-    # planted artifact A: ip.ttl
-    if rng.random() < p:
+    # planted artifact A: ip.ttl (pure noise in the window-only control)
+    if rng.random() < p and not winonly:
         ttl = 64 if cls == 0 else 128
     else:
         ttl = int(rng.choice([64, 128]))  # class-agnostic noise
@@ -71,12 +71,12 @@ def pkt_to_bytes(pkt):
     return np.frombuffer(b + b"\x00" * (WIN - len(b)), dtype=np.uint8).astype(np.float32) / 255.0
 
 
-def build(n, p, seed, single=False):
+def build(n, p, seed, single=False, winonly=False):
     rng = np.random.default_rng(seed)
     pkts, X, y = [], [], []
     for i in range(n):
         cls = i % 2
-        pkt = make_packet(cls, p, rng, single)
+        pkt = make_packet(cls, p, rng, single, winonly)
         pkts.append(pkt); X.append(pkt_to_bytes(pkt)); y.append(cls)
     return pkts, np.stack(X), np.array(y)
 

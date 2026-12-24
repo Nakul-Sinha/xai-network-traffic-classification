@@ -1,0 +1,5 @@
+benchmark/data/
+__pycache__/
+.pytest_cache/
+realdata_v2/cache/
+realdata_v2/results/

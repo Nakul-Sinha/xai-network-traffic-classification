@@ -1,0 +1,220 @@
+{
+ "synthetic|cnn|DeepSHAP": {
+  "share": 0.8274441797294781,
+  "share_min": 0.58631910080077,
+  "share_max": 1.0014072150021156,
+  "fc": 0.0,
+  "recall": 0.6361111111111111
+ },
+ "synthetic|cnn|Grad x Input": {
+  "share": 0.8253731060671644,
+  "share_min": 0.5778458854802284,
+  "share_max": 1.0007847500240126,
+  "fc": 0.125,
+  "recall": 0.5472222222222222
+ },
+ "synthetic|cnn|IG, data baseline": {
+  "share": 0.82747355184021,
+  "share_min": 0.58631910080077,
+  "share_max": 1.000526323998101,
+  "fc": 0.0,
+  "recall": 0.6361111111111111
+ },
+ "synthetic|cnn|IntegratedGradients": {
+  "share": 0.8127979425105772,
+  "share_min": 0.4291255070852741,
+  "share_max": 1.0008600614253664,
+  "fc": 0.125,
+  "recall": 0.5638888888888888
+ },
+ "synthetic|cnn|KernelSHAP": {
+  "share": 0.8268796025295794,
+  "share_min": 0.5821324490094043,
+  "share_max": 1.000969428175799,
+  "fc": 0.041666666666666664,
+  "recall": 0.6361111111111111
+ },
+ "synthetic|cnn|LIME": {
+  "share": 0.8261066531645428,
+  "share_min": 0.5813254452425777,
+  "share_max": 1.0004353355947295,
+  "fc": 0.0,
+  "recall": 0.6361111111111111
+ },
+ "synthetic|cnn|Saliency": {
+  "share": 0.7771333424635838,
+  "share_min": 0.2404832903603302,
+  "share_max": 1.000580791315529,
+  "fc": 0.15277777777777776,
+  "recall": 0.44305555555555554
+ },
+ "synthetic|cnn|SmoothGrad": {
+  "share": 0.8244529492663061,
+  "share_min": 0.5800113278320246,
+  "share_max": 1.000580791315529,
+  "fc": 0.15277777777777776,
+  "recall": 0.44305555555555554
+ },
+ "synthetic|cnn|rho": -0.13173733457990278,
+ "synthetic|cnn|tied": [
+  3,
+  12
+ ],
+ "synthetic|cnn|tau:packetdo|cond_knn": 0.47415253034407595,
+ "synthetic|cnn|tau:packetdo|mean_fix": 0.5605199937352143,
+ "synthetic|cnn|tau:packetdo|zero_fix": 0.48121029226487394,
+ "synthetic|cnn|tau:packetdo|zero_mask": 0.42857465770700465,
+ "synthetic|rf|Impurity (global)": {
+  "share": 1.0013388737536804,
+  "share_min": 0.9957164002504363,
+  "share_max": 1.0125138941676641,
+  "fc": 0.0,
+  "recall": 0.78125
+ },
+ "synthetic|rf|KernelSHAP": {
+  "share": 0.9833258506300298,
+  "share_min": 0.9045840032649551,
+  "share_max": 1.0180295693125112,
+  "fc": 0.0,
+  "recall": 0.6701388888888888
+ },
+ "synthetic|rf|LIME": {
+  "share": 0.9856088587188632,
+  "share_min": 0.9150783370864196,
+  "share_max": 1.0199005865302344,
+  "fc": 0.0,
+  "recall": 0.6701388888888888
+ },
+ "synthetic|rf|TreeSHAP interventional": {
+  "share": 0.9853507488858025,
+  "share_min": 0.9139791187040457,
+  "share_max": 1.0180295693125112,
+  "fc": 0.0,
+  "recall": 0.6701388888888888
+ },
+ "synthetic|rf|TreeSHAP path-dependent": {
+  "share": 0.9855378986976903,
+  "share_min": 0.9139791187040457,
+  "share_max": 1.0219731388488578,
+  "fc": 0.0,
+  "recall": 0.6701388888888888
+ },
+ "synthetic|rf|rho": NaN,
+ "synthetic|rf|tied": [
+  10,
+  12
+ ],
+ "synthetic|rf|tau:packetdo|cond_knn": 0.011111111111111086,
+ "synthetic|rf|tau:packetdo|mean_fix": -0.21375661375661378,
+ "synthetic|rf|tau:packetdo|zero_fix": -0.24259259259259258,
+ "synthetic|rf|tau:packetdo|zero_mask": -0.24259259259259258,
+ "real|cnn|DeepSHAP": {
+  "share": 0.8779163920336048,
+  "share_min": 0.45096578109925467,
+  "share_max": 1.0226771804802113,
+  "fc": 0.06405895691609977,
+  "recall": 0.6009353741496598
+ },
+ "real|cnn|Grad x Input": {
+  "share": 0.8352371387971778,
+  "share_min": 0.5686962505534433,
+  "share_max": 1.00499145303237,
+  "fc": 0.15941043083900228,
+  "recall": 0.7487244897959184
+ },
+ "real|cnn|IG, data baseline": {
+  "share": 0.8629569310146746,
+  "share_min": 0.45096578109925467,
+  "share_max": 1.0226771804802113,
+  "fc": 0.05909863945578231,
+  "recall": 0.5876417233560091
+ },
+ "real|cnn|IntegratedGradients": {
+  "share": 0.8584840540055768,
+  "share_min": 0.6756182708345542,
+  "share_max": 1.00499145303237,
+  "fc": 0.18611111111111114,
+  "recall": 0.7219387755102041
+ },
+ "real|cnn|KernelSHAP": {
+  "share": 0.9415782985333461,
+  "share_min": 0.7728354425645128,
+  "share_max": 1.0294045006115884,
+  "fc": 0.07525510204081633,
+  "recall": 0.6417800453514738
+ },
+ "real|cnn|LIME": {
+  "share": 0.7653629644847434,
+  "share_min": 0.2770629516068879,
+  "share_max": 1.0002052015831424,
+  "fc": 0.12478354978354977,
+  "recall": 0.6669501133786848
+ },
+ "real|cnn|Saliency": {
+  "share": 0.7430339581725045,
+  "share_min": 0.3324305656645571,
+  "share_max": 0.9838162537236896,
+  "fc": 0.21200525664811373,
+  "recall": 0.6792800453514739
+ },
+ "real|cnn|SmoothGrad": {
+  "share": 0.7423765829315622,
+  "share_min": 0.3368193690680098,
+  "share_max": 0.9872357719998869,
+  "fc": 0.23870593692022263,
+  "recall": 0.6803004535147393
+ },
+ "real|cnn|rho": -0.33176733737354863,
+ "real|cnn|tied": [
+  2,
+  14
+ ],
+ "real|cnn|tau:packetdo|cond_group": 0.4639722906074587,
+ "real|cnn|tau:packetdo|mean_fix": 0.6765383707693345,
+ "real|cnn|tau:packetdo|zero_fix": 0.34540073496285906,
+ "real|cnn|tau:packetdo|zero_mask": 0.3674162231626387,
+ "real|rf|Impurity (global)": {
+  "share": 0.9134323218668905,
+  "share_min": 0.5419439345445124,
+  "share_max": 1.019431837913176,
+  "fc": 0.0,
+  "recall": 0.6174242424242424
+ },
+ "real|rf|KernelSHAP": {
+  "share": 0.875192256458921,
+  "share_min": 0.43595119313893904,
+  "share_max": 1.0222612637708453,
+  "fc": 0.0,
+  "recall": 0.570021645021645
+ },
+ "real|rf|LIME": {
+  "share": 0.667006574110511,
+  "share_min": 0.2955547463049687,
+  "share_max": 0.9695503902272627,
+  "fc": 0.0,
+  "recall": 0.4742965367965367
+ },
+ "real|rf|TreeSHAP interventional": {
+  "share": 0.9322095023568652,
+  "share_min": 0.6298287487485796,
+  "share_max": 1.0295812081378122,
+  "fc": 0.0,
+  "recall": 0.5974025974025974
+ },
+ "real|rf|TreeSHAP path-dependent": {
+  "share": 0.9345270507149898,
+  "share_min": 0.7234461351891028,
+  "share_max": 1.0295812081378122,
+  "fc": 0.0,
+  "recall": 0.5962121212121211
+ },
+ "real|rf|rho": NaN,
+ "real|rf|tied": [
+  2,
+  14
+ ],
+ "real|rf|tau:packetdo|cond_group": 0.47369614512471653,
+ "real|rf|tau:packetdo|mean_fix": 0.63015873015873,
+ "real|rf|tau:packetdo|zero_fix": 0.6428571428571427,
+ "real|rf|tau:packetdo|zero_mask": 0.6428571428571427
+}

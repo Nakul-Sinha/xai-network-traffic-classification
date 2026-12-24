@@ -1,0 +1,42 @@
+{
+ "iscx_nonvpn_apps|0": {
+  "majority": 0.09727814462876469,
+  "ts_share": 0.48594202898550726,
+  "n_test": 6209,
+  "ts_only": 0.5711064583668868,
+  "all_header": 0.9009502335319697,
+  "header_without_ts": 0.8291190207762925
+ },
+ "iscx_nonvpn_apps|1": {
+  "majority": 0.09731381695351456,
+  "ts_share": 0.48594202898550726,
+  "n_test": 6217,
+  "ts_only": 0.5780923274891426,
+  "all_header": 0.9104069486890783,
+  "header_without_ts": 0.8682644362232588
+ },
+ "iscx_nonvpn_apps|2": {
+  "majority": 0.09708581548864917,
+  "ts_share": 0.48594202898550726,
+  "n_test": 6211,
+  "ts_only": 0.5696345194010626,
+  "all_header": 0.9169215907261311,
+  "header_without_ts": 0.8364192561584286
+ },
+ "iscx_nonvpn_apps|3": {
+  "majority": 0.09728252130567615,
+  "ts_share": 0.48594202898550726,
+  "n_test": 6219,
+  "ts_only": 0.5862678887280913,
+  "all_header": 0.9117221418234442,
+  "header_without_ts": 0.834539315002412
+ },
+ "iscx_nonvpn_apps|4": {
+  "majority": 0.09703417150225661,
+  "ts_share": 0.48594202898550726,
+  "n_test": 6204,
+  "ts_only": 0.5881689232753062,
+  "all_header": 0.9279497098646035,
+  "header_without_ts": 0.8402643455834945
+ }
+}

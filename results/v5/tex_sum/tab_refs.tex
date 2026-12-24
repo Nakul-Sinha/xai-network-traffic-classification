@@ -1,0 +1,10 @@
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+Reference & used & chance & Saliency & SmoothGrad & IG, zero & IG, data & DeepSHAP & KernelSHAP \\
+ & fields & of $\FC$ & \multicolumn{6}{c}{$\FC$ / AUROC} \\
+\midrule
+Accuracy drop $>0.05$ & 5.0 & 0.56 & 0.33 / 0.93 & 0.37 / 0.93 & 0.40 / 0.87 & 0.22 / 0.95 & 0.25 / 0.93 & 0.29 / 0.93 \\
+Output, single null floor & 7.0 & 0.38 & 0.16 / 0.87 & 0.21 / 0.88 & 0.17 / 0.93 & 0.12 / 0.94 & 0.11 / 0.94 & 0.10 / 0.94 \\
+Output, matched control & 8.0 & 0.30 & 0.06 / 0.96 & 0.10 / 0.95 & 0.09 / 0.96 & 0.04 / 0.98 & 0.04 / 0.97 & 0.03 / 0.99 \\
+\bottomrule
+\end{tabular}

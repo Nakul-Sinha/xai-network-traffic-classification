@@ -1,0 +1,17 @@
+{
+ "id": "nakuls1nha/packetdo-v5-real-b",
+ "title": "packetdo-v5-real-b",
+ "code_file": "run.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "nakuls1nha/packetdo-v2-code",
+  "randasrour/ustctfc2016",
+  "nakuls1nha/packetdo-v4-results"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

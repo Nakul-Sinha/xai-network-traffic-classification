@@ -1,0 +1,268 @@
+{
+ "Saliency|IG, data baseline|auroc@0.2": {
+  "tasks": {
+   "iscx2": -0.07326058201058205,
+   "iscx_vpn_apps": -0.09484848484848496,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": 0.0,
+   "ustc_malware": 0.0,
+   "ustc_all": -0.09999999999999998,
+   "vnat_apps": 0.013809523809523827
+  },
+  "sources": {
+   "ISCX VPN": -0.0840545334295335,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.033333333333333326,
+   "VNAT": 0.013809523809523827
+  },
+  "mean_sources": -0.02589458573833575,
+  "p_sources": 0.5
+ },
+ "Saliency|IG, data baseline|fc@0.2": {
+  "tasks": {
+   "iscx2": 0.01915584415584415,
+   "iscx_vpn_apps": 0.08762626262626264,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": -0.13333333333333333,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.02,
+   "vnat_apps": 0.06666666666666667
+  },
+  "sources": {
+   "ISCX VPN": 0.05339105339105339,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.03777777777777778,
+   "VNAT": 0.06666666666666667
+  },
+  "mean_sources": 0.02056998556998557,
+  "p_sources": 0.5
+ },
+ "Saliency|DeepSHAP|auroc@0.2": {
+  "tasks": {
+   "iscx2": -0.021395502645502606,
+   "iscx_vpn_apps": -0.09484848484848496,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": 0.0,
+   "ustc_malware": 0.0,
+   "ustc_all": -0.09999999999999998,
+   "vnat_apps": 0.027619047619047543
+  },
+  "sources": {
+   "ISCX VPN": -0.05812199374699378,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.033333333333333326,
+   "VNAT": 0.027619047619047543
+  },
+  "mean_sources": -0.01595906986531989,
+  "p_sources": 0.5
+ },
+ "Saliency|DeepSHAP|fc@0.2": {
+  "tasks": {
+   "iscx2": -0.027272727272727254,
+   "iscx_vpn_apps": 0.08762626262626264,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": -0.06666666666666668,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.02,
+   "vnat_apps": 0.06666666666666667
+  },
+  "sources": {
+   "ISCX VPN": 0.03017676767676769,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.015555555555555559,
+   "VNAT": 0.06666666666666667
+  },
+  "mean_sources": 0.0203219696969697,
+  "p_sources": 0.5
+ },
+ "Saliency|KernelSHAP|auroc@0.2": {
+  "tasks": {
+   "iscx2": -0.06754629629629616,
+   "iscx_vpn_apps": -0.09484848484848496,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": 0.0,
+   "ustc_malware": 0.0,
+   "ustc_all": -0.08000000000000007,
+   "vnat_apps": -0.006666666666666599
+  },
+  "sources": {
+   "ISCX VPN": -0.08119739057239056,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.02666666666666669,
+   "VNAT": -0.006666666666666599
+  },
+  "mean_sources": -0.02863268097643096,
+  "p_sources": 0.25
+ },
+ "Saliency|KernelSHAP|fc@0.2": {
+  "tasks": {
+   "iscx2": 0.04534632034632034,
+   "iscx_vpn_apps": 0.08762626262626264,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": -0.06666666666666668,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.02,
+   "vnat_apps": 0.06666666666666667
+  },
+  "sources": {
+   "ISCX VPN": 0.06648629148629148,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.015555555555555559,
+   "VNAT": 0.06666666666666667
+  },
+  "mean_sources": 0.029399350649350647,
+  "p_sources": 0.5
+ },
+ "SmoothGrad|IG, data baseline|auroc@0.2": {
+  "tasks": {
+   "iscx2": -0.07843915343915353,
+   "iscx_vpn_apps": -0.127070707070707,
+   "iscx_nonvpn_apps": -0.019999999999999907,
+   "ustc2": -0.01904761904761898,
+   "ustc_malware": 0.0,
+   "ustc_all": -0.09999999999999998,
+   "vnat_apps": 0.013809523809523827
+  },
+  "sources": {
+   "ISCX VPN": -0.10275493025493027,
+   "ISCX non-VPN": -0.019999999999999907,
+   "USTC": -0.03968253968253965,
+   "VNAT": 0.013809523809523827
+  },
+  "mean_sources": -0.0371569865319865,
+  "p_sources": 0.25
+ },
+ "SmoothGrad|IG, data baseline|fc@0.2": {
+  "tasks": {
+   "iscx2": 0.03225108225108225,
+   "iscx_vpn_apps": 0.12262626262626264,
+   "iscx_nonvpn_apps": 0.02,
+   "ustc2": 0.16666666666666663,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.02,
+   "vnat_apps": 0.09047619047619046
+  },
+  "sources": {
+   "ISCX VPN": 0.07743867243867245,
+   "ISCX non-VPN": 0.02,
+   "USTC": 0.06222222222222221,
+   "VNAT": 0.09047619047619046
+  },
+  "mean_sources": 0.06253427128427128,
+  "p_sources": 0.125
+ },
+ "Saliency|IntegratedGradients|auroc@0.2": {
+  "tasks": {
+   "iscx2": 0.02701058201058215,
+   "iscx_vpn_apps": -0.08003367003367012,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": 0.00952380952380949,
+   "ustc_malware": 0.0,
+   "ustc_all": -0.09999999999999998,
+   "vnat_apps": 0.02904761904761921
+  },
+  "sources": {
+   "ISCX VPN": -0.026511544011543986,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.030158730158730163,
+   "VNAT": 0.02904761904761921
+  },
+  "mean_sources": -0.006905663780663734,
+  "p_sources": 0.75
+ },
+ "Saliency|IntegratedGradients|fc@0.2": {
+  "tasks": {
+   "iscx2": -0.055844155844155835,
+   "iscx_vpn_apps": 0.08762626262626264,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": -0.3766666666666667,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.02,
+   "vnat_apps": -0.01904761904761905
+  },
+  "sources": {
+   "ISCX VPN": 0.0158910533910534,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.11888888888888889,
+   "VNAT": -0.01904761904761905
+  },
+  "mean_sources": -0.030511363636363635,
+  "p_sources": 0.5
+ },
+ "IntegratedGradients|IG, data baseline|auroc@0.2": {
+  "tasks": {
+   "iscx2": -0.1002711640211642,
+   "iscx_vpn_apps": -0.014814814814814836,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": -0.00952380952380949,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.0,
+   "vnat_apps": -0.015238095238095384
+  },
+  "sources": {
+   "ISCX VPN": -0.05754298941798952,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.0031746031746031633,
+   "VNAT": -0.015238095238095384
+  },
+  "mean_sources": -0.018988921957672017,
+  "p_sources": 0.25
+ },
+ "IntegratedGradients|IG, data baseline|fc@0.2": {
+  "tasks": {
+   "iscx2": 0.07499999999999998,
+   "iscx_vpn_apps": 0.0,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": 0.24333333333333335,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.0,
+   "vnat_apps": 0.08571428571428572
+  },
+  "sources": {
+   "ISCX VPN": 0.03749999999999999,
+   "ISCX non-VPN": 0.0,
+   "USTC": 0.08111111111111112,
+   "VNAT": 0.08571428571428572
+  },
+  "mean_sources": 0.05108134920634921,
+  "p_sources": 0.25
+ },
+ "LIME|KernelSHAP|auroc@0.2": {
+  "tasks": {
+   "iscx2": 0.02564814814814831,
+   "iscx_vpn_apps": 0.0,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": -0.12857142857142845,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.019999999999999907,
+   "vnat_apps": -0.006666666666666599
+  },
+  "sources": {
+   "ISCX VPN": 0.012824074074074154,
+   "ISCX non-VPN": 0.0,
+   "USTC": -0.03619047619047618,
+   "VNAT": -0.006666666666666599
+  },
+  "mean_sources": -0.007508267195767157,
+  "p_sources": 0.75
+ },
+ "LIME|KernelSHAP|fc@0.2": {
+  "tasks": {
+   "iscx2": -0.11428571428571428,
+   "iscx_vpn_apps": 0.0,
+   "iscx_nonvpn_apps": 0.0,
+   "ustc2": 0.3466666666666666,
+   "ustc_malware": 0.0,
+   "ustc_all": 0.0,
+   "vnat_apps": 0.0
+  },
+  "sources": {
+   "ISCX VPN": -0.05714285714285714,
+   "ISCX non-VPN": 0.0,
+   "USTC": 0.11555555555555554,
+   "VNAT": 0.0
+  },
+  "mean_sources": 0.014603174603174599,
+  "p_sources": 1.0
+ }
+}

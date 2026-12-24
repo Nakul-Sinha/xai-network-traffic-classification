@@ -1,0 +1,498 @@
+[
+ {
+  "data": "binary",
+  "p": 0.5,
+  "model": "cnn",
+  "acc": 0.82825,
+  "best_step": 200.0,
+  "used": [
+   "ip.ttl,ip.id,ip.src,tcp.sport,tcp.window,payload",
+   "ip.ttl,ip.id,ip.src,tcp.sport,tcp.window,payload",
+   "ip.ttl,ip.id,tcp.window,tcp.seq,payload",
+   "ip.ttl,ip.id,tcp.window,payload",
+   "ip.ttl,ip.id,tcp.sport,tcp.window,tcp.seq,payload"
+  ],
+  "fc": {
+   "Saliency": 0.0,
+   "SmoothGrad": 0.0,
+   "IntegratedGradients": 0.0,
+   "Grad x Input": 0.0,
+   "DeepSHAP": 0.0,
+   "IG, data baseline": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0,
+   "Occlusion (global, v1)": 0.0
+  },
+  "recall": {
+   "Saliency": 0.19,
+   "SmoothGrad": 0.19,
+   "IntegratedGradients": 0.28,
+   "Grad x Input": 0.2733333333333333,
+   "DeepSHAP": 0.38,
+   "IG, data baseline": 0.38,
+   "KernelSHAP": 0.38,
+   "LIME": 0.38,
+   "Occlusion (global, v1)": 0.38
+  }
+ },
+ {
+  "data": "binary",
+  "p": 0.5,
+  "model": "rf",
+  "acc": 0.8342500000000002,
+  "best_step": NaN,
+  "used": [
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 0.888888888888889,
+   "TreeSHAP path-dependent": 0.3333333333333333,
+   "TreeSHAP interventional": 0.3333333333333333,
+   "KernelSHAP": 0.3333333333333333,
+   "LIME": 0.3333333333333333
+  }
+ },
+ {
+  "data": "binary",
+  "p": 0.7,
+  "model": "cnn",
+  "acc": 0.8895,
+  "best_step": 184.0,
+  "used": [
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,ip.id,tcp.window,payload",
+   "ip.ttl,ip.id,tcp.window,payload",
+   "ip.ttl,ip.id,tcp.window,payload",
+   "ip.ttl,ip.id,tcp.window,payload"
+  ],
+  "fc": {
+   "Saliency": 0.0,
+   "SmoothGrad": 0.0,
+   "IntegratedGradients": 0.0,
+   "Grad x Input": 0.0,
+   "DeepSHAP": 0.0,
+   "IG, data baseline": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0,
+   "Occlusion (global, v1)": 0.0
+  },
+  "recall": {
+   "Saliency": 0.26666666666666666,
+   "SmoothGrad": 0.26666666666666666,
+   "IntegratedGradients": 0.36666666666666664,
+   "Grad x Input": 0.41666666666666663,
+   "DeepSHAP": 0.5333333333333333,
+   "IG, data baseline": 0.5333333333333333,
+   "KernelSHAP": 0.5333333333333333,
+   "LIME": 0.5333333333333333,
+   "Occlusion (global, v1)": 0.31666666666666665
+  }
+ },
+ {
+  "data": "binary",
+  "p": 0.7,
+  "model": "rf",
+  "acc": 0.9137500000000001,
+  "best_step": NaN,
+  "used": [
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 0.3333333333333333,
+   "TreeSHAP path-dependent": 0.3333333333333333,
+   "TreeSHAP interventional": 0.3333333333333333,
+   "KernelSHAP": 0.3333333333333333,
+   "LIME": 0.3333333333333333
+  }
+ },
+ {
+  "data": "binary",
+  "p": 0.9,
+  "model": "cnn",
+  "acc": 0.9525,
+  "best_step": 184.0,
+  "used": [
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload"
+  ],
+  "fc": {
+   "Saliency": 0.0,
+   "SmoothGrad": 0.0,
+   "IntegratedGradients": 0.0,
+   "Grad x Input": 0.0,
+   "DeepSHAP": 0.0,
+   "IG, data baseline": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0,
+   "Occlusion (global, v1)": 0.0
+  },
+  "recall": {
+   "Saliency": 0.3333333333333333,
+   "SmoothGrad": 0.3333333333333333,
+   "IntegratedGradients": 0.6666666666666666,
+   "Grad x Input": 0.6,
+   "DeepSHAP": 0.6666666666666666,
+   "IG, data baseline": 0.6666666666666666,
+   "KernelSHAP": 0.6666666666666666,
+   "LIME": 0.6666666666666666,
+   "Occlusion (global, v1)": 0.3333333333333333
+  }
+ },
+ {
+  "data": "binary",
+  "p": 0.9,
+  "model": "rf",
+  "acc": 0.9695,
+  "best_step": NaN,
+  "used": [
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 0.7999999999999999,
+   "TreeSHAP path-dependent": 1.0,
+   "TreeSHAP interventional": 1.0,
+   "KernelSHAP": 1.0,
+   "LIME": 1.0
+  }
+ },
+ {
+  "data": "binary",
+  "p": 1.0,
+  "model": "cnn",
+  "acc": 1.0,
+  "best_step": 322.0,
+  "used": [
+   "tcp.window",
+   "tcp.window",
+   "tcp.window",
+   "tcp.window",
+   "tcp.window"
+  ],
+  "fc": {
+   "Saliency": 0.6333333333333332,
+   "SmoothGrad": 0.6333333333333332,
+   "IntegratedGradients": 0.5,
+   "Grad x Input": 0.5,
+   "DeepSHAP": 0.0,
+   "IG, data baseline": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0,
+   "Occlusion (global, v1)": 0.0
+  },
+  "recall": {
+   "Saliency": 1.0,
+   "SmoothGrad": 1.0,
+   "IntegratedGradients": 1.0,
+   "Grad x Input": 1.0,
+   "DeepSHAP": 1.0,
+   "IG, data baseline": 1.0,
+   "KernelSHAP": 1.0,
+   "LIME": 1.0,
+   "Occlusion (global, v1)": 1.0
+  }
+ },
+ {
+  "data": "binary",
+  "p": 1.0,
+  "model": "rf",
+  "acc": 1.0,
+  "best_step": NaN,
+  "used": [
+   "ip.ttl,tcp.window",
+   "ip.ttl,tcp.window",
+   "ip.ttl,tcp.window",
+   "ip.ttl,tcp.window",
+   "ip.ttl,tcp.window"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 1.0,
+   "TreeSHAP path-dependent": 1.0,
+   "TreeSHAP interventional": 1.0,
+   "KernelSHAP": 1.0,
+   "LIME": 1.0
+  }
+ },
+ {
+  "data": "winonly",
+  "p": 0.7,
+  "model": "cnn",
+  "acc": 0.8570833333333333,
+  "best_step": 166.66666666666666,
+  "used": [
+   "tcp.window,payload",
+   "tcp.window,payload",
+   "tcp.window,payload"
+  ],
+  "fc": {
+   "Saliency": 0.7092592592592593,
+   "SmoothGrad": 0.7380952380952381,
+   "IntegratedGradients": 0.611111111111111,
+   "Grad x Input": 0.5833333333333334,
+   "DeepSHAP": 0.0,
+   "IG, data baseline": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0,
+   "Occlusion (global, v1)": 0.0
+  },
+  "recall": {
+   "Saliency": 0.8333333333333334,
+   "SmoothGrad": 0.6666666666666666,
+   "IntegratedGradients": 0.5,
+   "Grad x Input": 0.5,
+   "DeepSHAP": 0.5,
+   "IG, data baseline": 0.5,
+   "KernelSHAP": 0.5,
+   "LIME": 0.5,
+   "Occlusion (global, v1)": 0.5
+  }
+ },
+ {
+  "data": "winonly",
+  "p": 0.7,
+  "model": "rf",
+  "acc": 0.8645833333333334,
+  "best_step": NaN,
+  "used": [
+   "ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,payload",
+   "ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,payload",
+   "ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,payload"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 0.2857142857142857,
+   "TreeSHAP path-dependent": 0.2857142857142857,
+   "TreeSHAP interventional": 0.2857142857142857,
+   "KernelSHAP": 0.2857142857142857,
+   "LIME": 0.2857142857142857
+  }
+ },
+ {
+  "data": "winonly",
+  "p": 1.0,
+  "model": "cnn",
+  "acc": 1.0,
+  "best_step": 450.0,
+  "used": [
+   "tcp.window",
+   "tcp.window",
+   "tcp.window"
+  ],
+  "fc": {
+   "Saliency": 0.5,
+   "SmoothGrad": 0.5,
+   "IntegratedGradients": 0.0,
+   "Grad x Input": 0.0,
+   "DeepSHAP": 0.0,
+   "IG, data baseline": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0,
+   "Occlusion (global, v1)": 0.0
+  },
+  "recall": {
+   "Saliency": 1.0,
+   "SmoothGrad": 1.0,
+   "IntegratedGradients": 1.0,
+   "Grad x Input": 1.0,
+   "DeepSHAP": 1.0,
+   "IG, data baseline": 1.0,
+   "KernelSHAP": 1.0,
+   "LIME": 1.0,
+   "Occlusion (global, v1)": 1.0
+  }
+ },
+ {
+  "data": "winonly",
+  "p": 1.0,
+  "model": "rf",
+  "acc": 1.0,
+  "best_step": NaN,
+  "used": [
+   "tcp.window",
+   "tcp.window",
+   "tcp.window"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 1.0,
+   "TreeSHAP path-dependent": 1.0,
+   "TreeSHAP interventional": 1.0,
+   "KernelSHAP": 1.0,
+   "LIME": 1.0
+  }
+ },
+ {
+  "data": "xor",
+  "p": 0.9,
+  "model": "cnn",
+  "acc": 0.69125,
+  "best_step": 133.33333333333334,
+  "used": [
+   "ip.id,tcp.sport,tcp.seq,payload",
+   "ip.id,payload",
+   "ip.id,tcp.seq,payload"
+  ],
+  "fc": {
+   "Saliency": 0.5793650793650793,
+   "SmoothGrad": 0.5793650793650793,
+   "IntegratedGradients": 0.5555555555555555,
+   "Grad x Input": 0.5952380952380952,
+   "DeepSHAP": 0.5333333333333333,
+   "IG, data baseline": 0.5892857142857143,
+   "KernelSHAP": 0.6011904761904762,
+   "LIME": 0.6666666666666666,
+   "Occlusion (global, v1)": 0.5714285714285715
+  },
+  "recall": {
+   "Saliency": 1.0,
+   "SmoothGrad": 1.0,
+   "IntegratedGradients": 1.0,
+   "Grad x Input": 1.0,
+   "DeepSHAP": 1.0,
+   "IG, data baseline": 1.0,
+   "KernelSHAP": 1.0,
+   "LIME": 1.0,
+   "Occlusion (global, v1)": 0.6388888888888888
+  }
+ },
+ {
+  "data": "xor",
+  "p": 0.9,
+  "model": "rf",
+  "acc": 0.805,
+  "best_step": NaN,
+  "used": [
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload",
+   "ip.ttl,ip.id,ip.src,ip.dst,tcp.sport,tcp.window,tcp.seq,tcp.flags,payload"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 0.48148148148148145,
+   "TreeSHAP path-dependent": 0.3333333333333333,
+   "TreeSHAP interventional": 0.3333333333333333,
+   "KernelSHAP": 0.3333333333333333,
+   "LIME": 0.1111111111111111
+  }
+ },
+ {
+  "data": "4class",
+  "p": 0.9,
+  "model": "cnn",
+  "acc": 0.9250000000000002,
+  "best_step": 330.0,
+  "used": [
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload"
+  ],
+  "fc": {
+   "Saliency": 0.0,
+   "SmoothGrad": 0.0,
+   "IntegratedGradients": 0.0,
+   "Grad x Input": 0.0,
+   "DeepSHAP": 0.0,
+   "IG, data baseline": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0,
+   "Occlusion (global, v1)": 0.0
+  },
+  "recall": {
+   "Saliency": 0.6666666666666666,
+   "SmoothGrad": 0.6666666666666666,
+   "IntegratedGradients": 0.6666666666666666,
+   "Grad x Input": 0.6666666666666666,
+   "DeepSHAP": 0.6666666666666666,
+   "IG, data baseline": 0.6666666666666666,
+   "KernelSHAP": 0.6666666666666666,
+   "LIME": 0.6666666666666666,
+   "Occlusion (global, v1)": 0.6666666666666666
+  }
+ },
+ {
+  "data": "4class",
+  "p": 0.9,
+  "model": "rf",
+  "acc": 0.9525,
+  "best_step": NaN,
+  "used": [
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload",
+   "ip.ttl,tcp.window,payload"
+  ],
+  "fc": {
+   "Impurity (global)": 0.0,
+   "TreeSHAP path-dependent": 0.0,
+   "TreeSHAP interventional": 0.0,
+   "KernelSHAP": 0.0,
+   "LIME": 0.0
+  },
+  "recall": {
+   "Impurity (global)": 1.0,
+   "TreeSHAP path-dependent": 1.0,
+   "TreeSHAP interventional": 1.0,
+   "KernelSHAP": 1.0,
+   "LIME": 1.0
+  }
+ }
+]

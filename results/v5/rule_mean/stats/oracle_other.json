@@ -1,0 +1,121 @@
+{
+ "synth|4class|0.9": {
+  "recall": 0.6666666666666666,
+  "fc": 0.0,
+  "n_used": 3.0,
+  "n_cand": 9.0,
+  "runs": 3
+ },
+ "synth|binary|0.5": {
+  "recall": 0.5700000000000001,
+  "fc": 0.0,
+  "n_used": 5.4,
+  "n_cand": 9.0,
+  "runs": 5
+ },
+ "synth|binary|0.7": {
+  "recall": 0.8,
+  "fc": 0.0,
+  "n_used": 3.8,
+  "n_cand": 9.0,
+  "runs": 5
+ },
+ "synth|binary|0.9": {
+  "recall": 0.6666666666666666,
+  "fc": 0.0,
+  "n_used": 3.0,
+  "n_cand": 9.0,
+  "runs": 5
+ },
+ "synth|binary|1.0": {
+  "recall": 1.0,
+  "fc": 0.0,
+  "n_used": 1.0,
+  "n_cand": 9.0,
+  "runs": 5
+ },
+ "synth|winonly|0.7": {
+  "recall": 1.0,
+  "fc": 0.0,
+  "n_used": 2.0,
+  "n_cand": 9.0,
+  "runs": 3
+ },
+ "synth|winonly|1.0": {
+  "recall": 1.0,
+  "fc": 0.0,
+  "n_used": 1.0,
+  "n_cand": 9.0,
+  "runs": 3
+ },
+ "synth|xor|0.9": {
+  "recall": 0.3611111111111111,
+  "fc": 0.0,
+  "n_used": 3.0,
+  "n_cand": 9.0,
+  "runs": 3
+ },
+ "etbert|iscx2|header_masked": {
+  "recall": 0.4444444444444444,
+  "fc": 0.0,
+  "n_used": 3.6666666666666665,
+  "n_cand": 12.0,
+  "runs": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked": {
+  "recall": 0.5,
+  "fc": 0.0,
+  "n_used": 3.6666666666666665,
+  "n_cand": 12.0,
+  "runs": 3
+ },
+ "etbert|iscx_vpn_apps|native": {
+  "recall": 1.0,
+  "fc": 0.0,
+  "n_used": 1.0,
+  "n_cand": 6.0,
+  "runs": 3
+ },
+ "etbert|ustc2|header_masked": {
+  "recall": 0.7777777777777777,
+  "fc": 0.0,
+  "n_used": 2.6666666666666665,
+  "n_cand": 10.0,
+  "runs": 3
+ },
+ "etbert|ustc_malware|header_masked": {
+  "recall": 0.65,
+  "fc": 0.0,
+  "n_used": 4.666666666666667,
+  "n_cand": 10.0,
+  "runs": 3
+ },
+ "yatc|iscx2": {
+  "recall": 0.611111111111111,
+  "fc": 0.0,
+  "n_used": 2.0,
+  "n_cand": 12.0,
+  "runs": 3
+ },
+ "yatc|iscx_vpn_apps": {
+  "recall": 0.27777777777777773,
+  "fc": 0.0,
+  "n_used": 3.6666666666666665,
+  "n_cand": 12.0,
+  "runs": 3
+ },
+ "yatc|ustc2": {
+  "recall": 0.39999999999999997,
+  "fc": 0.0,
+  "n_used": 3.0,
+  "n_cand": 10.0,
+  "runs": 3
+ },
+ "yatc|ustc_malware": {
+  "recall": 0.6666666666666666,
+  "fc": 0.0,
+  "n_used": 5.0,
+  "n_cand": 10.0,
+  "runs": 3
+ }
+}

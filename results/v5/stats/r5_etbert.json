@@ -1,0 +1,2722 @@
+{
+ "etbert|iscx2|header_masked|mean|Attention|fc": {
+  "mean": 0.5984126984126984,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|auroc": {
+  "mean": 0.795138888888889,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|n_named": {
+  "mean": 9.666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|auroc_nopay": {
+  "mean": 0.7678571428571429,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|pairs_eq": {
+  "mean": 0.7000000000000001,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|fc": {
+  "mean": 0.5793650793650794,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|auroc": {
+  "mean": 0.8738425925925926,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|n_named": {
+  "mean": 9.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|auroc_nopay": {
+  "mean": 0.8571428571428571,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|pairs_eq": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|fc": {
+  "mean": 0.2333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|auroc": {
+  "mean": 0.9876543209876543,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|n_named": {
+  "mean": 5.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9861111111111112,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|mean|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|fc": {
+  "mean": 0.6333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|recall": {
+  "mean": 0.3611111111111111,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|auroc": {
+  "mean": 0.6226851851851852,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|n_named": {
+  "mean": 4.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|auroc_nopay": {
+  "mean": 0.6964285714285715,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|pairs_eq": {
+  "mean": 0.7000000000000001,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|fc": {
+  "mean": 0.5222222222222223,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|recall": {
+  "mean": 0.611111111111111,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|auroc": {
+  "mean": 0.742283950617284,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|auroc_nopay": {
+  "mean": 0.8174603174603176,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|pairs_eq": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|fc": {
+  "mean": 0.3,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|auroc": {
+  "mean": 0.9668209876543209,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|fc": {
+  "mean": 0.4305555555555555,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|auroc": {
+  "mean": 0.7743055555555555,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|n_named": {
+  "mean": 7.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|auroc_nopay": {
+  "mean": 0.7718253968253967,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|pairs_eq": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|fc": {
+  "mean": 0.6574074074074074,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|auroc": {
+  "mean": 0.8530092592592592,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|n_named": {
+  "mean": 8.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|auroc_nopay": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|pairs_eq": {
+  "mean": 0.8166666666666668,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|fc": {
+  "mean": 0.27777777777777773,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|auroc": {
+  "mean": 0.9876543209876543,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|n_named": {
+  "mean": 5.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9861111111111112,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|max|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|fc": {
+  "mean": 0.4444444444444444,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|recall": {
+  "mean": 0.75,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|auroc": {
+  "mean": 0.7137345679012346,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|n_named": {
+  "mean": 7.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|auroc_nopay": {
+  "mean": 0.7619047619047619,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|pairs_eq": {
+  "mean": 0.7000000000000001,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|fc": {
+  "mean": 0.611111111111111,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|auroc": {
+  "mean": 0.7800925925925926,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|n_named": {
+  "mean": 7.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|auroc_nopay": {
+  "mean": 0.8492063492063492,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|pairs_eq": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|fc": {
+  "mean": 0.16666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|l2|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|fc": {
+  "mean": 0.6333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|recall": {
+  "mean": 0.3611111111111111,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|auroc": {
+  "mean": 0.6226851851851852,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|n_named": {
+  "mean": 4.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|auroc_nopay": {
+  "mean": 0.6964285714285715,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|pairs_eq": {
+  "mean": 0.7000000000000001,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|fc": {
+  "mean": 0.5222222222222223,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|recall": {
+  "mean": 0.611111111111111,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|auroc": {
+  "mean": 0.742283950617284,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|auroc_nopay": {
+  "mean": 0.8174603174603176,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|pairs_eq": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|fc": {
+  "mean": 0.3,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|auroc": {
+  "mean": 0.9668209876543209,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|signed_sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx2|header_masked|-|-|length_auroc": {
+  "mean": 0.48919753086419754,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|fc": {
+  "mean": 0.41111111111111115,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|recall": {
+  "mean": 0.9166666666666666,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|auroc": {
+  "mean": 0.9583333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|n_named": {
+  "mean": 5.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|auroc_nopay": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|fc": {
+  "mean": 0.5750000000000001,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|auroc": {
+  "mean": 0.9895833333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|n_named": {
+  "mean": 8.666666666666666,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|auroc_nopay": {
+  "mean": 0.9880952380952381,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|pairs_eq": {
+  "mean": 0.9666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|fc": {
+  "mean": 0.31666666666666665,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|auroc": {
+  "mean": 0.96875,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|n_named": {
+  "mean": 5.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9642857142857144,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|mean|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|fc": {
+  "mean": 0.3,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|auroc": {
+  "mean": 0.8418209876543209,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|auroc_nopay": {
+  "mean": 0.8809523809523809,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|fc": {
+  "mean": 0.3611111111111111,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|recall": {
+  "mean": 0.75,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|auroc": {
+  "mean": 0.8190586419753085,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|auroc_nopay": {
+  "mean": 0.8928571428571429,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|pairs_eq": {
+  "mean": 0.9666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|fc": {
+  "mean": 0.27777777777777773,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|recall": {
+  "mean": 0.75,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|auroc": {
+  "mean": 0.8939043209876543,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|n_named": {
+  "mean": 3.6666666666666665,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9404761904761904,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|fc": {
+  "mean": 0.3,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|auroc": {
+  "mean": 0.9375,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|auroc_nopay": {
+  "mean": 0.9404761904761906,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|fc": {
+  "mean": 0.35185185185185186,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|recall": {
+  "mean": 0.9166666666666666,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|auroc": {
+  "mean": 0.96875,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|n_named": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|auroc_nopay": {
+  "mean": 0.9642857142857143,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|pairs_eq": {
+  "mean": 0.9666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|fc": {
+  "mean": 0.3,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|auroc": {
+  "mean": 0.9583333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|max|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|fc": {
+  "mean": 0.21666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|auroc": {
+  "mean": 0.8958333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|n_named": {
+  "mean": 4.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|auroc_nopay": {
+  "mean": 0.9047619047619048,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|fc": {
+  "mean": 0.35185185185185186,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|recall": {
+  "mean": 0.9166666666666666,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|auroc": {
+  "mean": 0.9270833333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|n_named": {
+  "mean": 5.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|auroc_nopay": {
+  "mean": 0.9404761904761904,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|pairs_eq": {
+  "mean": 0.9666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|auroc": {
+  "mean": 0.9479166666666666,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|n_named": {
+  "mean": 3.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|l2|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|fc": {
+  "mean": 0.3,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|recall": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|auroc": {
+  "mean": 0.8418209876543209,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|auroc_nopay": {
+  "mean": 0.8809523809523809,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Attention|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|fc": {
+  "mean": 0.3611111111111111,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|recall": {
+  "mean": 0.75,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|auroc": {
+  "mean": 0.8190586419753085,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|auroc_nopay": {
+  "mean": 0.8928571428571429,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|pairs_eq": {
+  "mean": 0.9666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|Saliency|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|fc": {
+  "mean": 0.27777777777777773,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|recall": {
+  "mean": 0.75,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|auroc": {
+  "mean": 0.8939043209876543,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|chance": {
+  "mean": 0.6944444444444443,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|n_named": {
+  "mean": 3.6666666666666665,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9404761904761904,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|pairs_eq": {
+  "mean": 0.9333333333333332,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|signed_sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 9.333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|header_masked|-|-|length_auroc": {
+  "mean": 0.48919753086419754,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|n_named": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Attention|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|fc": {
+  "mean": 0.7833333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|Saliency|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|fc": {
+  "mean": 0.4444444444444444,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|n_named": {
+  "mean": 2.3333333333333335,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|mean|IntegratedGradients|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|fc": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|n_named": {
+  "mean": 1.6666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Attention|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|fc": {
+  "mean": 0.7388888888888889,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|auroc": {
+  "mean": 0.8666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|n_named": {
+  "mean": 4.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|Saliency|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|fc": {
+  "mean": 0.5,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|n_named": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|n_named": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Attention|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|fc": {
+  "mean": 0.7111111111111111,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|n_named": {
+  "mean": 3.6666666666666665,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|Saliency|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|fc": {
+  "mean": 0.16666666666666666,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|n_named": {
+  "mean": 1.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|max|IntegratedGradients|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|n_named": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Attention|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|fc": {
+  "mean": 0.7222222222222222,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|n_named": {
+  "mean": 4.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|Saliency|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|n_named": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|l2|IntegratedGradients|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|fc": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|n_named": {
+  "mean": 1.6666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Attention|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|fc": {
+  "mean": 0.7388888888888889,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|auroc": {
+  "mean": 0.8666666666666667,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|n_named": {
+  "mean": 4.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|Saliency|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|fc": {
+  "mean": 0.5,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|chance": {
+  "mean": 0.8333333333333334,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|n_named": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|signed_sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|iscx_vpn_apps|native|-|-|length_auroc": {
+  "mean": 0.6,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|fc": {
+  "mean": 0.3111111111111111,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|auroc": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|n_named": {
+  "mean": 3.3333333333333335,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Attention|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|fc": {
+  "mean": 0.7592592592592592,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|auroc": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|n_named": {
+  "mean": 8.333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|Saliency|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|auroc": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|n_named": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|mean|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|fc": {
+  "mean": 0.35555555555555557,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Attention|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|fc": {
+  "mean": 0.6071428571428571,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|auroc": {
+  "mean": 0.9841269841269842,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|n_named": {
+  "mean": 7.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|auroc_nopay": {
+  "mean": 0.9761904761904763,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|Saliency|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|fc": {
+  "mean": 0.1111111111111111,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|n_named": {
+  "mean": 3.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|fc": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|auroc": {
+  "mean": 0.873015873015873,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|n_named": {
+  "mean": 3.3333333333333335,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Attention|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|fc": {
+  "mean": 0.7425925925925926,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|recall": {
+  "mean": 0.8888888888888888,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|auroc": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|n_named": {
+  "mean": 9.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|Saliency|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|auroc": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|n_named": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|max|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|fc": {
+  "mean": 0.3111111111111111,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|auroc": {
+  "mean": 0.9047619047619048,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|n_named": {
+  "mean": 3.3333333333333335,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Attention|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|fc": {
+  "mean": 0.7222222222222223,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|recall": {
+  "mean": 0.8888888888888888,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|auroc": {
+  "mean": 0.8888888888888888,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|n_named": {
+  "mean": 8.666666666666666,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|Saliency|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|fc": {
+  "mean": 0.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|recall": {
+  "mean": 0.7777777777777777,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|auroc": {
+  "mean": 0.9047619047619048,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|n_named": {
+  "mean": 2.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|l2|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|fc": {
+  "mean": 0.35555555555555557,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|top1": {
+  "mean": 0.3333333333333333,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Attention|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|fc": {
+  "mean": 0.6071428571428571,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|auroc": {
+  "mean": 0.9841269841269842,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|n_named": {
+  "mean": 7.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|auroc_nopay": {
+  "mean": 0.9761904761904763,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|Saliency|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|fc": {
+  "mean": 0.1111111111111111,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|recall": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|auroc": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|chance": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|n_named": {
+  "mean": 3.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|signed_sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.0,
+  "n": 3
+ },
+ "etbert|ustc2|header_masked|-|-|length_auroc": {
+  "mean": 0.5902777777777777,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|fc": {
+  "mean": 0.21666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|recall": {
+  "mean": 0.65,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|auroc": {
+  "mean": 0.7822222222222223,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|n_named": {
+  "mean": 4.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|auroc_nopay": {
+  "mean": 0.912962962962963,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|pairs_eq": {
+  "mean": 0.8968253968253969,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Attention|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|fc": {
+  "mean": 0.42857142857142855,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|recall": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|auroc": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|n_named": {
+  "mean": 7.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|auroc_nopay": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|Saliency|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|fc": {
+  "mean": 0.20000000000000004,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|recall": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|auroc": {
+  "mean": 0.8094444444444445,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|n_named": {
+  "mean": 5.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9481481481481482,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|pairs_eq": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|mean|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|fc": {
+  "mean": 0.2888888888888889,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|recall": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|auroc": {
+  "mean": 0.6916666666666668,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|auroc_nopay": {
+  "mean": 0.6962962962962963,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|pairs_eq": {
+  "mean": 0.8968253968253969,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Attention|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|fc": {
+  "mean": 0.4761904761904761,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|recall": {
+  "mean": 0.7999999999999999,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|auroc": {
+  "mean": 0.7727777777777778,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|n_named": {
+  "mean": 7.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|auroc_nopay": {
+  "mean": 0.7648148148148147,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|Saliency|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|fc": {
+  "mean": 0.13333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|recall": {
+  "mean": 0.7999999999999999,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|auroc": {
+  "mean": 0.8933333333333334,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|auroc_nopay": {
+  "mean": 0.8833333333333334,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|pairs_eq": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|fc": {
+  "mean": 0.2222222222222222,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|recall": {
+  "mean": 0.43333333333333335,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|auroc": {
+  "mean": 0.7022222222222222,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|n_named": {
+  "mean": 2.6666666666666665,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|auroc_nopay": {
+  "mean": 0.812962962962963,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|pairs_eq": {
+  "mean": 0.8968253968253969,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Attention|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|fc": {
+  "mean": 0.42857142857142855,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|recall": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|auroc": {
+  "mean": 0.7827777777777779,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|n_named": {
+  "mean": 7.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|auroc_nopay": {
+  "mean": 0.9148148148148149,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|Saliency|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|fc": {
+  "mean": 0.19444444444444442,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|recall": {
+  "mean": 0.85,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|auroc": {
+  "mean": 0.8233333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|n_named": {
+  "mean": 5.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|pairs_eq": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|max|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|fc": {
+  "mean": 0.2222222222222222,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|recall": {
+  "mean": 0.43333333333333335,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|auroc": {
+  "mean": 0.6894444444444444,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|n_named": {
+  "mean": 2.6666666666666665,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|auroc_nopay": {
+  "mean": 0.7981481481481482,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|pairs_eq": {
+  "mean": 0.8968253968253969,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Attention|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|fc": {
+  "mean": 0.47089947089947093,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|recall": {
+  "mean": 0.8666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|auroc": {
+  "mean": 0.77,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|n_named": {
+  "mean": 7.666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|auroc_nopay": {
+  "mean": 0.8481481481481481,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|Saliency|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|fc": {
+  "mean": 0.21666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|recall": {
+  "mean": 0.7166666666666668,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|auroc": {
+  "mean": 0.8233333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|auroc_nopay": {
+  "mean": 0.9666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|pairs_eq": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|l2|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|fc": {
+  "mean": 0.2888888888888889,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|recall": {
+  "mean": 0.7333333333333334,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|auroc": {
+  "mean": 0.6916666666666668,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|n_named": {
+  "mean": 4.666666666666667,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|auroc_nopay": {
+  "mean": 0.6962962962962963,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|pairs_eq": {
+  "mean": 0.8968253968253969,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Attention|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|fc": {
+  "mean": 0.4761904761904761,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|recall": {
+  "mean": 0.7999999999999999,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|auroc": {
+  "mean": 0.7727777777777778,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|n_named": {
+  "mean": 7.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|top1": {
+  "mean": 0.6666666666666666,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|auroc_nopay": {
+  "mean": 0.7648148148148147,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|pairs_eq": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|Saliency|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|fc": {
+  "mean": 0.13333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|recall": {
+  "mean": 0.7999999999999999,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|auroc": {
+  "mean": 0.8933333333333334,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|chance": {
+  "mean": 0.5333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|n_named": {
+  "mean": 4.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|top1": {
+  "mean": 1.0,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|auroc_nopay": {
+  "mean": 0.8833333333333334,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|pairs_eq": {
+  "mean": 0.9523809523809524,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|signed_sum|IntegratedGradients|n_pairs_eq": {
+  "mean": 6.333333333333333,
+  "n": 3
+ },
+ "etbert|ustc_malware|header_masked|-|-|length_auroc": {
+  "mean": 0.40166666666666667,
+  "n": 3
+ }
+}

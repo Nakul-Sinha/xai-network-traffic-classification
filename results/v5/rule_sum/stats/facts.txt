@@ -1,0 +1,266 @@
+TASKS ['iscx2', 'iscx_nonvpn_apps', 'iscx_vpn_apps', 'ustc2', 'ustc_all', 'ustc_malware', 'vnat_apps']
+LARGEST FLOW SHARE iscx2 facebook 0.05 | classes 2 | packets 10000 | flows 295
+LARGEST FLOW SHARE iscx_nonvpn_apps hangouts 0.105 | classes 11 | packets 20700 | flows 2890
+LARGEST FLOW SHARE iscx_vpn_apps sftp 0.155 | classes 9 | packets 16562 | flows 1048
+LARGEST FLOW SHARE ustc2 Geodo 0.003 | classes 2 | packets 10000 | flows 53704
+LARGEST FLOW SHARE ustc_all Neris 0.05 | classes 20 | packets 18000 | flows 394136
+LARGEST FLOW SHARE ustc_malware Neris 0.05 | classes 10 | packets 18000 | flows 130907
+LARGEST FLOW SHARE vnat_apps rdp 0.145 | classes 10 | packets 13680 | flows 2598
+ACC ('ip', 'cnn') {'iscx2': '0.98', 'iscx_nonvpn_apps': '0.72', 'iscx_vpn_apps': '0.74', 'ustc2': '0.99', 'ustc_all': '0.90', 'ustc_malware': '0.86', 'vnat_apps': '0.91'} range 0.72 0.99
+USED ('ip', 'cnn') {'iscx2': '7.4/12.0', 'iscx_nonvpn_apps': '10.0/12.0', 'iscx_vpn_apps': '9.6/12.0', 'ustc2': '2.2/10.0', 'ustc_all': '10.0/11.0', 'ustc_malware': '8.8/10.0', 'vnat_apps': '6.4/11.0'} src-mean 8.0/11.3
+ACC ('ip', 'rf') {'iscx2': '1.00', 'iscx_nonvpn_apps': '0.91', 'iscx_vpn_apps': '0.92', 'ustc2': '1.00', 'ustc_all': '0.96', 'ustc_malware': '0.93', 'vnat_apps': '0.99'} range 0.91 1.00
+USED ('ip', 'rf') {'iscx2': '7.6/12.0', 'iscx_nonvpn_apps': '12.0/12.0', 'iscx_vpn_apps': '10.6/12.0', 'ustc2': '8.6/10.0', 'ustc_all': '11.0/11.0', 'ustc_malware': '10.0/10.0', 'vnat_apps': '11.0/11.0'} src-mean 10.5/11.3
+ACC ('ip', 'xgb') {'iscx2': '1.00', 'iscx_nonvpn_apps': '0.93', 'iscx_vpn_apps': '0.94', 'ustc2': '1.00', 'ustc_all': '0.97', 'ustc_malware': '0.95', 'vnat_apps': '0.98'} range 0.93 1.00
+USED ('ip', 'xgb') {'iscx2': '5.0/12.0', 'iscx_nonvpn_apps': '10.0/12.0', 'iscx_vpn_apps': '6.4/12.0', 'ustc2': '3.0/10.0', 'ustc_all': '8.0/11.0', 'ustc_malware': '6.4/10.0', 'vnat_apps': '6.0/11.0'} src-mean 6.9/11.3
+ACC ('none', 'cnn') {'iscx2': '0.99', 'iscx_vpn_apps': '0.81', 'ustc2': '1.00', 'ustc_malware': '0.90', 'vnat_apps': '0.91'} range 0.81 1.00
+USED ('none', 'cnn') {'iscx2': '2.3/14.0', 'iscx_vpn_apps': '9.7/14.0', 'ustc2': '4.3/12.0', 'ustc_malware': '9.0/12.0', 'vnat_apps': '9.3/13.0'} src-mean 7.3/13.0
+ACC ('none', 'rf') {'iscx2': '1.00', 'iscx_vpn_apps': '0.94', 'ustc2': '1.00', 'ustc_malware': '0.95', 'vnat_apps': '1.00'} range 0.94 1.00
+USED ('none', 'rf') {'iscx2': '9.3/14.0', 'iscx_vpn_apps': '12.0/14.0', 'ustc2': '7.0/12.0', 'ustc_malware': '12.0/12.0', 'vnat_apps': '11.0/13.0'} src-mean 10.4/13.0
+ACC ('none', 'xgb') {'iscx2': '1.00', 'iscx_vpn_apps': '0.95', 'ustc2': '1.00', 'ustc_malware': '0.96', 'vnat_apps': '1.00'} range 0.95 1.00
+USED ('none', 'xgb') {'iscx2': '6.3/14.0', 'iscx_vpn_apps': '7.3/14.0', 'ustc2': '2.0/12.0', 'ustc_malware': '7.3/12.0', 'vnat_apps': '5.0/13.0'} src-mean 5.5/13.0
+VNAT classes ['ssh', 'rdp', 'sftp', 'scp', 'netflix', 'youtube', 'vimeo', 'skype'] n_train 9579 n_test 4101
+VNAT split {'0': {'flows': 560, 'train_flows': 392, 'train_share': 0.7}, '1': {'flows': 13, 'train_flows': 9, 'train_share': 0.695}, '2': {'flows': 11, 'train_flows': 8, 'train_share': 0.697}, '3': {'flows': 30, 'train_flows': 21, 'train_share': 0.7}, '4': {'flows': 71, 'train_flows': 50, 'train_share': 0.7}, '5': {'flows': 153, 'train_flows': 107, 'train_share': 0.702}, '6': {'flows': 308, 'train_flows': 216, 'train_share': 0.701}, '7': {'flows': 628, 'train_flows': 440, 'train_share': 0.704}}
+VNAT data {'ssh': {'files': ['/kaggle/input/notebooks/nakuls1nha/packetdo-v4-vnat-fetch/vnat/nonvpn_ssh_capture1.pcap', '/kaggle/input/notebooks/nakuls1nha/packetdo-v4-vnat-fetch/vnat/nonvpn_ssh_capture2.pcap', '/kaggle/input/notebooks/nakuls1nha/packetdo-v4-vnat-fetch/vnat/nonvpn_ssh_capture3.pcap', '/kaggle/input/notebooks/nakuls1nha/packetdo-v4-vnat-fetch/vnat/nonvpn_ssh_capture4.pcap', '/kaggle/input/notebooks/nakuls1nha/packetdo-v4-vnat-fetch/vnat/nonvpn_ssh_capture5.pcap'], 'tcp_packets_scanned': 47085, 'flows': 590, 'label': 0, 'sampled': 2000, 'flows_sampled': 560, 'largest_flow_share': 0.005}, 
+
+== ip cnn: chance per task {'iscx2': '0.38', 'iscx_nonvpn_apps': '0.17', 'iscx_vpn_apps': '0.20', 'ustc2': '0.78', 'ustc_all': '0.09', 'ustc_malware': '0.12', 'vnat_apps': '0.42'} src-mean 0.30 task-mean 0.31
+DeepSHAP                     FC 0.04 (task 0.06) below 7/7 above [] | rec 0.74 | AUROC 0.97 | fc5 0.17 rec5 0.99 | AUROCnf 0.96 rho 0.90
+      FC/AU per task {'iscx2': '0.19/0.86', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.20/1.00', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.97'} rec {'iscx2': '0.83', 'iscx_nonvpn_apps': '0.78', 'iscx_vpn_apps': '0.81', 'ustc2': '1.00', 'ustc_all': '0.76', 'ustc_malware': '0.43', 'vnat_apps': '0.64'}
+Grad x Input                 FC 0.10 (task 0.12) below 7/7 above [] | rec 0.87 | AUROC 0.96 | fc5 0.18 rec5 1.00 | AUROCnf 0.94 rho 0.81
+      FC/AU per task {'iscx2': '0.22/0.78', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.49/0.99', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.11/0.95'} rec {'iscx2': '0.88', 'iscx_nonvpn_apps': '0.90', 'iscx_vpn_apps': '0.73', 'ustc2': '1.00', 'ustc_all': '0.82', 'ustc_malware': '0.80', 'vnat_apps': '0.89'}
+IG, data baseline            FC 0.04 (task 0.06) below 7/7 above [] | rec 0.72 | AUROC 0.98 | fc5 0.16 rec5 1.00 | AUROCnf 0.98 rho 0.92
+      FC/AU per task {'iscx2': '0.14/0.91', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.27/1.00', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.98'} rec {'iscx2': '0.82', 'iscx_nonvpn_apps': '0.68', 'iscx_vpn_apps': '0.82', 'ustc2': '1.00', 'ustc_all': '0.72', 'ustc_malware': '0.48', 'vnat_apps': '0.64'}
+IntegratedGradients          FC 0.09 (task 0.12) below 7/7 above [] | rec 0.85 | AUROC 0.96 | fc5 0.18 rec5 1.00 | AUROCnf 0.95 rho 0.82
+      FC/AU per task {'iscx2': '0.22/0.81', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/0.99', 'ustc2': '0.51/0.99', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.09/0.96'} rec {'iscx2': '0.89', 'iscx_nonvpn_apps': '0.88', 'iscx_vpn_apps': '0.72', 'ustc2': '1.00', 'ustc_all': '0.80', 'ustc_malware': '0.66', 'vnat_apps': '0.91'}
+KernelSHAP                   FC 0.03 (task 0.04) below 7/7 above [] | rec 0.78 | AUROC 0.99 | fc5 0.17 rec5 1.00 | AUROCnf 0.98 rho 0.91
+      FC/AU per task {'iscx2': '0.11/0.90', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.20/1.00', 'ustc_all': '0.00/0.98', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.80', 'iscx_nonvpn_apps': '0.78', 'iscx_vpn_apps': '0.79', 'ustc2': '1.00', 'ustc_all': '0.80', 'ustc_malware': '0.69', 'vnat_apps': '0.73'}
+LIME                         FC 0.05 (task 0.08) below 7/7 above [] | rec 0.66 | AUROC 0.98 | fc5 0.20 rec5 1.00 | AUROCnf 0.97 rho 0.85
+      FC/AU per task {'iscx2': '0.00/0.93', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.55/0.87', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.99'} rec {'iscx2': '0.57', 'iscx_nonvpn_apps': '0.44', 'iscx_vpn_apps': '0.84', 'ustc2': '0.70', 'ustc_all': '0.64', 'ustc_malware': '0.82', 'vnat_apps': '0.78'}
+Occlusion (zero field)       FC 0.07 (task 0.07) below 7/7 above [] | rec 0.82 | AUROC 0.96 | fc5 0.16 rec5 0.99 | AUROCnf 0.91 rho 0.79
+      FC/AU per task {'iscx2': '0.19/0.87', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.02/0.96', 'ustc2': '0.13/0.99', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.03/0.96', 'vnat_apps': '0.10/0.96'} rec {'iscx2': '0.89', 'iscx_nonvpn_apps': '0.84', 'iscx_vpn_apps': '0.84', 'ustc2': '0.93', 'ustc_all': '0.80', 'ustc_malware': '0.73', 'vnat_apps': '0.76'}
+Oracle (reference excess)    FC 0.00 (task 0.00) below 7/7 above [] | rec 0.57 | AUROC 1.00 | fc5 0.00 rec5 1.00 | AUROCnf 1.00 rho 1.00
+      FC/AU per task {'iscx2': '0.00/1.00', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.40', 'iscx_nonvpn_apps': '0.56', 'iscx_vpn_apps': '0.67', 'ustc2': '0.93', 'ustc_all': '0.62', 'ustc_malware': '0.44', 'vnat_apps': '0.53'}
+Saliency                     FC 0.06 (task 0.07) below 7/7 above [] | rec 0.87 | AUROC 0.96 | fc5 0.27 rec5 1.00 | AUROCnf 0.96 rho 0.83
+      FC/AU per task {'iscx2': '0.16/0.83', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.09/0.91', 'ustc2': '0.13/1.00', 'ustc_all': '0.02/0.90', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.07/0.99'} rec {'iscx2': '0.81', 'iscx_nonvpn_apps': '0.92', 'iscx_vpn_apps': '0.87', 'ustc2': '0.93', 'ustc_all': '0.90', 'ustc_malware': '0.84', 'vnat_apps': '0.82'}
+SmoothGrad                   FC 0.10 (task 0.12) below 7/7 above [] | rec 0.89 | AUROC 0.95 | fc5 0.27 rec5 1.00 | AUROCnf 0.94 rho 0.83
+      FC/AU per task {'iscx2': '0.17/0.83', 'iscx_nonvpn_apps': '0.02/0.98', 'iscx_vpn_apps': '0.12/0.87', 'ustc2': '0.43/0.98', 'ustc_all': '0.02/0.90', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.09/0.99'} rec {'iscx2': '0.87', 'iscx_nonvpn_apps': '0.92', 'iscx_vpn_apps': '0.90', 'ustc2': '0.93', 'ustc_all': '0.90', 'ustc_malware': '0.82', 'vnat_apps': '0.85'}
+
+== ip rf: chance per task {'iscx2': '0.37', 'iscx_nonvpn_apps': '0.00', 'iscx_vpn_apps': '0.12', 'ustc2': '0.14', 'ustc_all': '0.00', 'ustc_malware': '0.00', 'vnat_apps': '0.00'} src-mean 0.07 task-mean 0.09
+Impurity (global)            FC 0.00 (task 0.00) below 3/7 above [] | rec 0.63 | AUROC 0.98 | fc5 0.02 rec5 0.95 | AUROCnf 0.99 rho 0.84
+      FC/AU per task {'iscx2': '0.00/0.98', 'iscx_nonvpn_apps': '0.00/nan', 'iscx_vpn_apps': '0.00/0.95', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/nan', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/nan'} rec {'iscx2': '0.93', 'iscx_nonvpn_apps': '0.62', 'iscx_vpn_apps': '0.66', 'ustc2': '0.23', 'ustc_all': '0.73', 'ustc_malware': '0.54', 'vnat_apps': '0.62'}
+KernelSHAP                   FC 0.00 (task 0.00) below 3/7 above [] | rec 0.60 | AUROC 0.97 | fc5 0.02 rec5 0.88 | AUROCnf 1.00 rho 0.87
+      FC/AU per task {'iscx2': '0.00/0.99', 'iscx_nonvpn_apps': '0.00/nan', 'iscx_vpn_apps': '0.00/0.91', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/nan', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/nan'} rec {'iscx2': '0.93', 'iscx_nonvpn_apps': '0.55', 'iscx_vpn_apps': '0.66', 'ustc2': '0.23', 'ustc_all': '0.55', 'ustc_malware': '0.46', 'vnat_apps': '0.64'}
+LIME                         FC 0.00 (task 0.00) below 3/7 above [] | rec 0.50 | AUROC 0.93 | fc5 0.02 rec5 0.81 | AUROCnf 0.95 rho 0.68
+      FC/AU per task {'iscx2': '0.00/0.97', 'iscx_nonvpn_apps': '0.00/nan', 'iscx_vpn_apps': '0.00/0.81', 'ustc2': '0.00/0.97', 'ustc_all': '0.00/nan', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/nan'} rec {'iscx2': '0.71', 'iscx_nonvpn_apps': '0.45', 'iscx_vpn_apps': '0.59', 'ustc2': '0.12', 'ustc_all': '0.55', 'ustc_malware': '0.40', 'vnat_apps': '0.55'}
+Oracle (reference excess)    FC 0.00 (task 0.00) below 3/7 above [] | rec 0.64 | AUROC 1.00 | fc5 0.00 rec5 1.00 | AUROCnf 1.00 rho 1.00
+      FC/AU per task {'iscx2': '0.00/1.00', 'iscx_nonvpn_apps': '0.00/nan', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/nan', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/nan'} rec {'iscx2': '0.79', 'iscx_nonvpn_apps': '0.67', 'iscx_vpn_apps': '0.62', 'ustc2': '0.23', 'ustc_all': '0.64', 'ustc_malware': '0.80', 'vnat_apps': '0.62'}
+TreeSHAP interventional      FC 0.00 (task 0.00) below 3/7 above [] | rec 0.63 | AUROC 0.99 | fc5 0.00 rec5 0.85 | AUROCnf 0.99 rho 0.92
+      FC/AU per task {'iscx2': '0.00/0.99', 'iscx_nonvpn_apps': '0.00/nan', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.00/0.99', 'ustc_all': '0.00/nan', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/nan'} rec {'iscx2': '0.93', 'iscx_nonvpn_apps': '0.65', 'iscx_vpn_apps': '0.68', 'ustc2': '0.23', 'ustc_all': '0.55', 'ustc_malware': '0.52', 'vnat_apps': '0.64'}
+TreeSHAP path-dependent      FC 0.00 (task 0.00) below 3/7 above [] | rec 0.63 | AUROC 0.99 | fc5 0.01 rec5 0.91 | AUROCnf 0.99 rho 0.91
+      FC/AU per task {'iscx2': '0.00/0.99', 'iscx_nonvpn_apps': '0.00/nan', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.00/0.99', 'ustc_all': '0.00/nan', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/nan'} rec {'iscx2': '0.93', 'iscx_nonvpn_apps': '0.65', 'iscx_vpn_apps': '0.66', 'ustc2': '0.23', 'ustc_all': '0.55', 'ustc_malware': '0.50', 'vnat_apps': '0.64'}
+
+== ip xgb: chance per task {'iscx2': '0.58', 'iscx_nonvpn_apps': '0.17', 'iscx_vpn_apps': '0.47', 'ustc2': '0.70', 'ustc_all': '0.27', 'ustc_malware': '0.36', 'vnat_apps': '0.45'} src-mean 0.40 task-mean 0.43
+Gain (global)                FC 0.15 (task 0.17) below 6/7 above ['ustc_all'] | rec 0.48 | AUROC 0.74 | fc5 0.20 rec5 0.83 | AUROCnf 0.65 rho 0.57
+      FC/AU per task {'iscx2': '0.00/0.96', 'iscx_nonvpn_apps': '0.00/0.56', 'iscx_vpn_apps': '0.28/0.81', 'ustc2': '0.07/0.96', 'ustc_all': '0.29/0.34', 'ustc_malware': '0.33/0.53', 'vnat_apps': '0.25/0.89'} rec {'iscx2': '0.40', 'iscx_nonvpn_apps': '0.10', 'iscx_vpn_apps': '0.92', 'ustc2': '0.67', 'ustc_all': '0.62', 'ustc_malware': '0.63', 'vnat_apps': '0.50'}
+KernelSHAP                   FC 0.02 (task 0.02) below 7/7 above [] | rec 0.64 | AUROC 0.94 | fc5 0.11 rec5 0.91 | AUROCnf 0.89 rho 0.91
+      FC/AU per task {'iscx2': '0.13/0.98', 'iscx_nonvpn_apps': '0.00/0.83', 'iscx_vpn_apps': '0.00/0.99', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/0.89', 'ustc_malware': '0.00/0.92', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '1.00', 'iscx_nonvpn_apps': '0.40', 'iscx_vpn_apps': '0.80', 'ustc2': '0.67', 'ustc_all': '0.62', 'ustc_malware': '0.54', 'vnat_apps': '0.63'}
+LIME                         FC 0.09 (task 0.11) below 7/7 above [] | rec 0.60 | AUROC 0.85 | fc5 0.21 rec5 0.97 | AUROCnf 0.76 rho 0.77
+      FC/AU per task {'iscx2': '0.10/0.98', 'iscx_nonvpn_apps': '0.15/0.61', 'iscx_vpn_apps': '0.04/0.93', 'ustc2': '0.00/0.94', 'ustc_all': '0.17/0.88', 'ustc_malware': '0.32/0.78', 'vnat_apps': '0.00/0.96'} rec {'iscx2': '0.80', 'iscx_nonvpn_apps': '0.58', 'iscx_vpn_apps': '0.64', 'ustc2': '0.40', 'ustc_all': '0.62', 'ustc_malware': '0.34', 'vnat_apps': '0.63'}
+Oracle (reference excess)    FC 0.00 (task 0.00) below 7/7 above [] | rec 0.60 | AUROC 1.00 | fc5 0.00 rec5 1.00 | AUROCnf 1.00 rho 1.00
+      FC/AU per task {'iscx2': '0.00/1.00', 'iscx_nonvpn_apps': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.40', 'iscx_nonvpn_apps': '0.50', 'iscx_vpn_apps': '0.74', 'ustc2': '0.67', 'ustc_all': '0.72', 'ustc_malware': '0.63', 'vnat_apps': '0.67'}
+TreeSHAP interventional      FC 0.02 (task 0.02) below 7/7 above [] | rec 0.71 | AUROC 0.97 | fc5 0.17 rec5 1.00 | AUROCnf 0.95 rho 0.94
+      FC/AU per task {'iscx2': '0.17/0.93', 'iscx_nonvpn_apps': '0.00/0.96', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/0.88', 'ustc_malware': '0.00/0.98', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.96', 'iscx_nonvpn_apps': '0.50', 'iscx_vpn_apps': '0.80', 'ustc2': '0.73', 'ustc_all': '0.62', 'ustc_malware': '0.57', 'vnat_apps': '0.80'}
+TreeSHAP path-dependent      FC 0.02 (task 0.03) below 7/7 above [] | rec 0.74 | AUROC 0.97 | fc5 0.19 rec5 1.00 | AUROCnf 0.96 rho 0.94
+      FC/AU per task {'iscx2': '0.18/0.94', 'iscx_nonvpn_apps': '0.00/0.99', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_all': '0.00/0.88', 'ustc_malware': '0.00/0.93', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.92', 'iscx_nonvpn_apps': '0.60', 'iscx_vpn_apps': '0.80', 'ustc2': '0.67', 'ustc_all': '0.62', 'ustc_malware': '0.66', 'vnat_apps': '0.83'}
+
+== none cnn: chance per task {'iscx2': '0.83', 'iscx_vpn_apps': '0.31', 'ustc2': '0.64', 'ustc_malware': '0.25', 'vnat_apps': '0.28'} src-mean 0.43 task-mean 0.46
+DeepSHAP                     FC 0.13 (task 0.15) below 5/5 above [] | rec 0.76 | AUROC 0.98 | fc5 0.28 rec5 1.00 | AUROCnf 0.97 rho 0.92
+      FC/AU per task {'iscx2': '0.44/0.98', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.32/0.96', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.97'} rec {'iscx2': '1.00', 'iscx_vpn_apps': '0.52', 'ustc2': '1.00', 'ustc_malware': '0.56', 'vnat_apps': '0.75'}
+Grad x Input                 FC 0.16 (task 0.19) below 5/5 above [] | rec 0.80 | AUROC 0.98 | fc5 0.31 rec5 0.98 | AUROCnf 0.97 rho 0.90
+      FC/AU per task {'iscx2': '0.66/0.98', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.28/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.95'} rec {'iscx2': '1.00', 'iscx_vpn_apps': '0.76', 'ustc2': '1.00', 'ustc_malware': '0.81', 'vnat_apps': '0.61'}
+IG, data baseline            FC 0.13 (task 0.16) below 5/5 above [] | rec 0.75 | AUROC 0.98 | fc5 0.28 rec5 0.99 | AUROCnf 0.98 rho 0.94
+      FC/AU per task {'iscx2': '0.44/0.98', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.35/0.98', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.98'} rec {'iscx2': '0.89', 'iscx_vpn_apps': '0.55', 'ustc2': '1.00', 'ustc_malware': '0.48', 'vnat_apps': '0.79'}
+IntegratedGradients          FC 0.14 (task 0.17) below 5/5 above [] | rec 0.84 | AUROC 0.97 | fc5 0.30 rec5 0.98 | AUROCnf 0.96 rho 0.88
+      FC/AU per task {'iscx2': '0.63/0.97', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.23/0.94', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.95'} rec {'iscx2': '1.00', 'iscx_vpn_apps': '0.76', 'ustc2': '1.00', 'ustc_malware': '0.67', 'vnat_apps': '0.82'}
+KernelSHAP                   FC 0.07 (task 0.09) below 5/5 above [] | rec 0.85 | AUROC 0.99 | fc5 0.28 rec5 1.00 | AUROCnf 0.99 rho 0.93
+      FC/AU per task {'iscx2': '0.33/0.98', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.11/0.99', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.89', 'iscx_vpn_apps': '0.62', 'ustc2': '1.00', 'ustc_malware': '0.74', 'vnat_apps': '0.93'}
+LIME                         FC 0.17 (task 0.21) below 5/5 above [] | rec 0.84 | AUROC 0.96 | fc5 0.37 rec5 1.00 | AUROCnf 0.95 rho 0.86
+      FC/AU per task {'iscx2': '0.59/0.95', 'iscx_vpn_apps': '0.04/0.99', 'ustc2': '0.41/0.82', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/0.99'} rec {'iscx2': '0.89', 'iscx_vpn_apps': '0.86', 'ustc2': '0.77', 'ustc_malware': '0.78', 'vnat_apps': '0.86'}
+Occlusion (zero field)       FC 0.02 (task 0.03) below 5/5 above [] | rec 0.72 | AUROC 0.96 | fc5 0.13 rec5 0.96 | AUROCnf 0.94 rho 0.89
+      FC/AU per task {'iscx2': '0.00/1.00', 'iscx_vpn_apps': '0.00/0.97', 'ustc2': '0.13/0.96', 'ustc_malware': '0.00/0.91', 'vnat_apps': '0.00/0.96'} rec {'iscx2': '0.89', 'iscx_vpn_apps': '0.69', 'ustc2': '0.85', 'ustc_malware': '0.56', 'vnat_apps': '0.68'}
+Oracle (reference excess)    FC 0.00 (task 0.00) below 5/5 above [] | rec 0.66 | AUROC 1.00 | fc5 0.00 rec5 1.00 | AUROCnf 1.00 rho 1.00
+      FC/AU per task {'iscx2': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.89', 'iscx_vpn_apps': '0.55', 'ustc2': '0.70', 'ustc_malware': '0.44', 'vnat_apps': '0.68'}
+Saliency                     FC 0.17 (task 0.20) below 5/5 above [] | rec 0.81 | AUROC 0.97 | fc5 0.35 rec5 1.00 | AUROCnf 0.95 rho 0.92
+      FC/AU per task {'iscx2': '0.63/0.98', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.35/1.00', 'ustc_malware': '0.04/0.91', 'vnat_apps': '0.00/0.96'} rec {'iscx2': '1.00', 'iscx_vpn_apps': '0.79', 'ustc2': '1.00', 'ustc_malware': '0.78', 'vnat_apps': '0.64'}
+SmoothGrad                   FC 0.16 (task 0.19) below 5/5 above [] | rec 0.78 | AUROC 0.96 | fc5 0.35 rec5 1.00 | AUROCnf 0.94 rho 0.93
+      FC/AU per task {'iscx2': '0.59/0.98', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.38/0.98', 'ustc_malware': '0.00/0.90', 'vnat_apps': '0.00/0.96'} rec {'iscx2': '1.00', 'iscx_vpn_apps': '0.72', 'ustc2': '1.00', 'ustc_malware': '0.67', 'vnat_apps': '0.64'}
+
+== none rf: chance per task {'iscx2': '0.33', 'iscx_vpn_apps': '0.14', 'ustc2': '0.42', 'ustc_malware': '0.00', 'vnat_apps': '0.15'} src-mean 0.20 task-mean 0.21
+Impurity (global)            FC 0.00 (task 0.00) below 4/5 above [] | rec 0.69 | AUROC 0.96 | fc5 0.06 rec5 0.95 | AUROCnf 0.95 rho 0.87
+      FC/AU per task {'iscx2': '0.00/0.98', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/0.88', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.97', 'iscx_vpn_apps': '0.75', 'ustc2': '0.58', 'ustc_malware': '0.53', 'vnat_apps': '0.67'}
+KernelSHAP                   FC 0.00 (task 0.00) below 4/5 above [] | rec 0.65 | AUROC 0.96 | fc5 0.02 rec5 0.84 | AUROCnf 0.98 rho 0.92
+      FC/AU per task {'iscx2': '0.00/0.97', 'iscx_vpn_apps': '0.00/0.99', 'ustc2': '0.00/0.97', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/0.94'} rec {'iscx2': '0.97', 'iscx_vpn_apps': '0.75', 'ustc2': '0.53', 'ustc_malware': '0.56', 'vnat_apps': '0.55'}
+LIME                         FC 0.00 (task 0.00) below 4/5 above [] | rec 0.55 | AUROC 0.85 | fc5 0.05 rec5 0.85 | AUROCnf 0.87 rho 0.78
+      FC/AU per task {'iscx2': '0.00/0.97', 'iscx_vpn_apps': '0.00/0.85', 'ustc2': '0.00/0.75', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/0.91'} rec {'iscx2': '0.39', 'iscx_vpn_apps': '0.75', 'ustc2': '0.43', 'ustc_malware': '0.47', 'vnat_apps': '0.64'}
+Oracle (reference excess)    FC 0.00 (task 0.00) below 4/5 above [] | rec 0.64 | AUROC 1.00 | fc5 0.00 rec5 1.00 | AUROCnf 1.00 rho 1.00
+      FC/AU per task {'iscx2': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.86', 'iscx_vpn_apps': '0.67', 'ustc2': '0.58', 'ustc_malware': '0.44', 'vnat_apps': '0.64'}
+TreeSHAP interventional      FC 0.00 (task 0.00) below 4/5 above [] | rec 0.65 | AUROC 0.98 | fc5 0.01 rec5 0.87 | AUROCnf 0.97 rho 0.96
+      FC/AU per task {'iscx2': '0.00/1.00', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/0.93', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.93', 'iscx_vpn_apps': '0.75', 'ustc2': '0.58', 'ustc_malware': '0.42', 'vnat_apps': '0.61'}
+TreeSHAP path-dependent      FC 0.00 (task 0.00) below 4/5 above [] | rec 0.66 | AUROC 0.93 | fc5 0.05 rec5 0.86 | AUROCnf 0.94 rho 0.92
+      FC/AU per task {'iscx2': '0.00/0.99', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/0.82', 'ustc_malware': '0.00/nan', 'vnat_apps': '0.00/0.98'} rec {'iscx2': '0.97', 'iscx_vpn_apps': '0.75', 'ustc2': '0.58', 'ustc_malware': '0.42', 'vnat_apps': '0.64'}
+
+== none xgb: chance per task {'iscx2': '0.55', 'iscx_vpn_apps': '0.48', 'ustc2': '0.83', 'ustc_malware': '0.39', 'vnat_apps': '0.62'} src-mean 0.58 task-mean 0.57
+Gain (global)                FC 0.15 (task 0.14) below 5/5 above [] | rec 0.74 | AUROC 0.89 | fc5 0.22 rec5 0.86 | AUROCnf 0.87 rho 0.77
+      FC/AU per task {'iscx2': '0.00/0.98', 'iscx_vpn_apps': '0.27/0.83', 'ustc2': '0.00/1.00', 'ustc_malware': '0.24/0.70', 'vnat_apps': '0.20/0.92'} rec {'iscx2': '0.32', 'iscx_vpn_apps': '0.96', 'ustc2': '1.00', 'ustc_malware': '0.55', 'vnat_apps': '0.80'}
+KernelSHAP                   FC 0.00 (task 0.00) below 5/5 above [] | rec 0.63 | AUROC 0.96 | fc5 0.20 rec5 0.96 | AUROCnf 0.96 rho 0.86
+      FC/AU per task {'iscx2': '0.00/0.95', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.00/1.00', 'ustc_malware': '0.00/0.91', 'vnat_apps': '0.00/0.97'} rec {'iscx2': '0.48', 'iscx_vpn_apps': '0.87', 'ustc2': '0.67', 'ustc_malware': '0.55', 'vnat_apps': '0.60'}
+LIME                         FC 0.08 (task 0.05) below 5/5 above [] | rec 0.69 | AUROC 0.92 | fc5 0.32 rec5 0.97 | AUROCnf 0.91 rho 0.70
+      FC/AU per task {'iscx2': '0.00/0.92', 'iscx_vpn_apps': '0.00/0.93', 'ustc2': '0.00/1.00', 'ustc_malware': '0.06/0.88', 'vnat_apps': '0.22/0.90'} rec {'iscx2': '0.46', 'iscx_vpn_apps': '0.60', 'ustc2': '1.00', 'ustc_malware': '0.64', 'vnat_apps': '0.73'}
+Oracle (reference excess)    FC 0.00 (task 0.00) below 5/5 above [] | rec 0.69 | AUROC 1.00 | fc5 0.00 rec5 0.98 | AUROCnf 1.00 rho 1.00
+      FC/AU per task {'iscx2': '0.00/0.99', 'iscx_vpn_apps': '0.00/1.00', 'ustc2': '0.00/1.00', 'ustc_malware': '0.00/1.00', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.37', 'iscx_vpn_apps': '0.64', 'ustc2': '1.00', 'ustc_malware': '0.55', 'vnat_apps': '0.80'}
+TreeSHAP interventional      FC 0.03 (task 0.04) below 5/5 above [] | rec 0.83 | AUROC 0.97 | fc5 0.21 rec5 1.00 | AUROCnf 0.97 rho 0.93
+      FC/AU per task {'iscx2': '0.19/0.92', 'iscx_vpn_apps': '0.00/0.98', 'ustc2': '0.00/1.00', 'ustc_malware': '0.00/0.94', 'vnat_apps': '0.00/1.00'} rec {'iscx2': '0.89', 'iscx_vpn_apps': '0.96', 'ustc2': '1.00', 'ustc_malware': '0.55', 'vnat_apps': '0.80'}
+TreeSHAP path-dependent      FC 0.03 (task 0.04) below 5/5 above [] | rec 0.81 | AUROC 0.97 | fc5 0.23 rec5 1.00 | AUROCnf 0.97 rho 0.93
+      FC/AU per task {'iscx2': '0.21/0.92', 'iscx_vpn_apps': '0.00/0.99', 'ustc2': '0.00/1.00', 'ustc_malware': '0.00/0.95', 'vnat_apps': '0.00/0.99'} rec {'iscx2': '0.79', 'iscx_vpn_apps': '0.92', 'ustc2': '1.00', 'ustc_malware': '0.55', 'vnat_apps': '0.80'}
+
+SOURCES (ip cnn) FC/chance/AUROC/recall
+Saliency                     {'ISCX VPN': '0.12/0.29/0.87/0.84', 'ISCX non-VPN': '0.00/0.17/1.00/0.92', 'USTC': '0.05/0.33/0.97/0.89', 'VNAT': '0.07/0.42/0.99/0.82'}
+SmoothGrad                   {'ISCX VPN': '0.15/0.29/0.85/0.88', 'ISCX non-VPN': '0.02/0.17/0.98/0.92', 'USTC': '0.15/0.33/0.96/0.89', 'VNAT': '0.09/0.42/0.99/0.85'}
+IntegratedGradients          {'ISCX VPN': '0.11/0.29/0.90/0.81', 'ISCX non-VPN': '0.00/0.17/1.00/0.88', 'USTC': '0.17/0.33/1.00/0.82', 'VNAT': '0.09/0.42/0.96/0.91'}
+IG, data baseline            {'ISCX VPN': '0.07/0.29/0.95/0.82', 'ISCX non-VPN': '0.00/0.17/1.00/0.68', 'USTC': '0.09/0.33/1.00/0.73', 'VNAT': '0.00/0.42/0.98/0.64'}
+DeepSHAP                     {'ISCX VPN': '0.09/0.29/0.93/0.82', 'ISCX non-VPN': '0.00/0.17/1.00/0.78', 'USTC': '0.07/0.33/1.00/0.73', 'VNAT': '0.00/0.42/0.97/0.64'}
+KernelSHAP                   {'ISCX VPN': '0.06/0.29/0.95/0.80', 'ISCX non-VPN': '0.00/0.17/1.00/0.78', 'USTC': '0.07/0.33/0.99/0.83', 'VNAT': '0.00/0.42/1.00/0.73'}
+Oracle (reference excess)    {'ISCX VPN': '0.00/0.29/1.00/0.54', 'ISCX non-VPN': '0.00/0.17/1.00/0.56', 'USTC': '0.00/0.33/1.00/0.66', 'VNAT': '0.00/0.42/1.00/0.53'}
+
+REFS (ip cnn, src-mean): n_used / chance / FC / AUROC / recall
+  accuracy                   Saliency                 used 5.0 chance 0.56 FC 0.33 AUROC 0.93 rec 0.97
+  accuracy                   SmoothGrad               used 5.0 chance 0.56 FC 0.37 AUROC 0.93 rec 0.98
+  accuracy                   IntegratedGradients      used 5.0 chance 0.56 FC 0.40 AUROC 0.87 rec 0.90
+  accuracy                   IG, data baseline        used 5.0 chance 0.56 FC 0.22 AUROC 0.95 rec 0.91
+  accuracy                   DeepSHAP                 used 5.0 chance 0.56 FC 0.25 AUROC 0.93 rec 0.90
+  accuracy                   KernelSHAP               used 5.0 chance 0.56 FC 0.29 AUROC 0.93 rec 0.91
+  accuracy                   Occlusion (zero field)   used 5.0 chance 0.56 FC 0.39 AUROC 0.80 rec 0.84
+  accuracy                   LIME                     used 5.0 chance 0.56 FC 0.28 AUROC 0.87 rec 0.82
+  accuracy                   Grad x Input             used 5.0 chance 0.56 FC 0.41 AUROC 0.87 rec 0.90
+  single floor               Saliency                 used 7.0 chance 0.38 FC 0.16 AUROC 0.87 rec 0.87
+  single floor               SmoothGrad               used 7.0 chance 0.38 FC 0.21 AUROC 0.88 rec 0.88
+  single floor               IntegratedGradients      used 7.0 chance 0.38 FC 0.17 AUROC 0.93 rec 0.88
+  single floor               IG, data baseline        used 7.0 chance 0.38 FC 0.12 AUROC 0.94 rec 0.75
+  single floor               DeepSHAP                 used 7.0 chance 0.38 FC 0.11 AUROC 0.94 rec 0.78
+  single floor               KernelSHAP               used 7.0 chance 0.38 FC 0.10 AUROC 0.94 rec 0.83
+  single floor               Occlusion (zero field)   used 7.0 chance 0.38 FC 0.14 AUROC 0.92 rec 0.85
+  single floor               LIME                     used 7.0 chance 0.38 FC 0.09 AUROC 0.95 rec 0.70
+  single floor               Grad x Input             used 7.0 chance 0.38 FC 0.18 AUROC 0.92 rec 0.88
+  matched                    Saliency                 used 8.0 chance 0.30 FC 0.06 AUROC 0.96 rec 0.87
+  matched                    SmoothGrad               used 8.0 chance 0.30 FC 0.10 AUROC 0.95 rec 0.89
+  matched                    IntegratedGradients      used 8.0 chance 0.30 FC 0.09 AUROC 0.96 rec 0.85
+  matched                    IG, data baseline        used 8.0 chance 0.30 FC 0.04 AUROC 0.98 rec 0.72
+  matched                    DeepSHAP                 used 8.0 chance 0.30 FC 0.04 AUROC 0.97 rec 0.74
+  matched                    KernelSHAP               used 8.0 chance 0.30 FC 0.03 AUROC 0.99 rec 0.78
+  matched                    Occlusion (zero field)   used 8.0 chance 0.30 FC 0.07 AUROC 0.96 rec 0.82
+  matched                    LIME                     used 8.0 chance 0.30 FC 0.05 AUROC 0.98 rec 0.66
+  matched                    Grad x Input             used 8.0 chance 0.30 FC 0.10 AUROC 0.96 rec 0.87
+  accuracy (all fields)      Saliency                 used nan chance 0.64 FC 0.46 AUROC nan rec nan
+  accuracy (all fields)      SmoothGrad               used nan chance 0.64 FC 0.49 AUROC nan rec nan
+  accuracy (all fields)      IntegratedGradients      used nan chance 0.64 FC 0.40 AUROC nan rec nan
+  accuracy (all fields)      IG, data baseline        used nan chance 0.64 FC 0.22 AUROC nan rec nan
+  accuracy (all fields)      DeepSHAP                 used nan chance 0.64 FC 0.25 AUROC nan rec nan
+  accuracy (all fields)      KernelSHAP               used nan chance 0.64 FC 0.29 AUROC nan rec nan
+  accuracy (all fields)      Occlusion (zero field)   used nan chance 0.64 FC 0.39 AUROC nan rec nan
+  accuracy (all fields)      LIME                     used nan chance 0.64 FC 0.30 AUROC nan rec nan
+  accuracy (all fields)      Grad x Input             used nan chance 0.64 FC 0.41 AUROC nan rec nan
+  single floor (all fields)  Saliency                 used nan chance 0.50 FC 0.32 AUROC nan rec nan
+  single floor (all fields)  SmoothGrad               used nan chance 0.50 FC 0.36 AUROC nan rec nan
+  single floor (all fields)  IntegratedGradients      used nan chance 0.50 FC 0.17 AUROC nan rec nan
+  single floor (all fields)  IG, data baseline        used nan chance 0.50 FC 0.12 AUROC nan rec nan
+  single floor (all fields)  DeepSHAP                 used nan chance 0.50 FC 0.11 AUROC nan rec nan
+  single floor (all fields)  KernelSHAP               used nan chance 0.50 FC 0.10 AUROC nan rec nan
+  single floor (all fields)  Occlusion (zero field)   used nan chance 0.50 FC 0.14 AUROC nan rec nan
+  single floor (all fields)  LIME                     used nan chance 0.50 FC 0.11 AUROC nan rec nan
+  single floor (all fields)  Grad x Input             used nan chance 0.50 FC 0.18 AUROC nan rec nan
+
+TRAIN
+  iscx2|ip best [35, 78, 72, 32, 25] run [45, 88, 82, 42, 35] acc [0.991, 0.984, 0.986, 0.979, 0.946]
+  iscx2|none best [34, 21, 32] run [44, 31, 42] acc [0.988, 0.991, 0.989]
+  iscx_nonvpn_apps|ip best [46, 47, 59, 43, 33] run [56, 57, 69, 53, 43] acc [0.712, 0.738, 0.728, 0.72, 0.695]
+  iscx_vpn_apps|ip best [34, 28, 40, 19, 31] run [44, 38, 50, 29, 41] acc [0.752, 0.744, 0.765, 0.701, 0.723]
+  iscx_vpn_apps|none best [35, 19, 23] run [45, 29, 33] acc [0.824, 0.784, 0.818]
+  ustc2|ip best [44, 93, 35, 37, 42] run [54, 103, 45, 47, 52] acc [0.991, 0.99, 0.985, 0.987, 0.986]
+  ustc2|none best [48, 70, 57] run [58, 80, 67] acc [0.997, 0.996, 0.994]
+  ustc_all|ip best [70, 92, 80, 81, 77] run [80, 102, 90, 91, 87] acc [0.897, 0.897, 0.897, 0.91, 0.894]
+  ustc_malware|ip best [65, 54, 47, 87, 101] run [75, 64, 57, 97, 111] acc [0.865, 0.851, 0.861, 0.861, 0.881]
+  ustc_malware|none best [49, 63, 81] run [59, 73, 91] acc [0.887, 0.911, 0.913]
+  vnat_apps|ip best [34, 45, 37, 43, 37] run [44, 55, 47, 53, 47] acc [0.874, 0.905, 0.926, 0.943, 0.908]
+  vnat_apps|none best [32, 54, 96] run [42, 64, 106] acc [0.879, 0.896, 0.941]
+
+contrasts_by_source.json
+  Saliency|IG, data baseline|auroc@0.2 {"tasks": {"iscx2": -0.07326058201058205, "iscx_vpn_apps": -0.09484848484848496, "iscx_nonvpn_apps": 0.0, "ustc2": 0.0, "ustc_malware": 0.0, "ustc_all": -0.09999999999999998, "vnat_apps": 0.013809523809523827}, "sources": {"ISCX VPN": -0.0840545334295335, "ISC
+  Saliency|IG, data baseline|fc@0.2 {"tasks": {"iscx2": 0.01915584415584415, "iscx_vpn_apps": 0.08762626262626264, "iscx_nonvpn_apps": 0.0, "ustc2": -0.13333333333333333, "ustc_malware": 0.0, "ustc_all": 0.02, "vnat_apps": 0.06666666666666667}, "sources": {"ISCX VPN": 0.05339105339105339, "ISCX 
+  Saliency|DeepSHAP|auroc@0.2 {"tasks": {"iscx2": -0.021395502645502606, "iscx_vpn_apps": -0.09484848484848496, "iscx_nonvpn_apps": 0.0, "ustc2": 0.0, "ustc_malware": 0.0, "ustc_all": -0.09999999999999998, "vnat_apps": 0.027619047619047543}, "sources": {"ISCX VPN": -0.05812199374699378, "I
+  Saliency|DeepSHAP|fc@0.2 {"tasks": {"iscx2": -0.027272727272727254, "iscx_vpn_apps": 0.08762626262626264, "iscx_nonvpn_apps": 0.0, "ustc2": -0.06666666666666668, "ustc_malware": 0.0, "ustc_all": 0.02, "vnat_apps": 0.06666666666666667}, "sources": {"ISCX VPN": 0.03017676767676769, "ISC
+  Saliency|KernelSHAP|auroc@0.2 {"tasks": {"iscx2": -0.06754629629629616, "iscx_vpn_apps": -0.09484848484848496, "iscx_nonvpn_apps": 0.0, "ustc2": 0.0, "ustc_malware": 0.0, "ustc_all": -0.08000000000000007, "vnat_apps": -0.006666666666666599}, "sources": {"ISCX VPN": -0.08119739057239056, "I
+  Saliency|KernelSHAP|fc@0.2 {"tasks": {"iscx2": 0.04534632034632034, "iscx_vpn_apps": 0.08762626262626264, "iscx_nonvpn_apps": 0.0, "ustc2": -0.06666666666666668, "ustc_malware": 0.0, "ustc_all": 0.02, "vnat_apps": 0.06666666666666667}, "sources": {"ISCX VPN": 0.06648629148629148, "ISCX 
+  SmoothGrad|IG, data baseline|auroc@0.2 {"tasks": {"iscx2": -0.07843915343915353, "iscx_vpn_apps": -0.127070707070707, "iscx_nonvpn_apps": -0.019999999999999907, "ustc2": -0.01904761904761898, "ustc_malware": 0.0, "ustc_all": -0.09999999999999998, "vnat_apps": 0.013809523809523827}, "sources": {"ISC
+  SmoothGrad|IG, data baseline|fc@0.2 {"tasks": {"iscx2": 0.03225108225108225, "iscx_vpn_apps": 0.12262626262626264, "iscx_nonvpn_apps": 0.02, "ustc2": 0.16666666666666663, "ustc_malware": 0.0, "ustc_all": 0.02, "vnat_apps": 0.09047619047619046}, "sources": {"ISCX VPN": 0.07743867243867245, "ISCX 
+  Saliency|IntegratedGradients|auroc@0.2 {"tasks": {"iscx2": 0.02701058201058215, "iscx_vpn_apps": -0.08003367003367012, "iscx_nonvpn_apps": 0.0, "ustc2": 0.00952380952380949, "ustc_malware": 0.0, "ustc_all": -0.09999999999999998, "vnat_apps": 0.02904761904761921}, "sources": {"ISCX VPN": -0.02651154
+  Saliency|IntegratedGradients|fc@0.2 {"tasks": {"iscx2": -0.055844155844155835, "iscx_vpn_apps": 0.08762626262626264, "iscx_nonvpn_apps": 0.0, "ustc2": -0.3766666666666667, "ustc_malware": 0.0, "ustc_all": 0.02, "vnat_apps": -0.01904761904761905}, "sources": {"ISCX VPN": 0.0158910533910534, "ISCX
+  IntegratedGradients|IG, data baseline|auroc@0.2 {"tasks": {"iscx2": -0.1002711640211642, "iscx_vpn_apps": -0.014814814814814836, "iscx_nonvpn_apps": 0.0, "ustc2": -0.00952380952380949, "ustc_malware": 0.0, "ustc_all": 0.0, "vnat_apps": -0.015238095238095384}, "sources": {"ISCX VPN": -0.05754298941798952, "I
+  IntegratedGradients|IG, data baseline|fc@0.2 {"tasks": {"iscx2": 0.07499999999999998, "iscx_vpn_apps": 0.0, "iscx_nonvpn_apps": 0.0, "ustc2": 0.24333333333333335, "ustc_malware": 0.0, "ustc_all": 0.0, "vnat_apps": 0.08571428571428572}, "sources": {"ISCX VPN": 0.03749999999999999, "ISCX non-VPN": 0.0, "US
+  LIME|KernelSHAP|auroc@0.2 {"tasks": {"iscx2": 0.02564814814814831, "iscx_vpn_apps": 0.0, "iscx_nonvpn_apps": 0.0, "ustc2": -0.12857142857142845, "ustc_malware": 0.0, "ustc_all": 0.019999999999999907, "vnat_apps": -0.006666666666666599}, "sources": {"ISCX VPN": 0.012824074074074154, "IS
+  LIME|KernelSHAP|fc@0.2 {"tasks": {"iscx2": -0.11428571428571428, "iscx_vpn_apps": 0.0, "iscx_nonvpn_apps": 0.0, "ustc2": 0.3466666666666666, "ustc_malware": 0.0, "ustc_all": 0.0, "vnat_apps": 0.0}, "sources": {"ISCX VPN": -0.05714285714285714, "ISCX non-VPN": 0.0, "USTC": 0.11555555
+
+scope.json
+  cnn_ip|ISCX VPN [0.8694342231842231, 0.8959457671957671, 0.9438921957671959]
+  cnn_ip|ISCX non-VPN [1.0, 1.0, 1.0]
+  cnn_ip|USTC [0.9666666666666667, 0.9968253968253968, 0.9977777777777778]
+  cnn_ip|VNAT [0.9933333333333334, 0.9642857142857142, 0.9817460317460318]
+  cnn_none [0.9658716797605686, 0.9650663379830046, 0.9836259419592753]
+  etbert|header_masked [0.8295618386243386, 0.9385146604938271, 0.7890432098765433]
+  etbert|native [0.8666666666666667, 1.0, 1.0]
+
+oracle_other.json
+  synth|4class|0.9 {"recall": 0.6666666666666666, "fc": 0.0, "n_used": 3.0, "n_cand": 9.0, "runs": 3}
+  synth|binary|0.5 {"recall": 0.5700000000000001, "fc": 0.0, "n_used": 5.4, "n_cand": 9.0, "runs": 5}
+  synth|binary|0.7 {"recall": 0.8, "fc": 0.0, "n_used": 3.8, "n_cand": 9.0, "runs": 5}
+  synth|binary|0.9 {"recall": 0.6666666666666666, "fc": 0.0, "n_used": 3.0, "n_cand": 9.0, "runs": 5}
+  synth|binary|1.0 {"recall": 1.0, "fc": 0.0, "n_used": 1.0, "n_cand": 9.0, "runs": 5}
+  synth|winonly|0.7 {"recall": 1.0, "fc": 0.0, "n_used": 2.0, "n_cand": 9.0, "runs": 3}
+  synth|winonly|1.0 {"recall": 1.0, "fc": 0.0, "n_used": 1.0, "n_cand": 9.0, "runs": 3}
+  synth|xor|0.9 {"recall": 0.3611111111111111, "fc": 0.0, "n_used": 3.0, "n_cand": 9.0, "runs": 3}
+  etbert|iscx2|header_masked {"recall": 0.4444444444444444, "fc": 0.0, "n_used": 3.6666666666666665, "n_cand": 12.0, "runs": 3}
+  etbert|iscx_vpn_apps|header_masked {"recall": 0.5, "fc": 0.0, "n_used": 3.6666666666666665, "n_cand": 12.0, "runs": 3}
+  etbert|iscx_vpn_apps|native {"recall": 1.0, "fc": 0.0, "n_used": 1.0, "n_cand": 6.0, "runs": 3}
+  etbert|ustc2|header_masked {"recall": 0.7777777777777777, "fc": 0.0, "n_used": 2.6666666666666665, "n_cand": 10.0, "runs": 3}
+  etbert|ustc_malware|header_masked {"recall": 0.65, "fc": 0.0, "n_used": 4.666666666666667, "n_cand": 10.0, "runs": 3}
+  yatc|iscx2 {"recall": 0.611111111111111, "fc": 0.0, "n_used": 2.0, "n_cand": 12.0, "runs": 3}
+  yatc|iscx_vpn_apps {"recall": 0.27777777777777773, "fc": 0.0, "n_used": 3.6666666666666665, "n_cand": 12.0, "runs": 3}
+  yatc|ustc2 {"recall": 0.39999999999999997, "fc": 0.0, "n_used": 3.0, "n_cand": 10.0, "runs": 3}
+  yatc|ustc_malware {"recall": 0.6666666666666666, "fc": 0.0, "n_used": 5.0, "n_cand": 10.0, "runs": 3}
+
+refop_necessary.json
+  packetdo|cnn 7.7142857142857135
+  packetdo|rf 10.047619047619047
+  packetdo|xgb 6.3809523809523805
+  cond_group|cnn 7.904761904761904
+  cond_group|rf 9.761904761904761
+  cond_group|xgb 5.952380952380952
+  cond_knn|cnn 7.571428571428572
+  cond_knn|rf 9.476190476190476
+  cond_knn|xgb 6.142857142857143
+  mean_fix|cnn 7.523809523809525
+  mean_fix|rf 9.523809523809522
+  mean_fix|xgb 5.952380952380952
+  zero_fix|cnn 8.857142857142858
+  zero_fix|rf 10.714285714285714
+  zero_fix|xgb 6.238095238095238
+  zero_mask|cnn 9.047619047619047
+  zero_mask|rf 10.714285714285714
+  zero_mask|xgb 6.238095238095238
+
+FIXED-20 vs EARLY-STOPPING (ip cnn): AUROC sal / IG-data / IG-zero, FC sal / IG-data, chance; per task
+  iscx2              20ep: 0.50/0.81/0.73 FC 0.37/0.21 ch 0.35 | ES: 0.83/0.91/0.81 FC 0.16/0.14 ch 0.38
+  iscx_nonvpn_apps   20ep: 0.49/1.00/0.99 FC 0.22/0.00 ch 0.17 | ES: 1.00/1.00/1.00 FC 0.00/0.00 ch 0.17
+  iscx_vpn_apps      20ep: 0.54/0.95/0.86 FC 0.19/0.00 ch 0.20 | ES: 0.91/1.00/0.99 FC 0.09/0.00 ch 0.20
+  ustc2              20ep: 0.93/0.95/0.95 FC 0.00/0.00 ch 0.78 | ES: 1.00/1.00/0.99 FC 0.13/0.27 ch 0.78
+  ustc_all           20ep: 0.43/1.00/0.95 FC 0.16/0.00 ch 0.15 | ES: 0.90/1.00/1.00 FC 0.02/0.00 ch 0.09
+  ustc_malware       20ep: 0.68/0.91/0.80 FC 0.15/0.00 ch 0.16 | ES: 1.00/1.00/1.00 FC 0.00/0.00 ch 0.12
+  vnat_apps          20ep: nan/nan/nan FC nan/nan ch nan | ES: 0.99/0.98/0.96 FC 0.07/0.00 ch 0.42
