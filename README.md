@@ -67,8 +67,9 @@ If you use this code, please cite the paper:
 
 ## Version 1 (first submission)
 
-The rest of this file describes the first version of the study, whose code and results are kept
-unchanged.
+The rest of this file describes the first version of the study. Its result files are unchanged. Its code
+is unchanged apart from optional arguments and helper functions added to `benchmark/generate.py`,
+`benchmark/groundtruth.py` and `benchmark/models.py` for the revised study.
 
 ### Protocol-Valid Faithfulness Evaluation for ML-Based Network Traffic Classifiers
 

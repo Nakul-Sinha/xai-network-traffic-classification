@@ -5,9 +5,14 @@ Produces a controlled two-class packet dataset in which we KNOW the ground-truth
 basis, because we plant it. Each class has:
   - a GENUINE, weak, overlapping signal (payload-length distribution), and
   - one or more PLANTED ARTIFACTS (protocol fields correlated with the label at a tunable
-    strength p = P(artifact carries the class-consistent value | class)).
+    strength p). With probability p the artifact is set to the class-consistent value; with
+    probability 1-p it is drawn uniformly from its two possible values (class-agnostic noise).
+    Hence P(artifact carries the class-consistent value | class) = p + (1-p)/2 = 0.5 + 0.5p,
+    the "effective marginal" probability reported in the paper.
 
-At p=0.5 an artifact is uninformative (pure noise); at p=1.0 it perfectly predicts the label.
+At p=0 an artifact is pure noise (it matches the class half the time); at p=1.0 it perfectly
+predicts the label. The paper's sweep p in {0.5, 0.7, 0.9, 1.0} therefore gives an effective
+agreement of 0.75, 0.85, 0.95 and 1.0, so even p=0.5 is a usable (not uninformative) signal.
 Sweeping p yields a spectrum of known reliance so we can plot attribution vs interventional
 necessity rather than testing a single point (Bastings et al. use a binary planted shortcut;
 graded strength is our extension).
